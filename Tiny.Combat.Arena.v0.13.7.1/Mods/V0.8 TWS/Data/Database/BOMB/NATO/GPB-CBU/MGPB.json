@@ -1,0 +1,122 @@
+[
+  {
+    "Name": "M117",
+    "DisplayName": "M-117",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 750lb high explosive bomb with low drag.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "M117A1",
+    "DisplayName": "M-117A1",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 750lb high explosive bomb with low drag.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "M117A3",
+    "DisplayName": "M-117A3",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 750lb high explosive bomb with low drag and fancy fins.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "M117R",
+    "DisplayName": "M-117R",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 750lb high explosive bomb with high drag. Delayed impact tail kit massively increases drag to delay the impact of the bomb, giving the pilot ample time to escape the blast radius.",
+    "Tactics": "High drag bombs are best used at low altitude to evade both anti-aircraft fire and the blast from your own bomb."
+  },
+  {
+    "Name": "M117E",
+    "DisplayName": "M-117E",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 750lb high explosive bomb with low drag. Comically long fuze on the front somewhat improves blast radius at the expense of direct impact damage.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "M118",
+    "DisplayName": "M-118",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 3000lb high explosive demolition bomb with low drag. Rather devastating.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "Mk81",
+    "DisplayName": "Mk81",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 250lb high explosive bomb with low drag.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "Mk81SE",
+    "DisplayName": "Mk81 Snakeye",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 250lb high explosive bomb with deployable high-drag fins to slow down its descend.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage.\n\nThe high drag fins allow this bomb to be dropped at low altitude, giving the aircraft enough time to escape the blast radius."
+  },
+  {
+    "Name": "Mk82",
+    "DisplayName": "Mk82",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 500lb high explosive bomb with low drag.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "Mk82SE",
+    "DisplayName": "Mk82 Snakeye",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 500lb high explosive bomb with deployable high-drag fins to slow down its descend.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage.\n\nThe high drag fins allow this bomb to be dropped at low altitude, giving the aircraft enough time to escape the blast radius."
+  },
+  {
+    "Name": "Mk82AIR",
+    "DisplayName": "Mk82 AIR",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 500lb high explosive bomb with deployable air-ballute to slow down its descend.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage.\n\nThe high drag fins allow this bomb to be dropped at low altitude, giving the aircraft enough time to escape the blast radius."
+  },
+  {
+    "Name": "Mk82AB",
+    "DisplayName": "Mk82 Airburst",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 500lb high explosive bomb with a airburst fuze for a wider area effect.",
+    "Tactics": "The airburst fuze spreads the damage out over a wider area, at the cost of no longer being able to do impact damage. Best used for destroying clustered up soft and unarmored targets.\n\nA longer than normal arming time means it must be dropped high enough to have time to arm, otherwise dud into the ground."
+  },
+  {
+    "Name": "Mk83",
+    "DisplayName": "Mk83",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 1000lb high explosive bomb with low drag.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "Mk83SE",
+    "DisplayName": "Mk83 Snakeye",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 1000lb high explosive bomb with deployable high-drag fins to slow down its descend.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage.\n\nThe high drag fins allow this bomb to be dropped at low altitude, giving the aircraft enough time to escape the blast radius."
+  },
+  {
+    "Name": "Mk84",
+    "DisplayName": "Mk84",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 2000lb high explosive bomb with low drag.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  }
+]

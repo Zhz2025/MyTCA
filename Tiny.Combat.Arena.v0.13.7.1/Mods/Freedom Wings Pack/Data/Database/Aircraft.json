@@ -1,0 +1,134 @@
+[
+  {
+    "Name": "F-14A",
+    "DisplayName": "F-14A",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Grumman F-14 Tomcat is an American carrier-capable supersonic, twin-engine, two-seat, twin-tail, all-weather-capable variable-sweep wing fighter aircraft.",
+    "Tactics": "The F-14 Tomcat was designed as both an air superiority fighter and a long-range naval interceptor, which enabled it to both serve as escort attack aircraft when armed with Sparrow missiles and fleet air defense loitering interceptor role when armed with Phoenix missiles."
+  },
+  {
+    "Name": "F-14B",
+    "DisplayName": "F-14B",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Grumman F-14 Tomcat is an American carrier-capable supersonic, twin-engine, two-seat, twin-tail, all-weather-capable variable-sweep wing fighter aircraft. The B variant uses a better engine and thrust weight ratio.",
+    "Tactics": "The F-14 Tomcat was designed as both an air superiority fighter and a long-range naval interceptor, which enabled it to both serve as escort attack aircraft when armed with Sparrow missiles and fleet air defense loitering interceptor role when armed with Phoenix missiles."
+  },
+  {
+    "Name": "F-14D",
+    "DisplayName": "F-14D",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Grumman F-14 Tomcat is an American carrier-capable supersonic, twin-engine, two-seat, twin-tail, all-weather-capable variable-sweep wing fighter aircraft. The D variant is an improved F-14B with upgraded radar, protection jamming, a new cockpit and etc.",
+    "Tactics": "The F-14 Tomcat was designed as both an air superiority fighter and a long-range naval interceptor, which enabled it to both serve as escort attack aircraft when armed with Sparrow missiles and fleet air defense loitering interceptor role when armed with Phoenix missiles."
+  },
+  {
+    "Name": "F-15A",
+    "DisplayName": "F-15A",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The McDonnell Douglas F-15 Eagle is an American twin-engine, all-weather tactical fighter aircraft designed by McDonnell Douglas. The A is a Single-seat all-weather air-superiority fighter version.",
+    "Tactics": "Being able to penetrate enemy defenses and outperform and outfight any current enemy aircraft. Do not underestimate this fighter."
+  },
+  {
+    "Name": "F-15E",
+    "DisplayName": "F-15E",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "F-15E Strike Eagle is an American all-weather multirole strike fighter derived from the McDonnell Douglas F-15 Eagle. The E is a Two-seat all-weather long-range strike and ground-attack aircraft for the USAF. A total of 236 were built from 1985 to 2001.",
+    "Tactics": "Being able to penetrate enemy defenses and do long-range strike attacks. Being able to carry alot of arnaments makes this version of the eagle scary."
+  },
+  {
+    "Name": "F-15C",
+    "DisplayName": "F-15C",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The McDonnell Douglas F-15 Eagle is an American twin-engine, all-weather tactical fighter aircraft designed by McDonnell Douglas. The C is a Improved single-seat all-weather air-superiority fighter version.",
+    "Tactics": "Being able to penetrate enemy defenses and outperform and outfight any current enemy aircraft. Do not underestimate this fighter."
+  },
+  {
+    "Name": "F-16A 15 OCU",
+    "DisplayName": "F-16A 15 OCU",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The General Dynamics F-16 Fighting Falcon is an American single-engine supersonic multirole fighter aircraft originally developed by General Dynamics for the United States Air Force (USAF). The OCU is an upgraded version of the block 15 that features a bigger hud, better engine and the capability to carry AMRAAMs.",
+    "Tactics": "One of the most agile, fast and versatile fighters, used by alot of countries across the world."
+  },
+  {
+    "Name": "F-16C 50",
+    "DisplayName": "F-16C 50",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The General Dynamics F-16 Fighting Falcon is an American single-engine supersonic multirole fighter aircraft originally developed by General Dynamics for the United States Air Force (USAF). The Block 50 is the current production version of the F-16 Fighting Falcon.",
+    "Tactics": "One of the most agile, fast and versatile fighters, used by alot of countries across the world."
+  },
+  {
+    "Name": "F-16XL",
+    "DisplayName": "F-16XL",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The General Dynamics F-16 Fighting Falcon is an American single-engine supersonic multirole fighter aircraft originally developed by General Dynamics for the United States Air Force (USAF). The 16XL is an enhanced fighter derived from the F-16 Fighting Falcon with a cranked-arrow delta wing.",
+    "Tactics": "An experimental cranked-arrow delta wing to not be messed with."
+  },
+  {
+    "Name": "F-18C",
+    "DisplayName": "F/A-18C",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Boeing F/A-18C Super Hornet is a supersonic twin-engine, carrier-capable, multirole fighter aircraft variants derived from the McDonnell Douglas F/A-18 Hornet series. The C version is an improved version of the F/A-18A, can carry the AIM-120 AMRAAM, AGM-84E SLAM and the IR guided versions AGM-65 Maverick.",
+    "Tactics": "Able to outmaneuver most interceptors and dogfighters, Being able to strike ground targets and destroy air targets makes the F-18 flexible and suitable for most situations."
+  },
+  {
+    "Name": "F-18F",
+    "DisplayName": "F/A-18F",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Boeing F/A-18F Super Hornet is a supersonic twin-engine, carrier-capable, multirole fighter aircraft variants derived from the McDonnell Douglas F/A-18 Hornet series. The F version of the F/A-18 is a double seat fighter.",
+    "Tactics": "Able to outmaneuver most interceptors and dogfighters, Being able to strike ground targets and destroy air targets makes the F-18 flexible and suitable for most situations."
+  },
+  {
+    "Name": "F-18E",
+    "DisplayName": "F/A-18E",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Boeing F/A-18E Super Hornet is a supersonic twin-engine, carrier-capable, multirole fighter aircraft variants derived from the McDonnell Douglas F/A-18 Hornet series. The E version of the F/A-18 is a single seat fighter.",
+    "Tactics": "Able to outmaneuver most interceptors and dogfighters, Being able to strike ground targets and destroy air targets makes the F-18 flexible and suitable for most situations."
+  },
+  {
+    "Name": "E3 Sentry",
+    "DisplayName": "E-3",
+    "Category": "FixedWing",
+    "Filter": "Support",
+    "IsFancy": true,
+    "Description": "The Boeing E-3 Sentry is an American airborne early warning and control (AEW&C) aircraft developed by Boeing."
+  },
+  {
+    "Name": "B-52 Stratofortress",
+    "DisplayName": "B-52",
+    "Category": "FixedWing",
+    "Filter": "Bomber",
+    "IsFancy": true,
+    "Description": "The Boeing B-52 Stratofortress is an American long-range, subsonic, jet-powered strategic bomber."
+  },
+  {
+    "Name": "X-31A",
+    "DisplayName": "X-31A",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Rockwell-Messerschmitt-Bölkow-Blohm X-31 is an experimental jet aircraft designed to test fighter thrust vectoring technology. The A is a fictional version i made to carry weapons."
+  }
+]

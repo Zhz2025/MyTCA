@@ -1,0 +1,36 @@
+{
+  "Name": "Mk83SE",
+  "DisplayName": "Mk83 Snakeye",
+  "Description": "High drag 1000lb unguided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/mk/mk83se.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 460.0,
+  "Length": 3.0,
+  "Diameter": 0.37,
+  "Drag": 0.5,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 500,
+    "Force": 8000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Large"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.33,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

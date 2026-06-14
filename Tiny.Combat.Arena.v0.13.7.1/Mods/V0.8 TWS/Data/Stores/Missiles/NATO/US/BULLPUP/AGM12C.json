@@ -1,0 +1,51 @@
+{
+    "Name": "AGM12C",
+    "DisplayName": "AGM-12C Bullpup",
+    "Description": "Command-guided AGM",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/agm12/agm-12c.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 811.7,
+    "Length": 4.14,
+    "Diameter": 0.461,
+    "Drag": 0.05,
+  
+  "MotorStages": [
+    {
+      "Duration": 2.3,
+      "Delay": 0.00,
+      "Thrust": 148.6,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Command",
+    "Prediction": 0.5,
+    "MaxG": 6,
+    "MaxRange": 24040,
+    "EffectiveRange": 8425,
+    "SeekerDelay": 1.5,
+    "MaxTurnRate": 13,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 800,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 500,
+    "Force": 8000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 120
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Large"
+  }
+}

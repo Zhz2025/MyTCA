@@ -1,0 +1,78 @@
+{
+    "Name": "GDW_AIM152A",
+    "DisplayName": "AIM-152A AAAM (GD/W)",
+    "Description": "Twin-stage ultra-long-range AAM with thrust-vectoring and a backup IIR seeker.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aaam/gdw_aim152a.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 181.2,
+    "Length": 3.82,
+    "Diameter": 0.280,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.2,
+      "Delay": 0.0,
+      "Thrust": 140.0,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 5.0,
+      "Delay": 0.25,
+      "Thrust": 34.6,
+      "Discard": "Booster",
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/MediumSmokeless"
+    },
+    {
+      "Duration": 5,
+      "Delay": 5.25,
+      "Thrust": 18.5,
+      "Discard": "Radome",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 12.4,
+      "Delay": 10.25,
+      "Thrust": 9.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 30.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 15.0,
+    "MaxG": 40,
+    "Responsiveness": 1.3, //TVC//
+    "MaxRange": 375000,
+    "EffectiveRange": 400000,
+    "SeekerDelay": 1.4,
+    "SeekerFOV": 180,
+    "MaxTurnRate": 150,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 0.27
+  },
+  "Warhead": {
+    "ArmTime": 2,
+    "BlastRadius": 40.0,
+    "ImpactDamage": 140,
+    "SplashDamage": 225,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 16.0,
+    "SelfDestruct": 300
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

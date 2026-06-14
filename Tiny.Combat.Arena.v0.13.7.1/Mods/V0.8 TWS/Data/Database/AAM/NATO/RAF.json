@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "Skyflash3000",
+    "DisplayName": "Skyflash 3000",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "British semi-active radar-homing medium-range AAM. Sparrow derived.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe Skyflash 3000 is an upgrade from the US AIM-7E-2, built with an inverse monopulse seeker with a dramatically improved tracking rate."
+  },
+  {
+    "Name": "Skyflash5000",
+    "DisplayName": "Skyflash 5000",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "British semi-active radar-homing medium-range AAM. Sparrow derived.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe Skyflash 5000 is a Tornado-specific (but not exclusive) upgrade that modifies the switchology and launch methodology for the Tornado. Named the \"TEMP\" - Tornado Embodied Modification Package, it includes minor software tweaks the performance of the electronics."
+  },
+  {
+    "Name": "Skyflash6000",
+    "DisplayName": "Skyflash 6000",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "British semi-active radar-homing medium-range AAM. Sparrow derived.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe Skyflash 6000 is named the \"SuperTEMP\" for its dramatic kinematic improvements over its prior counterparts, with a boost-sustain motor and further enhancements to the seeker and guidance unit."
+  },
+  {
+    "Name": "RedTop",
+    "DisplayName": "Red Top",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "British domestically produced IR AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe Red Top missile is a limited all-aspect IR AAM with good range and good maneuverability compared to its counterparts, but is slow to turn off the rail and is less useful in a close quarters dogfight."
+  },
+  {
+    "Name": "AIM132A",
+    "DisplayName": "AIM-132A ASRAAM",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "British/US medium-range IR AAM. Extreme range compared to other IR AAMs, and retains a very potent seeker head.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\n"
+  },
+  {
+    "Name": "AIM132B",
+    "DisplayName": "AIM-132B ASRAAM",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "British/US medium-range IR AAM. Extreme range compared to other IR AAMs, and retains a very potent seeker head.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nImproved seeker head and agility over its predecessor."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "Name": "X-31",
+  "AllowedStores": [],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 1.0,
+      "Stores": []
+    },
+    {
+      "Name": "Half Fuels",
+      "NormalizedFuel": 0.5,
+      "Stores": []
+    }
+  ]
+}

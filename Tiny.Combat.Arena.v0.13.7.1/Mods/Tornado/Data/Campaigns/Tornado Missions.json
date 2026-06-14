@@ -1,0 +1,10 @@
+{
+  "Name": "Tornado Test",
+  "DisplayName": "Tornado Playground",
+  "Missions": [
+    {
+      "Name": "TRNDO Demo",
+      "Arena": "TRND"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+[
+  {
+    "Name": "MIM72C",
+    "DisplayName": "MIM-72C",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Based on the older AIM-9D, this version of the MIM-72 uses an all-aspect capable infrared seeker.",
+    "Tactics": "As the missile was originally designed as an air to air missile, the motor is very short lived, reducing the effective range dramatically. Its older seeker head is very susceptible to flares."
+  },
+  {
+    "Name": "MIM72G",
+    "DisplayName": "MIM-72G",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Improved MIM-72C with countermeasure rejection.",
+    "Tactics": "As the missile was originally designed as an air to air missile, the motor is very short lived, reducing the effective range dramatically. The new seeker head has very good flare rejection abilities."
+  },
+  {
+    "Name": "MIM146",
+    "DisplayName": "MIM146 ADATS",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Lightweight laser-guided SAM/ATGM hybrid.",
+    "Tactics": "The ADATS missile is a highly capable short-medium range SAM/ATGM with very good agility and good tracking abilities, alongside the ability to effectively engage tanks as well."
+  },
+  {
+    "Name": "MIM23A",
+    "DisplayName": "MIM-23A HAWK",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from HAWK sites.",
+    "Tactics": "The MIM-23 is a medium range missile that has decent performance at range, but primarily excels at attacking bomb-laden strike aircraft at medium to low altitudes."
+  },
+  {
+    "Name": "MIM23B",
+    "DisplayName": "MIM-23B I-HAWK",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from HAWK sites.",
+    "Tactics": "The MIM-23 is a medium range missile that has decent performance at range, but primarily excels at attacking bomb-laden strike aircraft at medium to low altitudes.\nLonger range and better seeker abilities to the earlier variant."
+  },
+  {
+    "Name": "MIM23C",
+    "DisplayName": "MIM-23C I-HAWK",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from HAWK sites.",
+    "Tactics": "The MIM-23 is a medium range missile that has decent performance at range, but primarily excels at attacking bomb-laden strike aircraft at medium to low altitudes.\nEnhanced electronic counteremeasure resistance."
+  },
+  {
+    "Name": "MIM23D",
+    "DisplayName": "MIM-23D IR-HAWK",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Infrared-guided SAM launched from HAWK sites.",
+    "Tactics": "The MIM-23 is a medium range missile that has decent performance at range, but primarily excels at attacking bomb-laden strike aircraft at medium to low altitudes.\nInfrared seeker with very good countermeasure resistance gives this SAM less range than its radar-guided counterparts, but is much less susceptible to countermeasures."
+  },
+  {
+    "Name": "MIM14",
+    "DisplayName": "MIM-14 Hercules",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "An incredibly large and long-ranged SAM. Launched from strategic \"Hercules\" sites.",
+    "Tactics": "The Nike Hercules is a very heavy, long-ranged radar guided SAM.\n\nMIM-14 has poor agility, but has very long range and high speed."
+  },
+  {
+    "Name": "MIM104A",
+    "DisplayName": "MIM-104A PATRIOT",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from Patriot sites.",
+    "Tactics": "The MIM-104 is a very capable, agile, fast, and long ranged radar guided SAM.\nExercise extreme caution when faced with this missile."
+  },
+  {
+    "Name": "MIM104B",
+    "DisplayName": "MIM-104B PAC-1",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from Patriot sites.",
+    "Tactics": "The MIM-104 is a very capable, agile, fast, and long ranged radar guided SAM.\nNew fuzing and guidance profile allows for high elevation shots against tactical ballistic missiles, but the warhead tempers ABM abilities."
+  },
+  {
+    "Name": "MIM104C",
+    "DisplayName": "MIM-104C PAC-2",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from Patriot sites.",
+    "Tactics": "The MIM-104 is a very capable, agile, fast, and long ranged radar guided SAM.\nLonger range and higher speed, alongside a new high-lethality warhead that devastates both aircraft and ballistic missiles. A truly dangerous missile system."
+  },
+  {
+    "Name": "RIM2A",
+    "DisplayName": "RIM-2A Terrier",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Heavy, but decently capable medium-range SAM for the USN.",
+    "Tactics": "RIM-2A is an early radar SAM, but still remains respectable for its age, given it's the first one on a ship."
+  },
+  {
+    "Name": "RIM2C",
+    "DisplayName": "RIM-2C Terrier",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Heavy, but decently capable medium-range SAM for the USN.",
+    "Tactics": "RIM-2C is a medium-range radar guided SAM with good speed and good tracking abilities.\n\nThe \"C\" variant has tail control for increased agility, a new high power booster, and a better seeker."
+  },
+  {
+    "Name": "RIM2D",
+    "DisplayName": "RIM-2D Terrier",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Heavy, but rather capable medium-range SAM for the USN.",
+    "Tactics": "RIM-2D is a medium-range radar guided SAM with good speed and good tracking abilities.\n\nThe \"D\" variant has a sustainer motor and further range enhancements over its predecessor."
+  },
+  {
+    "Name": "RIM2DN",
+    "DisplayName": "RIM-2D[N] Terrier",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Heavy, but rather capable medium-range SAM for the USN. Nuclear-tipped variant.",
+    "Tactics": "RIM-2D is a medium-range radar guided SAM with good speed and good tracking abilities.\n\nThe \"D\" variant has a sustainer motor and further range enhancements over its predecessor.\n\n1 Kiloton nuclear warhead."
+  },
+  {
+    "Name": "RIM2F",
+    "DisplayName": "RIM-2F Terrier",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Heavy, but capable long-range SAM for the USN.",
+    "Tactics": "RIM-2F is a long-range radar guided SAM with great speed and good tracking abilities.\n\nThe \"F\" variant has nearly double the speed and range over the \"D\" model, and has good countermeasure resistance."
+  },
+  {
+    "Name": "Roland1",
+    "DisplayName": "Roland 1",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Lightweight command-guided SAM.",
+    "Tactics": "The Roland 1 is a command-guided missile that loses tracking abilities at range, but otherwise cannot be fooled."
+  },
+  {
+    "Name": "Roland2",
+    "DisplayName": "Roland 2",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Lightweight radar-guided SAM.",
+    "Tactics": "The Roland 2 is a radar-guided missile that improves on its predecessor by replacing the command guidance with radar guidance, although it is now susceptible to radar countermeasures."
+  },
+  {
+    "Name": "Roland3",
+    "DisplayName": "Roland 3",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Lightweight radar-guided SAM.",
+    "Tactics": "The Roland 3 is a radar-guided missile that improves on its predecessor with a newer motor, better tracking abilities and countermeasure resistance, and better agility."
+  },
+  {
+    "Name": "V750",
+    "DisplayName": "V750 \"SA-2A\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A ubuiquitous surface to air radar guided missile. Launched from strategic \"SA-2\" sites.",
+    "Tactics": "The V750 is a large and ungainly two-staged missile. While it carries a large warhead, it is easy to kinematically evade due to its size and poor tracking abilities"
+  },
+  {
+    "Name": "V750VN",
+    "DisplayName": "V750VN \"SA-2B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A ubuiquitous surface to air radar guided missile. Launched from strategic \"SA-2\" sites.",
+    "Tactics": "The V750VN is a large and ungainly two-staged missile. While it carries a large warhead, it is easy to kinematically evade due to its size and poor tracking abilities. \n\nImproved booster and seeker performance."
+  },
+  {
+    "Name": "V750VM",
+    "DisplayName": "V750VM \"SA-2C\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A ubuiquitous surface to air radar guided missile. Launched from strategic \"SA-2\" sites.",
+    "Tactics": "The V750VM is a large and ungainly two-staged missile. While it carries a large warhead, it is easy to kinematically evade due to its size and poor tracking abilities. \n\nReduced minimum altitude restriction and camoflauge."
+  },
+  {
+    "Name": "V755",
+    "DisplayName": "V755 \"SA-2D\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A ubuiquitous surface to air radar guided missile. Launched from strategic \"SA-2\" sites.",
+    "Tactics": "The V755 is a large and ungainly two-staged missile. While it carries a large warhead, it is easy to kinematically evade due to its size and poor tracking abilities. \n\nImproved seeker, motor, and turning performance."
+  },
+  {
+    "Name": "V755U",
+    "DisplayName": "V755U \"SA-2E\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A ubuiquitous surface to air radar guided missile. Launched from strategic \"SA-2\" sites.",
+    "Tactics": "The V755U is a large and ungainly two-staged missile. While it carries a large warhead, it is easy to kinematically evade due to its size and poor tracking abilities. \n\nBetter countermeasure rejection and vastly lowered minimum altitude restriction."
+  },
+  {
+    "Name": "V760",
+    "DisplayName": "V760 \"SA-2E\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A ubuiquitous surface to air radar guided missile. Launched from strategic \"SA-2\" sites.",
+    "Tactics": "The V760 is a large and ungainly two-staged missile. While it carries a large warhead, it is easy to kinematically evade due to its size and poor tracking abilities. \n\nV-755U with a 15 kiloton nuclear warhead."
+  },
+  {
+    "Name": "V759",
+    "DisplayName": "V759 \"SA-2F\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A ubuiquitous surface to air radar guided missile. Launched from strategic \"SA-2\" sites.",
+    "Tactics": "The V759 is the ultimate of Soviet production SA-2 missiles. It improves on its predecessors in many aspects, proving it to be on-par with contemporary long-range SAMs of the 80's in some regards. \n\nMuch better kinematic performance and countermeasure rejection, alongside very low engagement floor for an SA-2."
+  },
+  {
+    "Name": "V600",
+    "DisplayName": "V600 \"SA-3A\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from \"SA-3\" sites.",
+    "Tactics": "The V600 is a short-medium range missile that has comparatively good close-in abilities to its bigger sister, but lacks the kinematic performace to engage at long ranges. Suffers from poor tracking rates."
+  },
+  {
+    "Name": "V601",
+    "DisplayName": "V601 \"SA-3B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from \"SA-3\" sites.",
+    "Tactics": "The V601 is a medium range missile that has comparatively good close-in abilities to its bigger sister, but lacks the kinematic performace to engage at long ranges. Enhanced tracking rate."
+  },
+  {
+    "Name": "V860",
+    "DisplayName": "S-200 \"SA-5A\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "An incredibly large and long-ranged SAM. Launched from strategic \"SA-5\" sites.",
+    "Tactics": "S-200 is a large and ultra long range radar guided SAM. Designed to protect major Soviet cities and military centers.\n\nS-200 has poor maneuverability and has effectively no ability to engage at close ranges. Take advantage of this fact, or else a mach 4 telephone pole will make you think twice about approaching an SA-5 site."
+  },
+  {
+    "Name": "V860V",
+    "DisplayName": "S-200V \"SA-5B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "An incredibly large and long-ranged SAM. Launched from strategic \"SA-5\" sites.",
+    "Tactics": "S-200 is a large and ultra long range radar guided SAM. Designed to protect major Soviet cities and military centers.\n\nS-200 has poor maneuverability and has effectively no ability to engage at close ranges. Take advantage of this fact, or else a mach 4 telephone pole will make you think twice about approaching an SA-5 site.\n\nThe V variant has improved low-altitude performance and slightly better electronics."
+  },
+  {
+    "Name": "V860VN",
+    "DisplayName": "S-200VN \"SA-5B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "An incredibly large and long-ranged SAM. Launched from strategic \"SA-5\" sites.",
+    "Tactics": "S-200 is a large and ultra long range radar guided SAM. Designed to protect major Soviet cities and military centers.\n\nS-200 has poor maneuverability and has effectively no ability to engage at close ranges. Take advantage of this fact, or else a mach 4 telephone pole will make you think twice about approaching an SA-5 site.\n\nThe V variant has improved low-altitude performance and slightly better electronics.\n\nEquipped with a 5 kiloton nuclear warhead."
+  },
+  {
+    "Name": "V880",
+    "DisplayName": "S-200M \"SA-5B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "An incredibly large and long-ranged SAM. Launched from strategic \"SA-5\" sites.",
+    "Tactics": "S-200 is a large and ultra long range radar guided SAM. Designed to protect major Soviet cities and military centers.\n\nS-200 has poor maneuverability and has effectively no ability to engage at close ranges. Take advantage of this fact, or else a mach 4 telephone pole will make you think twice about approaching an SA-5 site.\n\nThe M variant includes even further range and speed, with slightly better agility."
+  },
+  {
+    "Name": "V880N",
+    "DisplayName": "S-200MN \"SA-5B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "An incredibly large and long-ranged SAM. Launched from strategic \"SA-5\" sites.",
+    "Tactics": "S-200 is a large and ultra long range radar guided SAM. Designed to protect major Soviet cities and military centers.\n\nS-200 has poor maneuverability and has effectively no ability to engage at close ranges. Take advantage of this fact, or else a mach 4 telephone pole will make you think twice about approaching an SA-5 site.\n\nThe M variant includes even further range and speed, with slightly better agility.\n\nEquipped with a 5 kiloton nuclear warhead."
+  },
+  {
+    "Name": "3M9",
+    "DisplayName": "3M9 \"SA-6A\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from \"SA-6\" sites.",
+    "Tactics": "The 3M9 is a medium range missile that has both good tracking performance and very high speed, but has a radar seeker susceptible to countermeasures."
+  },
+  {
+    "Name": "3M9M1",
+    "DisplayName": "3M9M1 \"SA-6B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from \"SA-6B\" sites.",
+    "Tactics": "The 3M9M1 is a medium range missile that has both good tracking performance and very high speed, but has a radar seeker susceptible to countermeasures.\nM1 variant has better tracking abilities compared to its predecessor, and slightly better range."
+  },
+  {
+    "Name": "3M9M3",
+    "DisplayName": "3M9M3 \"SA-6C\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from \"SA-6C\" sites.",
+    "Tactics": "The 3M9M3 is a medium range missile that has both good tracking performance and very high speed, but has a radar seeker susceptible to countermeasures.\nM3 variant has enhanced agility and higher top speed, giving longer range and terminal maneuverability."
+  },
+  {
+    "Name": "5V55K",
+    "DisplayName": "5V55K \"SA-10A\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from S-300P sites.",
+    "Tactics": "The 5V55K is a medium range missile that has both good tracking performance and very high speed.\nCommand guidance doesnt alert you to a proper radar lock launch, and the missile is extremely high speed, but suffers limited range from drag and guidance limitations."
+  },
+  {
+    "Name": "5V55R",
+    "DisplayName": "5V55R \"SA-10B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from S-300PS sites.",
+    "Tactics": "The 5V55R is a long range missile that has both good tracking performance and very high speed.\nVastly improved speed, range, and agility over its predecessor, but loses the unique command guidance."
+  },
+  {
+    "Name": "5V55RN",
+    "DisplayName": "5V55RN \"SA-10B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from S-300PS sites.",
+    "Tactics": "The 5V55RN is a long range missile that has both good tracking performance and very high speed.\nVastly improved speed, range, and agility over its predecessor, but loses the unique command guidance.\n\nEquipped with a 15 kiloton nuclear warhead."
+  },
+  {
+    "Name": "5V55RM",
+    "DisplayName": "5V55RM \"SA-10C\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from S-300PM sites.",
+    "Tactics": "The 5V55RM is a long range missile that has both good tracking performance and very high speed.\nFurther improved range and speed, alongside a heavier warhead."
+  },
+  {
+    "Name": "48N6",
+    "DisplayName": "48N6 \"SA-10D\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from S-300PMU sites.",
+    "Tactics": "The 48N6 is a long range missile that has both great tracking performance and very high speed.\nA complete redesign from the 5V55 models, this missile has thrust vectoring vanes for improved low and high altitude performance, alongside nearly doubled range and higher speed. Aircraft at altitude will find themselves in a precarious position against this missile."
+  },
+  {
+    "Name": "3M38",
+    "DisplayName": "3M38 \"SA-11A\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Radar-guided SAM launched from \"SA-11A\" sites.",
+    "Tactics": "The 3M38 is a medium range missile that has both good tracking performance and very high speed.\nUpgrade from 3M9 series, lack of ramjet tempers long range endgame agility, but is otherwise much better in every other regard."
+  },
+  {
+    "Name": "9M33M2",
+    "DisplayName": "9M33M2 \"SA-8B\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Agile short range radar-guided SAM.",
+    "Tactics": "The 9M33M2 is a maneuverable point defense missile for use against aircraft and missiles at short ranges. High performance within a couple kilometers of the launcher, but performance falls fast after that.\n\nThe M2 variant has folding fins, improved low altitude performance, improved agility, and a more countermeasure resistant seeker head."
+  },
+  {
+    "Name": "9M311",
+    "DisplayName": "9M311 \"SA-19\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Lightweight command-guided SAM.",
+    "Tactics": "The SA-19 missile is very agile kinematically, but loses tracking performance against turning, longer range, and perpendicularly flying targets. Not susceptible to countermeasures."
+  },
+  {
+    "Name": "9M31",
+    "DisplayName": "9M31 \"SA-9\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A compact infrared guided surface to air missile designed alongside the man-portable Strela-2.",
+    "Tactics": "The Strela-1 is short ranged, but has good kinematic performance within that range. Its seeker can be fooled easily with flares."
+  },
+  {
+    "Name": "9K34",
+    "DisplayName": "9M32M \"SA-14\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A compact infrared guided surface to air missile designed as an upgrade for the man-portable Strela-2.",
+    "Tactics": "The Strela-3 is short ranged, but has good kinematic performance within that range. Its seeker can be fooled easily with flares."
+  }
+]

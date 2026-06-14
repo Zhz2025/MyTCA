@@ -1,0 +1,36 @@
+{
+  "Name": "B61-4",
+  "DisplayName": "B61 Mod 4",
+  "Description": "Low drag 500lb unguided 45 kiloton tactical atomic bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/bxx/b61-4.fbx",
+  "DotColors": [ 235, 235, 231 ],
+  "Mass": 310.2,
+  "Length": 3.6,
+  "Diameter": 0.375,
+  "Drag": 0.015,
+
+  "Warhead": {
+    "ArmTime": 4.0,
+    "BlastRadius": 2600.0,//1/3rd of this distance is 15-20psi, the maximum blast damage circle before damage falls off//
+    "ImpactDamage": 800000000,
+    "ImpactPenetration": 800,
+    "SplashPenetration": 16,
+    "SplashDamage": 2000,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 600
+  },
+  "Effects": {
+    "Air": "assets/mod/fx/50ktblastab.prefab",
+    "Ground": "assets/mod/fx/50ktblast.prefab",
+    "Water": "assets/mod/fx/50ktblast.prefab",
+    "CraterSize": "Huge"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 30000,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

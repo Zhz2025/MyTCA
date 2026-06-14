@@ -1,0 +1,290 @@
+[
+  {
+    "Name": "M60A1",
+    "DisplayName": "M60A1 AOS",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "US Cold War MBT. Mediocre mobility is offset by above-average armor and good firepower, in an albeit tall chassis.\n\n<color=green><b>GUN: M68\nPROJECTILE: 105mm M735\nPEN: 400mm\nARMOR: 225mm</b></color>",
+    "Tactics": "Early MBTs have layouts that are not made with crew survivability in mind.\n\nTanks requiring manual rangefinding using an optical rangefinder need much more time to acquire and fire at targets."
+  },//you can do this!!!//
+  {
+    "Name": "M60A3",
+    "DisplayName": "M60A3 TTS",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Upgraded M60 with a much better FCS, and better ammunition.\n\n<color=green><b>GUN: M68E1\nPROJECTILE: 105mm M774\nPEN: 450mm\nARMOR: 250mm</b></color>",
+    "Tactics": "Early MBTs have layouts that are not made with crew survivability in mind."
+  },
+  {
+    "Name": "M1",
+    "DisplayName": "M1",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "A modern and survivable main battle tank with a turbine engine.\n\n<color=green><b>GUN: M68A1\nPROJECTILE: 105mm M774\nPEN: 450mm\nARMOR: 475mm</b></color>",
+    "Tactics": "Tanks with blowout panels have excellent survivability."
+  },
+  {
+    "Name": "M1IP",
+    "DisplayName": "IPM1",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "A modern and survivable main battle tank with a turbine engine.\n\nThe IP variant features a new transmission and vastly improved armor.\n\n<color=green><b>GUN: M68A1\nPROJECTILE: 105mm M833\nPEN: 525mm\nARMOR: 575mm</b></color>",
+    "Tactics": "Tanks with blowout panels have excellent survivability."
+  },
+  {
+    "Name": "M1A1",
+    "DisplayName": "M1A1",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "A modern and survivable main battle tank with a turbine engine.\n\nThe A1 variant a 120mm cannon providing dramatically improved firepower.\n\n<color=green><b>GUN: M256\nPROJECTILE: 120mm M829\nPEN: 575mm\nARMOR: 575mm</b></color>",
+    "Tactics": "Tanks with blowout panels have excellent survivability."
+  },
+  {
+    "Name": "M1A1HA",
+    "DisplayName": "M1A1HA",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "A modern and survivable main battle tank with a turbine engine.\n\nThe HA variant features Depleted Uranium armor to resist the latest Pact rounds.\n\n<color=green><b>GUN: M256\nPROJECTILE: 120mm M829\nPEN: 575mm\nARMOR: 650mm</b></color>",
+    "Tactics": "Tanks with blowout panels have excellent survivability."
+  },
+  {
+    "Name": "M1A1HC",
+    "DisplayName": "M1A1HC",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "A modern and survivable main battle tank with a turbine engine.\n\nThe HC variant features further improved armor and an infrared jammer.\n\n<color=green><b>GUN: M256\nPROJECTILE: 120mm M829A1\nPEN: 650mm\nARMOR: 700mm</b></color>",
+    "Tactics": "Tanks with blowout panels have excellent survivability.\n\nInfrared jammers prevent older types of ATGMs from acquiring lock, but isnt useful against more advanced weapons."
+  },
+  {
+    "Name": "M1A2",
+    "DisplayName": "M1A2",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "A modern and survivable main battle tank with a turbine engine.\n\nThe A2 variant features second generation DU armor, a commander thermal sight, and the very latest ammunition.\n\n<color=green><b>GUN: M256\nPROJECTILE: 120mm M829A2\nPEN: 725mm\nARMOR: 700mm</b></color>",
+    "Tactics": "Tanks with blowout panels have excellent survivability."
+  },
+  {
+    "Name": "M113",
+    "DisplayName": "M113",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Ubiquitous and simple tracked troop transport. The chassis is used as the basis for many different vehicles.",
+    "Tactics": "A machine gun provides some self-defense against air attack."
+  },
+  {
+    "Name": "M150",
+    "DisplayName": "M150",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "M113 variant with an M2 and a TOW ATGM. The chassis is used as the basis for many different vehicles.",
+    "Tactics": "A machine gun provides some self-defense against air attack. The TOW missile is highly effective against tanks."
+  },
+  {
+    "Name": "M2",
+    "DisplayName": "M2 Bradley",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Advanced IFV/APC with a 25mm gun and TOW missiles.",
+    "Tactics": "Autocannon and ATGM combo provides good firepower against enemy vehicles, while the armor setup provides good survivability despite the light weight."
+  },
+  {
+    "Name": "Type90",
+    "DisplayName": "Type 90",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Japanese MBT with an emphasis on performance over cost.\n\nThe Type 90 is very advanced for its weight, and maintains an excellent balance of firepower, armor, and mobility.\nNotable inclusion of a protected bustle-rack autoloader, with a very fast reload.\n\n<color=green><b>GUN: JM120\nPROJECTILE: 120mm JM33\nPEN: 625mm\nARMOR: 675mm</b></color>",
+    "Tactics": "Tanks with blowout panels have excellent survivability."
+  },
+  {
+    "Name": "T3485M",
+    "DisplayName": "T-34-85 Mod.68",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Classic Soviet medium tank of the Great War. Poses a still-significant threat to light armor, but is a pushover for any serious anti-tank weapons.\n\n<color=green><b>GUN: ZIS-S-53\nPROJECTILE: 85mm BR365A\nPEN: 125mm\nARMOR: 100mm</b></color>",
+    "Tactics": "Tanks without rangefinders need a considerable amount of time to aim at targets, and suffer poor accuracy as a result."
+  },
+  {
+    "Name": "T55A",
+    "DisplayName": "T-55A Mod.71",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Base T-55A with basic night vision and loader MG. Upgraded ammo gives an otherwise poor tank some staying power in a modern battlefield.\n\n<color=green><b>GUN: D-10T\nPROJECTILE: 100mm 3BM8\nPEN: 250mm\nARMOR: 200mm</b></color>",
+    "Tactics": "Early MBTs have layouts that are not made with crew survivability in mind.\n\nTanks without rangefinders need a considerable amount of time to aim at targets, and suffer poor accuracy as a result."
+  },
+  {
+    "Name": "T55AM1",
+    "DisplayName": "T-55AM-1",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "T-55A with a laser rangefinder, metal-polymer BDD applique armor, an enhanced gun, and a more powerful engine to boot. Equipped with anti-tank gun-launched missiles.\n\n<color=green><b>GUN: D-10T\nPROJECTILE: 100mm 3BM25\nPEN: 400mm\nARMOR: 325mm</b></color>",
+    "Tactics": "Early MBTs have layouts that are not made with crew survivability in mind."
+  },
+  {
+    "Name": "T62Mod62",
+    "DisplayName": "T-62 Mod.74",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Updated version of the widely exported T-62. Upgraded ammo gives an otherwise mediocre tank some staying power in a modern battlefield.\n\n<color=green><b>GUN: U-5TS\nPROJECTILE: 115mm 3BM6V\nPEN: 325mm\nARMOR: 225mm</b></color>",
+    "Tactics": "Early MBTs have layouts that are not made with crew survivability in mind.\n\nTanks without rangefinders need a considerable amount of time to aim at targets, and suffer poor accuracy as a result."
+  },
+  {
+    "Name": "T64A",
+    "DisplayName": "T-64A",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "First of its kind, best of its time, the T-64A is a 1970's upgrade to the original T-64 that massively improves armor protection and firepower.\n\n<color=green><b>GUN: 2A46\nPROJECTILE: 125mm 3BM22\nPEN: 400mm\nARMOR: 500mm</b></color>",
+    "Tactics": "Soviet MBTs are more compact, and have worse survivability compared to their Western counterparts.\n\nTanks requiring manual rangefinding using an optical rangefinder need much more time to acquire and fire at targets."
+  },
+  {
+    "Name": "T64B",
+    "DisplayName": "T-64B",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Further refinement of the T-64 series to include additional hull armor, provisions for a Kobra gun-launched ATGM. Better ammo selection.\n\n<color=green><b>GUN: 2A46\nPROJECTILE: 125mm 3BM32\nPEN: 525mm\nARMOR: 500mm</b></color>\n<color=yellow><b>MISSILE: 9K112 Kobra\nRANGE: 4500m\nPEN: 400mm</b></color>",
+    "Tactics": "Soviet MBTs are more compact, and have worse survivability compared to their Western counterparts.\n\nGun-launched ATGMs are accurate, reliable, and devastating to armor, but are extremely limited in ammo reserves and have long flight times."
+  },
+  {
+    "Name": "T80B",
+    "DisplayName": "T-80B",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "The T-80B is an offshoot of the T-64B series with a new hull sporting a gas turbine, allowing for much greater mobiltiy than its counterparts. \nKobra GLATGM and modern ammo prove this tank to be a real match for its western counterparts.\n\n<color=green><b>GUN: 2A46\nPROJECTILE: 125mm 3BM32\nPEN: 525mm\nARMOR: 550mm</b></color>\n<color=yellow><b>MISSILE: 9K112 Kobra\nRANGE: 4500m\nPEN: 400mm</b></color>",
+    "Tactics": "Soviet MBTs are more compact, and have worse survivability compared to their Western counterparts.\nGun-launched ATGMs are accurate, reliable, and devastating to armor, but are extremely limited in ammo reserves and have long flight times."
+  },
+  {
+    "Name": "T72",
+    "DisplayName": "T-72 Ural",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Early 1974 production variant of T-72, without composite turret armor and the original 2A26 cannon. Armor, survivability, and ammo are all poor, but its still a T-72.\n\n<color=green><b>GUN: 2A26\nPROJECTILE: 125mm 3BM9\nPEN: 275mm\nARMOR: 375mm</b></color>",
+    "Tactics": "Soviet MBTs are more compact, and have worse survivability compared to their Western counterparts.\n\nTanks requiring manual rangefinding using an optical rangefinder need much more time to acquire and fire at targets."
+  },
+  {
+    "Name": "T72A",
+    "DisplayName": "T-72A",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Upgraded T-72 variant with a new 2A46 gun, composite turret armor, and improved hull protection, alongside fancy new turret-mounted grenade launchers.\nBase standard for a useable modern MBT.\n\n<color=green><b>GUN: 2A46\nPROJECTILE: 125mm 3BM22\nPEN: 400mm\nARMOR: 450mm</b></color>",
+    "Tactics": "Soviet MBTs are more compact, and have worse survivability compared to their Western counterparts."
+  },
+  {
+    "Name": "T72AV",
+    "DisplayName": "T-72AV",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Upgraded T-72A slathered in Kontakt-1 ERA that marginally improves practical armor protection, but provides a huge boost in survivability.\nMore modern ammunition provides some distinguishing factor other than the ERA.\n\n<color=green><b>GUN: 2A46\nPROJECTILE: 125mm 3BM26\nPEN: 425mm\nARMOR: 500mm</b></color>",
+    "Tactics": "Kontakt-1 ERA bricks improve survivability dramatically, but falter to kinetic rounds."
+  },
+  {
+    "Name": "T72B1",
+    "DisplayName": "T-72B1",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Massive modernization of T-72A to bring it up to line with the very best in Pact armor, including massively improved armor, a better gun, and improved fire control.\n\n<color=green><b>GUN: 2A46M\nPROJECTILE: 125mm 3BM32\nPEN: 525mm\nARMOR: 550mm</b></color>",
+    "Tactics": "Soviet MBTs are more compact, and have worse survivability compared to their Western counterparts."
+  },
+  {
+    "Name": "T72B",
+    "DisplayName": "T-72B",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Main production variant of the \"barebones\" T-72B1, includes the Svir gun-launched ATGM, and Kontakt-1 ERA tiles.\n\n<color=green><b>GUN: 2A46M\nPROJECTILE: 125mm 3BM42\nPEN: 550mm\nARMOR: 575mm</b></color>\n<color=yellow><b>MISSILE: 9K120 Svir\nRANGE: 4500m\nPEN: 550mm</b></color>",
+    "Tactics": "Kontakt-1 ERA bricks improve survivability dramatically, but falter to kinetic rounds."
+  },
+  {
+    "Name": "T72BM",
+    "DisplayName": "T-72BM",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Modernization of T-72B with Kontakt-5 ERA modules with considerably better armor and survivability.\n\n<color=green><b>GUN: 2A46M\nPROJECTILE: 125mm 3BM42\nPEN: 550mm\nARMOR: 675mm</b></color>\n<color=yellow><b>MISSILE: 9K120 Svir\nRANGE: 4500m\nPEN: 550mm</b></color>",
+    "Tactics": "Kontakt-5 massively improves both armor and survivability of the tank.\nGun-launched ATGMs are accurate, reliable, and devastating to armor, but are extremely limited in ammo reserves and have long flight times."
+  },
+  {
+    "Name": "T80U",
+    "DisplayName": "T-80U",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Broad modernization of the T-80B into a cutting-edge kit of armor.\nArmor is first in class with the introduction of the new Kontakt-5 integrated ERA modules, and the new Refleks ATGM provides dramatically improved firepower over the Kobra. Better armor and firepower.\n\n<color=green><b>GUN: 2A46M-1\nPROJECTILE: 125mm 3BM42\nPEN: 550mm\nARMOR: 675mm</b></color>\n<color=yellow><b>MISSILE: 9K120 Refleks\nRANGE: 4500m\nPEN: 550mm</b></color>",
+    "Tactics": "Kontakt-5 massively improves both armor and survivability of the tank.\nGun-launched ATGMs are accurate, reliable, and devastating to armor, but are extremely limited in ammo reserves and have long flight times."
+  },
+  {
+    "Name": "T80UK",
+    "DisplayName": "T-80UK",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Upgrade of T-80U with revised armor scheme, an experimental new anti-tank round, and a revolutionary Shtora active protection system.\n\n<color=green><b>GUN: 2A46M-2\nPROJECTILE: 125mm 3BM46\nPEN: 650mm\nARMOR: 700mm</b></color>\n<color=yellow><b>MISSILE: 9K120 Refleks\nRANGE: 4500m\nPEN: 550mm</b></color>",
+    "Tactics": "Kontakt-5 massively improves both armor and survivability of the tank.\nInfrared jammers prevent older types of ATGMs from acquiring lock, but isnt useful against more advanced weapons.\n\nGun-launched ATGMs are accurate, reliable, and devastating to armor, but are extremely limited in ammo reserves and have long flight times."
+  },
+  {
+    "Name": "BDRM2",
+    "DisplayName": "BDRM-2",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Wheeled reconnaissance vehicle for scouting and anti-infantry work.",
+    "Tactics": "A machine gun provides some self-defense against air attack."
+  },
+  {
+    "Name": "BTR70",
+    "DisplayName": "BTR-70",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Wheeled troop transport designed for rapid deployment of motorized troops.",
+    "Tactics": "A machine gun provides some self-defense against air attack."
+  },
+  {
+    "Name": "9P122",
+    "DisplayName": "9P122",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Wheeled ATGM carrier with improved 9M14P missiles housed in a stylish retracting launcher.",
+    "Tactics": "The 6 ATGMs ready to fire and the 12 more in storage provide significant firepower against armor, especially when these are deployed in packs with armored protection."
+  },
+  {
+    "Name": "BMP1",
+    "DisplayName": "BMP-1",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Lightly armored mobile tracked transport with a 73mm HEAT cannon and 9M14 manual command ATGM.",
+    "Tactics": "Unlike the other mechanized transports, the BMP-1 lacks a self-defense anti-air gun, making it easy pickings from the air.\n\nThe 73mm HEAT is very dangerous to other transports on the ground, while the missile provides moderate firepower against tanks."
+  },
+  {
+    "Name": "BMP1P",
+    "DisplayName": "BMP-1P",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Lightly armored mobile tracked transport with a 73mm HEAT cannon and 9M113 semi-automatic command ATGM.",
+    "Tactics": "Unlike the other mechanized transports, the BMP-1 lacks a self-defense anti-air gun, making it easy pickings from the air.\n\nThe 73mm HEAT is very dangerous to other transports on the ground, while the missile provides great firepower against tanks."
+  },
+  {
+    "Name": "BMP2",
+    "DisplayName": "BMP-2",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Lightly armored mobile tracked transport with a 30mm autocannon and 9M113 semi-automatic command ATGM.",
+    "Tactics": "The BMP-2 has a fully automatic 30mm 2A42 autocannon, with high traverse rate and high elevation, meaning it can easily engage both ground and air targets.\n\nThe 30mm is dangerous to both vehicles and planes, and the ATGM provides great firepower against armor."
+  },
+  {
+    "Name": "BMD3",
+    "DisplayName": "BMD-3",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Lightweight, sophisticated IFV emphasizing firepower over protection.",
+    "Tactics": "The BMD-3 has the same turret as the BMP-2 with the multipurpose 2A42 autocannon, and the ATGM launcher fires the improved 9M113M missile with a tandem warhead for defeating heavy armor.\n\nThe 30mm is dangerous to both vehicles and planes, and the ATGM provides great firepower against armor."
+  },
+  {
+    "Name": "T72M",
+    "DisplayName": "T-72M GDR",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Export model T-72 with performance in-between a T-72 Ural and a T-72A. No composite armor, but has the optics and gun of the T-72A.\n\n<color=green><b>GUN: 2A46\nPROJECTILE: 125mm 3BM15\nPEN: 350mm\nARMOR: 375mm</b></color>",
+    "Tactics": "Soviet MBTs are more compact, and have worse survivability compared to their Western counterparts.\nEast German MBTs do not have modern ammunition."
+  },
+  {
+    "Name": "T72M1",
+    "DisplayName": "T-72M1 GDR",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Upgrade of T-72M to bring it in-line with a T-72A in armor performance, but is otherwise similar.\n\n<color=green><b>GUN: 2A46\nPROJECTILE: 125mm 3BM15\nPEN: 350mm\nARMOR: 450mm</b></color>",
+    "Tactics": "Soviet MBTs are more compact, and have worse survivability compared to their Western counterparts.\nEast German MBTs do not have modern ammunition."
+  },
+]

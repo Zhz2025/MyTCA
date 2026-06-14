@@ -1,0 +1,71 @@
+{
+  "Name": "Mig31",
+  "AllowedStores": [
+    {
+      "Store": "R73",
+      "MaxCountPerStation": {
+        "1": 2,
+        "2": 2
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R60Launcher",
+        "2": "Launchers/R60Launcher2"
+      }
+    },
+    {
+      "Store": "R27R",
+      "MaxCountPerStation": {
+        "1": 1,
+        "2": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "R27T",
+      "MaxCountPerStation": {
+        "2": 1,
+        "6": 1
+      },
+      "LauncherModelPaths": {}
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.6,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R27R",
+          "Count": 2
+        },
+        {
+          "Station": 2,
+          "Name": "R27R",
+          "Count": 2
+        }
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R73",
+          "Count": 2
+        },
+        {
+          "Station": 2,
+          "Name": "R73",
+          "Count": 2
+        }
+      ]
+    }
+  ]
+}

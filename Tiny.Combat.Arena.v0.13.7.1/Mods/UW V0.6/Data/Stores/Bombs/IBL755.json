@@ -1,0 +1,33 @@
+{
+    "Name": "IBL755",
+    "DisplayName": "IBL755",
+    "Description": "High Drag Anti-tank cluster bomb",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/bl755.fbx",
+    "DotColors": [ 215, 216, 210 ],
+    "Mass": 264.0,
+    "Length": 2.4,
+    "Diameter": 0.419,
+    "Drag": 0.2,
+    
+  "Warhead": {
+    "ArmTime": 2.0,
+    "BlastRadius": 13.0,
+    "ImpactDamage": 35,
+    "ImpactPenetration": 10,
+    "SplashDamage": 24,
+    "SplashPenetration": 1,
+    "Force": 59.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 300000.0,
+    "IsClusterMunition": true,
+    "BombletCount": 147,
+    "BombletSpread": 25.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ClusterAirBurst",
+    "Ground": "Effects/Explosion/ClusterGroundBurst",
+    "Water": "Effects/Impacts/WaterImpactSpike",
+    "CraterSize": "Small"
+  }
+}

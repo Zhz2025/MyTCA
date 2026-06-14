@@ -1,0 +1,76 @@
+{
+  "Name": "9M33M2",
+  "DisplayName": "SA-8B 9M33",
+  "Description": "Radar guided surface to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/9m33m2.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchMedium",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 126.3,
+  "Length": 3.158,
+  "Diameter": 0.206,
+  "Drag": 0.09,
+
+  "MotorStages": [
+    {
+      "Duration": 0.0,
+      "Delay": 0.05,
+      "Thrust": 0.0,
+      "Discard": "Cap",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 3.5,
+      "Delay": 0.0,
+      "Thrust": 35.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 10.5,
+      "Delay": 3.2,
+      "Thrust": 14.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 5.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 20.0,
+    "Proportionality": 50,
+    "MaxG": 25,
+    "Responsiveness": 1.3,
+    "MaxRange": 10300,
+    "EffectiveRange": 170000,
+    "SeekerDelay": 0.05,
+    "SeekerFOV": 80,
+    "MaxTurnRate": 14,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 0.6
+  },
+  "Warhead": {
+    "ArmTime": 3.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 170,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.3,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

@@ -1,0 +1,50 @@
+{
+    "Name": "AIM7C",
+    "DisplayName": "AIM-7C",
+    "Description": "Radar guided air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim7/aim7c/aim7c.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 172.1,
+    "Length": 3.6,
+    "Diameter": 0.200,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.0,
+      "Delay": 0.0,
+      "Thrust": 32.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 15,
+    "MaxRange": 26000,
+    "EffectiveRange": 12000,
+    "SeekerDelay": 2.00,
+    "SeekerFOV": 30,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 210,
+    "CountermeasureRate": 1.5
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

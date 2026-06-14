@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "PaveSpike",
+    "DisplayName": "AN/AVQ-23 Pave Spike",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "Pylon mounted TV camera pod with laser rangefinder/designator.",
+    "Tactics": "Targeting pods are used for guiding laser-guided munitions, or for identifying ground targets at range/night."
+  },
+  {
+    "Name": "APK9",
+    "DisplayName": "APK-9",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "Pylon mounted datalink pod for Kh-59.",
+    "Tactics": "Datalink pods are historically \"required\" to use their associated weapons. Nobody is gonna stop you if you dont use it though.\n\nPromise."
+  },
+  {
+    "Name": "Delta-NG",
+    "DisplayName": "Delta-NG",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "Pylon mounted datalink pod for Kh-23M.",
+    "Tactics": "Datalink pods are historically \"required\" to use their associated weapons. Nobody is gonna stop you if you dont use it though.\n\nPromise."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "Name": "M118",
+  "DisplayName": "M118",
+  "Description": "Low drag 3000lb unguided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/m118/m-118.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 1369.7,
+  "Length": 4.71,
+  "Diameter": 0.616,
+  "Drag": 0.03,
+  
+  "Warhead": {
+    "ArmTime": 3.0,
+    "BlastRadius": 240.0,
+    "ImpactDamage": 4000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 1200,
+    "Force": 24000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Huge"
+  }
+}

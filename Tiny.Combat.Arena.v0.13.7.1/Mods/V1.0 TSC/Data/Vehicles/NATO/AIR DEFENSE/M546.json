@@ -1,0 +1,110 @@
+{
+  "Name": "M546",
+  "ModelPath": "assets/tsc/vehicles/nato/m546.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 80,
+  "Armor": 1,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "SAM",
+  "IsStatic": false,
+  "IsImportant": false,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radiation": 0,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 2.2,
+    "Width": 2.6,
+    "Length": 4.8
+  },
+  "Movement": {
+    "MaxSpeed": 18,
+    "Acceleration": 8,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Sensors": [
+    {
+      "Name": "Radar",
+      "MountPoint": "radar",
+      "Domain": "Air",
+      "MaxRange": 45000,
+      "EffectiveRange": 28000,
+      "MinAltitude": 4,
+      "Detectability": 1.0,
+      "FieldOfView": 360
+    }
+  ],
+  "Spinners": [
+    {
+      "PartName": "SRadar",
+      "Speed": [0, 180, 0]
+    }
+	],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "MIM46A",
+        "FireDelay": 8,
+        "LaunchSpeed": 140,
+        "ReloadTime": 120,
+        "ReloadCount": -1,
+        "HideMunition": false
+      },
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "TurretBase",
+        "TurretElevation": "TurretRails",
+        "LauncherMounts": ["Mount1", "Mount2", "Mount3", "Mount4", "Mount5", "Mount6", "Mount7", "Mount8", "Mount9", ]
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 2,
+        "PassiveResponseTime": 5,
+        "MaxRange": 11000,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+          "AimTimeMin": 1,
+          "AimTimeMax": 5
+      },
+      "Motion": {
+        "ElevationSpeed": 15,
+        "Elevation": 70,
+        "Depression": 0,
+        "TraverseSpeed": 30,
+        "IsTraverseLimited": false
+      }
+    }
+  ]
+}

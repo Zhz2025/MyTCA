@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "MW-1",
+    "DisplayName": "MW-1 KB 44",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "A cluster munition dispenser the MW-1 is meant to spread and dispersed munitions for mostly anti runway strike but it can be used for more conventional attacks.",
+    "Tactics": "The MW-1 Is great for disabling bases and pestering convoys at lower altitudes and generally works better at low altitudes comparative to other cluster munitions."
+  },
+  {
+    "Name": "BL755",
+    "DisplayName": "BL-755",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "The BL-755 a medium sized cluster bomb meant for specifically disabling soviet AA and earlier soviet armour while it does its job well it struggles a little more against the T-72 and the T-80s the soviets are operating.",
+    "Tactics": "This weapon is perfect for harassing and destroying convoys and bases from higher altitudes than its contemporaries."
+  },
+  {
+    "Name": "IBL755",
+    "DisplayName": "IBL-755",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "The IBL-755 is a later modification of the BL-755 adding retarding parachutes to the cluster munitions making them more effective against soviet armour and allowing for lower altitudes strikes.",
+    "Tactics": "This weapon is perfect for harassing and destroying convoys and bases from lower altitudes than its contemporaries as well as works as a good anti tank munition."
+  }
+]

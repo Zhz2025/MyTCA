@@ -1,0 +1,62 @@
+{
+  "Name": "AIM23C",
+  "DisplayName": "AIM-23C HAWK", //HOMING ALL THE WAY KILLER//
+  "Description": "Tactical anti-aircraft missile system targeting tactical aircraft.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/hawk/aim23c.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+  "Mass": 640.5,
+  "Length": 5.03,
+  "Diameter": 0.38,
+  "Drag": 0.03,
+
+  "MotorStages": [
+    {
+      "Duration": 4.5,
+      "Delay": 0.0,
+      "Thrust": 71.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 26.0,
+      "Delay": 0.0,
+      "Thrust": 13.3,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance":
+  {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 15.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 18,
+    "MaxRange": 140000,
+    "EffectiveRange": 120000,
+    "SeekerFOV": 90,
+    "SeekerDelay": 1.0,
+    "MaxTurnRate": 26,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100,
+    "CountermeasureRate": 1.2
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 60.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 160
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  }
+}

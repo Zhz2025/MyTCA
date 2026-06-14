@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "L15B",
+    "DisplayName": "L-15B",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "Hongdu L-15 Falcon, is a supersonic advanced jet trainer and light combat aircraft developed by Hongdu Aviation Industry Corporation. It is used by the People's Liberation Army Air Force (PLAAF) as a lead-in fighter trainer",
+    "Tactics": "Multirole BUT best for Air to Air combat for now.."
+  }
+]

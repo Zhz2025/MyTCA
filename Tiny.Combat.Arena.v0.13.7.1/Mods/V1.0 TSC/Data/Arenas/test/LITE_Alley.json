@@ -1,0 +1,125 @@
+{
+  "Name": "LITE_Alley",
+  "Map": "ActionIsland2",
+  "Description": "zhz adaption:Demonstration mission to showcase new TSC vehicles and for practicing countering AA.\n\nEnhanced performance version with significantly less units.",
+  "Thumbnail": "MapThumbnails/C01/T01",
+  "StartTimeHours": 11.0,
+  "TimePasses": true,
+
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": ["USA"],
+  "CoalitionsRed": ["USSR"],
+
+  "InitialCamPosition": [-4481, 10, -805],
+
+  "SelectedAircraft": "F-16C 50",
+  "PlayableAircraft": [
+    "AV8B",
+    "F-16C 50",
+    "F-16A",
+    "F-18E"
+  ],
+  "PlayerLoadout": "Clean",
+  "PilotsAvailable": 80,
+
+  "Objectives": [
+    {"Name": "DisableShou", "DisplayName": "Disable Shou Airbase", "Unit": "_Player", "Goal": "Disable", "Target": "Toramaru", "StarsAwarded": 2, "IsPrimary": true},
+    {"Name": "CaptureShou", "DisplayName": "Capture Shou Airbase", "Unit": "_Player", "Goal": "Capture", "Target": "Toramaru", "StarsAwarded": 1, "IsPrimary": true},
+  ],
+
+  "UseTickets": true,
+  "TicketsBlue": 30000,
+  "TicketsRed": 30000,
+
+  "Homebase": "Byakuren",
+  "StrategicTargets": [
+    {
+      "MapName": "Nazrin",
+      "DisplayName": "Nazrin Army Airfield",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 1500,
+      "MaxSupply": 1500,
+      "Airfield": {
+        
+      },
+      "Groups": [
+        
+      ],
+      "Links": [
+        "Byakuren",
+        "Toramaru",
+        "Nazrin"
+      ]
+    },
+    {
+      "MapName": "Byakuren",
+      "DisplayName": "Sand Island Airfield",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 100,
+      "MaxSupply": 100,
+      "Groups": [
+      ],
+      "Airfield": {
+        "MapName": "SandIslandBase",
+        "DefensiveFlights": [
+        ]
+      },
+      "Links": [
+        "Nazrin"
+      ]
+    },
+    {
+      "MapName": "Ichirin",
+      "DisplayName": "Ichirin Army Garrison",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 1000,
+      "MaxSupply": 1000,
+      "IsInvincible": false,
+      "Groups": [
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA9", "Mission": "DefendAA", "GroupSize": 2, "GroupCount": 1, "BuildTime": 300, "Cost": 1},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ShilkaM3", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 2, "BuildTime": 300, "Cost": 1},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T72A", "Mission": "Attack", "GroupSize": 3, "GroupCount": 2, "BuildTime": 10, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BTR70", "Mission": "Attack", "GroupSize": 4, "GroupCount": 2, "BuildTime": 10, "Cost": 10}
+      ],
+      "Airfield": { },
+      "Links": [
+        "Toramaru",
+        "Nazrin"
+      ]
+    },
+    {
+      "MapName": "Toramaru",
+      "DisplayName": "Shou Airbase",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 1500,
+      "MaxSupply": 1500,
+      "Groups": [
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-10A", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 1, "BuildTime": 240, "Cost": 300},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-10A", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 1, "BuildTime": 240, "Cost": 300},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-6C", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 1, "BuildTime": 240, "Cost": 300},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-6C", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 1, "BuildTime": 240, "Cost": 300},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA9", "Mission": "DefendAA", "GroupSize": 2, "GroupCount": 1, "BuildTime": 60, "Cost": 20},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ShilkaM3", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 2, "BuildTime": 60, "Cost": 20}
+        
+      ],
+      "Airfield": {
+        "MapName": "ToramaruAirfield",
+        "DefensiveFlights": [
+        
+        ]
+      },
+      "Links": [
+        "Nazrin",
+        "Ichirin"
+      ]
+    }
+  ]
+}

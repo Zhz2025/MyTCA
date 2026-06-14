@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "RS1U",
+    "DisplayName": "RS-1U",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Early Soviet short-range beam-riding AAM.",
+    "Tactics": "Command guided AAMs have poor tracking abilities, so its best to fire them from behind, and against targets not maneuvering much.\n\nFirst Soviet AAM. Performs poorly against anything that isnt a bomber from the rear quarter."
+  },
+  {
+    "Name": "RS2U",
+    "DisplayName": "RS-2U",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Early Soviet short-range beam-riding AAM.",
+    "Tactics": "Command guided AAMs have poor tracking abilities, so its best to fire them from behind, and against targets not maneuvering much.\n\nThe 2U modification is a total rebuild of most of the missile, allowing for greater accuracy against tactical aircraft."
+  },
+  {
+    "Name": "RS2US",
+    "DisplayName": "RS-2US",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Early Soviet short-range beam-riding AAM.",
+    "Tactics": "Command guided AAMs have poor tracking abilities, so its best to fire them from behind, and against targets not maneuvering much.\n\nThe 2US modification has an increased launch envelope and longer range compared to its earlier counterparts."
+  },
+  {
+    "Name": "R55A",
+    "DisplayName": "R-55A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Early Soviet short-range IR AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nRebuild of the front end of an RS-2U with a rear-aspect cooled IR seeker. Generally decent performance missile with an underwhelming airframe."
+  },
+  {
+    "Name": "R55M",
+    "DisplayName": "R-55M",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet short-range IR AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nAll-aspect modification of R-55A, with mildly improved (yet still poor) countermeasure resistance. Keeps the underwhelming airframe."
+  }
+]

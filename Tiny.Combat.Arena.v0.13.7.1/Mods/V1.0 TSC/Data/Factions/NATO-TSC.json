@@ -1,0 +1,253 @@
+{
+  "Name": "USA",
+  "Coalition": "Blue",
+  "DisplayName": "US - TSC",
+  "DisplayColor": [ 144, 203, 255 ],
+
+  "Formations": [
+    {
+      "Name": "Armor M60A1",
+      "ShortName": "M60A1",
+      "DisplayName": "Armored - M60A1",
+      "Groups": [
+        {"Unit": "M60A1", "Count": "4"},
+        {"Unit": "M60A1", "Count": "4"},
+        {"Unit": "M60A1", "Count": "4"},
+        {"Unit": "M60A1", "Count": "2"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor M60A3",
+      "ShortName": "M60A3",
+      "DisplayName": "Armored - M60A3",
+      "Groups": [
+        {"Unit": "M60A3", "Count": "4"},
+        {"Unit": "M60A3", "Count": "4"},
+        {"Unit": "M60A3", "Count": "4"},
+        {"Unit": "M60A3", "Count": "2"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor M1",
+      "ShortName": "M1",
+      "DisplayName": "Armored - M1",
+      "Groups": [
+        {"Unit": "M1", "Count": "4"},
+        {"Unit": "M1", "Count": "4"},
+        {"Unit": "M1", "Count": "4"},
+        {"Unit": "M1", "Count": "2"},
+        {"Unit": "M113", "Count": "2"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor IPM1",
+      "ShortName": "IPM1",
+      "DisplayName": "Armored - IPM1",
+      "Groups": [
+        {"Unit": "M1IP", "Count": "4"},
+        {"Unit": "M1IP", "Count": "4"},
+        {"Unit": "M1IP", "Count": "4"},
+        {"Unit": "M1IP", "Count": "2"},
+        {"Unit": "M2", "Count": "2"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor M1A1",
+      "ShortName": "M1A1",
+      "DisplayName": "Armored - M1A1",
+      "Groups": [
+        {"Unit": "M1A1", "Count": "4"},
+        {"Unit": "M1A1", "Count": "4"},
+        {"Unit": "M1A1", "Count": "4"},
+        {"Unit": "M1A1", "Count": "2"},
+        {"Unit": "M2", "Count": "2"},
+        {"Unit": "M247", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor M1A1HA",
+      "ShortName": "M1A1HA",
+      "DisplayName": "Armored - M1A1HA",
+      "Groups": [
+        {"Unit": "M1A1HA", "Count": "4"},
+        {"Unit": "M1A1HA", "Count": "4"},
+        {"Unit": "M1A1HA", "Count": "4"},
+        {"Unit": "M1A1HA", "Count": "2"},
+        {"Unit": "M2", "Count": "2"},
+        {"Unit": "M247", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor M1A1HC",
+      "ShortName": "M1A1HC",
+      "DisplayName": "Armored - M1A1HC",
+      "Groups": [
+        {"Unit": "M1A1HC", "Count": "4"},
+        {"Unit": "M1A1HC", "Count": "4"},
+        {"Unit": "M1A1HC", "Count": "4"},
+        {"Unit": "M1A1HC", "Count": "2"},
+        {"Unit": "M2", "Count": "2"},
+        {"Unit": "M247", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor M1A2",
+      "ShortName": "M1A2",
+      "DisplayName": "Prototype - M1A2",
+      "Groups": [
+        {"Unit": "M1A2", "Count": "4"},
+        {"Unit": "M1A2", "Count": "4"},
+        {"Unit": "M1A2", "Count": "2"},
+        {"Unit": "M2", "Count": "4"},
+        {"Unit": "M2ADATS", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Mechanized M113",
+      "ShortName": "M113",
+      "DisplayName": "Mechanized - M113",
+      "Groups": [
+        {"Unit": "M60A3", "Count": "2"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M163", "Count": "1"},
+        {"Unit": "M48Chap", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Mechanized M2",
+      "ShortName": "M2",
+      "DisplayName": "Mechanized - M2",
+      "Groups": [
+        {"Unit": "M1", "Count": "2"},
+        {"Unit": "M2", "Count": "4"},
+        {"Unit": "M2", "Count": "4"},
+        {"Unit": "M2", "Count": "4"},
+        {"Unit": "M247", "Count": "1"},
+        {"Unit": "M48Chap", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Mechanized Mixed",
+      "ShortName": "MechMix",
+      "DisplayName": "Mechanized - Combined Division",
+      "Groups": [
+        {"Unit": "M1IP", "Count": "4"},
+        {"Unit": "M2", "Count": "4"},
+        {"Unit": "M2", "Count": "4"},
+        {"Unit": "M2", "Count": "4"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M163", "Count": "2"},
+        {"Unit": "M48Chap", "Count": "2"},
+        {"Unit": "M727B", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SPAAG M163",
+      "ShortName": "M163",
+      "DisplayName": "AAA - M163",
+      "Groups": [
+        {"Unit": "M163", "Count": "2"},
+        {"Unit": "M60A1", "Count": "3"},
+        {"Unit": "M113", "Count": "3"},
+        {"Unit": "M163", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SPAAG M247",
+      "ShortName": "M247",
+      "DisplayName": "AAA - M247",
+      "Groups": [
+        {"Unit": "M247", "Count": "2"},
+        {"Unit": "M1", "Count": "2"},
+        {"Unit": "M2", "Count": "3"},
+        {"Unit": "M247", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SPAAG ADATS",
+      "ShortName": "M2ADATS",
+      "DisplayName": "SPAAG/SAM(CMD) - Bradley ADATS",
+      "Groups": [
+        {"Unit": "M2ADATS", "Count": "2"},
+        {"Unit": "M1A1HC", "Count": "2"},
+        {"Unit": "M2", "Count": "3"},
+        {"Unit": "M2ADATS", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SAM M48",
+      "ShortName": "M48",
+      "DisplayName": "SAM(IR) - M48",
+      "Groups": [
+        {"Unit": "M48Chap", "Count": "1"},
+        {"Unit": "M113", "Count": "3"},
+        {"Unit": "M48Chap", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "SAM HAWK",
+      "ShortName": "M727",
+      "DisplayName": "SAM(RDR) - HAWK",
+      "Groups": [
+        {"Unit": "M727", "Count": "2"},
+        {"Unit": "M113", "Count": "3"},
+        {"Unit": "M727", "Count": "2"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "SAM IHAWK",
+      "ShortName": "M727B",
+      "DisplayName": "SAM(RDR) - I-HAWK",
+      "Groups": [
+        {"Unit": "M727B", "Count": "2"},
+        {"Unit": "M113", "Count": "3"},
+        {"Unit": "M727B", "Count": "2"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "SAM ECCMHAWK",
+      "ShortName": "M727C",
+      "DisplayName": "SAM(RDR) - ECCM-HAWK",
+      "Groups": [
+        {"Unit": "M727C", "Count": "2"},
+        {"Unit": "M247", "Count": "3"},
+        {"Unit": "M727C", "Count": "2"},
+        {"Unit": "M247", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "SAM IRHAWK",
+      "ShortName": "M727D",
+      "DisplayName": "SAM(IR) - IR-HAWK",
+      "Groups": [
+        {"Unit": "M727D", "Count": "2"},
+        {"Unit": "M113", "Count": "3"},
+        {"Unit": "M727D", "Count": "2"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "SAM MK4",
+      "ShortName": "Mk4D",
+      "DisplayName": "SAM(RDR) - RIM-2D Marine Terrier",
+      "Groups": [
+        {"Unit": "Mk4F", "Count": "2"},
+        {"Unit": "M60A3", "Count": "3"},
+        {"Unit": "M727B", "Count": "1"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+  ]
+}

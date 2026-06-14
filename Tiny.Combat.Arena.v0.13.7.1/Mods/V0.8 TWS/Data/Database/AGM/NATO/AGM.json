@@ -1,0 +1,226 @@
+[
+  {
+    "Name": "AGM12A",
+    "DisplayName": "AGM-12A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Command guided anti-surface missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "Early command guided missile. Ill-suited for moving targets, attempt to relegate this weapon strictly for use against static targets."
+  },
+  {
+    "Name": "AGM12B",
+    "DisplayName": "AGM-12B",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Command guided anti-surface missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "Early command guided missile. This variant has an improved radio link, although its performance still leaves much to be desired."
+  },
+  {
+    "Name": "AGM12B_PF",
+    "DisplayName": "AGM-12B (PF)",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Command guided anti-surface missile. Has a proximity fuze for use against light-skinned targets.",
+    "Tactics": "Early command guided missile. This subvariant includes a proximity fuze for use against infantry, but since i dont happen to see any around i dont think i'll mind if you shoot MiGs with it. ;D"
+  },
+  {
+    "Name": "AGM12C",
+    "DisplayName": "AGM-12C",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Command guided anti-surface missile. Has a very large 1000 pound warhead.",
+    "Tactics": "Early command guided missile. This variant is much larger, further reaching, and deadlier than its smaller counterpart, requiring less accurate shots to obliterate more targets."
+  },
+  {
+    "Name": "AGM12C_CW",
+    "DisplayName": "AGM-12C (CW)",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Command guided anti-surface missile. Has a cluster warhead including 325 antipersonnel bomblets.",
+    "Tactics": "Early command guided missile. This variant, too, is suited against infantry and open-topped vehicles given its damage over an extreme area."
+  },
+  {
+    "Name": "AGM12E",
+    "DisplayName": "AGM-12E",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Command guided anti-surface missile. Has a very large 1000 pound warhead.",
+    "Tactics": "The ultimate variant of the command-guided AGM-12 series. This one includes a further improved guidance unit and motor for an extended reach."
+  },
+  {
+    "Name": "AGM12E_CW",
+    "DisplayName": "AGM-12E (CW)",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Command guided anti-surface missile. Has a cluster warhead including 325 antipersonnel bomblets.",
+    "Tactics": "The ultimate variant of the command-guided AGM-12 series. This one includes a further improved guidance unit and motor for an extended reach."
+  },
+  {
+    "Name": "AGM79A",
+    "DisplayName": "AGM-79A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Electro-optically guided long-range AGM. Includes a 1300lb thermobaric airburst warhead.",
+    "Tactics": "Based upon the Bullpup, this missile has an airburst thermobaric warhead to deliver devastating effects against spread out less hardened targets, but struggles against armor."
+  },
+  {
+    "Name": "AGM79B",
+    "DisplayName": "AGM-79B",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Electro-optically guided long-range AGM. Includes a 1300lb semi-armor-piercing warhead for use against hardened targets.",
+    "Tactics": "Based upon the Bullpup, this missile has an armor-piercing warhead powerful enough to cripple a heavy warship in a single blow, and therefore suffers with spread out targets."
+  },
+  {
+    "Name": "AGM83A",
+    "DisplayName": "AGM-83A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Laser-guided anti-surface missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "While this weapon could be considered a side-grade to the AGM-65 series, the high speed and advanced guidance unit make up for the lacklustre warhead."
+  },
+  {
+    "Name": "AGM65A",
+    "DisplayName": "AGM-65A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65B",
+    "DisplayName": "AGM-65B",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65D",
+    "DisplayName": "AGM-65D",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65D2",
+    "DisplayName": "AGM-65D II",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65E",
+    "DisplayName": "AGM-65E",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Laser guided anti-tank missile. Has a semi armor-piercing warhead made to destroy bunkers and damage ships, but still retains potent anti-ground abilities.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65E2",
+    "DisplayName": "AGM-65E II",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Laser guided anti-tank missile. Has a semi armor-piercing warhead made to destroy bunkers and damage ships, but still retains potent anti-ground abilities.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65F",
+    "DisplayName": "AGM-65F",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Laser guided anti-tank missile. Has a semi armor-piercing warhead made to destroy bunkers and damage ships, but still retains potent anti-ground abilities.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65G",
+    "DisplayName": "AGM-65G",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65G2",
+    "DisplayName": "AGM-65G II",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65H",
+    "DisplayName": "AGM-65H",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a semi armor-piercing warhead made to destroy bunkers and damage ships, but still retains potent anti-ground abilities.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM65K",
+    "DisplayName": "AGM-65K",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "AGM114A",
+    "DisplayName": "AGM-114A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Lightweight dedicated anti-tank laser-guided missile with good range and top-attack capabilities.",
+    "Tactics": "Hellfires loft above their targets to attack the roofs of targets, negating any advantage of front or side armor."
+  },
+  {
+    "Name": "AGM114B",
+    "DisplayName": "AGM-114B",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Lightweight dedicated anti-tank laser-guided missile with good range and top-attack capabilities.\n\nNavy version now comes in black.",
+    "Tactics": "Hellfires loft above their targets to attack the roofs of targets, negating any advantage of front or side armor."
+  },
+  {
+    "Name": "AGM114F",
+    "DisplayName": "AGM-114F",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Lightweight dedicated anti-tank laser-guided missile with good range and top-attack capabilities.\n\nEnhanced range and warhead allows for easier engagements of modern armor.",
+    "Tactics": "Hellfires loft above their targets to attack the roofs of targets, negating any advantage of front or side armor."
+  },
+  {
+    "Name": "AGM114K",
+    "DisplayName": "AGM-114K-2A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Lightweight dedicated anti-tank laser-guided missile with good range and top-attack capabilities.\n\nFurther enhanced range and guidance package.",
+    "Tactics": "Hellfires loft above their targets to attack the roofs of targets, negating any advantage of front or side armor."
+  },
+  {
+    "Name": "AGM114L",
+    "DisplayName": "AGM-114L",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Lightweight dedicated anti-tank active-radar-guided missile with good range and top-attack capabilities.\n\nActive radar seeker allows for true fire-and-forget launches, while also providing long range all-weather abilities.",
+    "Tactics": "Hellfires loft above their targets to attack the roofs of targets, negating any advantage of front or side armor."
+  },
+  {
+    "Name": "AGM114R",
+    "DisplayName": "AGM-114R",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Lightweight dedicated anti-vehicle laser-guided missile with good range and top-attack capabilities. Augmented sleeve warhead provides a splash effect against bunched up targets.",
+    "Tactics": "Hellfires loft above their targets to attack the roofs of targets, negating any advantage of front or side armor."
+  },
+  {
+    "Name": "AGM114R9X",
+    "DisplayName": "AGM-114R-9X",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Lightweight dedicated assassination missile with good range and top-attack capabilities.",
+    "Tactics": "Pretends to be a samurai in its spare time. Sometimes dreams of being a blender."
+  }
+]

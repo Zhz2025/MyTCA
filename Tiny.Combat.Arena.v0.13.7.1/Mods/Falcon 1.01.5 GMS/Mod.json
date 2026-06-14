@@ -1,0 +1,6 @@
+{
+  "Name": "F16",
+  "DisplayName": "F-16A Fighting Falcon",
+  "Description:": "Adds the F-16 Fighting Falcon.",
+  "Assets": [ "F16" ]
+}

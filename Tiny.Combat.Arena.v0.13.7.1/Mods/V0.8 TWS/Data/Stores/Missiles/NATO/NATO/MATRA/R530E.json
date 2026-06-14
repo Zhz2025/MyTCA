@@ -1,0 +1,58 @@
+{
+    "Name": "R530E",
+    "DisplayName": "R530E",
+    "Description": "IR guided air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/matra/r530e.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 185.2,
+    "Length": 3.12,
+    "Diameter": 0.263,
+    "Drag": 0.07,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.7,
+      "Delay": 0.0,
+      "Thrust": 34.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 6.5,
+      "Delay": 2.7,
+      "Thrust": 4.12,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 25,
+    "MaxG": 15,
+    "MaxRange": 19000,
+    "EffectiveRange": 3125,
+    "SeekerDelay": 3.0,
+    "SeekerFOV": 36,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 2.3
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 25.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 210,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 8,
+    "SelfDestruct": 30
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

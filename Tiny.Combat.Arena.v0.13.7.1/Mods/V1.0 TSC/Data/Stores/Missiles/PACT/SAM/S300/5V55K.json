@@ -1,0 +1,75 @@
+{
+  "Name": "5V55K", //S-300P//
+  "DisplayName": "SA-10A Grumble",
+  "Description": "Tactical anti-aircraft missile system targeting tactical aircraft.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/5v55k.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 54, 63, 54 ],
+  "Mass": 1478.2,
+  "Length": 6.8,
+  "Diameter": 0.5,
+  "Drag": 0.14,
+
+  "MotorStages": [
+    {
+      "Duration": 0.0,
+      "Delay": 0.0,
+      "Thrust": 0.0,
+      "Discard": "Cap",
+      "FXParent": "MotorCap",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 0.20,
+      "Delay": 0.1,
+      "Thrust": -230.0,
+      "FXParent": "MotorCap",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 8.0,
+      "Delay": 1.5,
+      "Thrust": 210.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Command",
+    "Navigation": "Loft",
+    "LoftAngleMax": 10.0,
+    "LoftMinTTI": 1.0,
+    "LoftMaxTTI": 5.0,
+	"Responsiveness": 0.7,
+    "MaxG": 25,
+    "MaxRange": 75000,
+    "EffectiveRange": 999999999, //guided by radar set//
+    "SeekerFOV": 180,
+    "SeekerDelay": 1.2,
+    "MaxTurnRate": 80,
+    "SpeedOptimal": 301,
+    "SpeedMinimum": 300
+  },
+  "Warhead": {
+    "ArmTime": 4.5,
+    "BlastRadius": 80.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 250,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 70
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 1.0,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

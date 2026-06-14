@@ -1,0 +1,137 @@
+{
+  "Name": "M150",
+  "ModelPath": "assets/tsc/vehicles/nato/m150.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 90,
+  "Armor": 1,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "Vehicle",
+  "IsStatic": false,
+  "IsImportant": false,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radiation": 0,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 2.2,
+    "Width": 2.6,
+    "Length": 4.8
+  },
+  "Movement": {
+    "MaxSpeed": 20,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "BGM71C",
+        "FireDelay": 15,
+        "LaunchSpeed": 25,
+        "ReloadTime": 16,
+        "ReloadCount": -1,
+        "HideMunition": true
+      },
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "TOWturret",
+        "TurretElevation": "TOW",
+        "LauncherMounts": ["fire1"]
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 2,
+        "PassiveResponseTime": 4,
+        "MaxRange": 3750,
+        "PriorityType": "Armor",
+        "CanTargetAircraft": false,
+        "CanTargetVehicles": true,
+        "CanTargetShips": true,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+          "AimTimeMin": 1,
+          "AimTimeMax": 3
+      },
+      "Motion": {
+        "ElevationSpeed": 15,
+        "Elevation": 45,
+        "Depression": 0,
+        "TraverseSpeed": 30,
+        "IsTraverseLimited": false
+      }
+    },
+    {
+      "Weapon": "M2",
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "M2",
+        "TurretElevation": "M2",
+        "Barrels": [
+          {"Barrel": "M2", "FirePoint": "fire2"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 90,
+        "Elevation": 60,
+        "Depression": 10,
+        "TraverseSpeed": 90,
+        "IsTraverseLimited": true,
+        "LeftLimit": 195,
+        "RightLimit": 150
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 3,
+        "MaxRange": 1000,
+        "PriorityType": "Vehicle",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 2,
+        "BurstLength": 8,
+        "BurstDelay": 2.5
+      },
+      "Error": {
+        "Leading": 50,
+        "EffectiveRange": 150,
+        "FalloffRange": 450,
+        "FalloffError": 50,
+        "OffsetSpeed": 0.3
+      },
+      "Recoil": { }
+    }
+  ]
+}

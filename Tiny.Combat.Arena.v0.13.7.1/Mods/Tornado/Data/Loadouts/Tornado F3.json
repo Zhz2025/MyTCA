@@ -1,0 +1,310 @@
+{
+  "Name": "Tornado F3",
+  "AmmoBelts": [
+    {
+      "Name": "Air Targets",
+      "Ammo": ["DM21", "DM21", "DM21", "DM21", "DM13"]
+    },
+    {
+      "Name": "Tracer",
+      "Ammo": ["DM13"]
+    },
+    {
+      "Name": "Stealth",
+      "Ammo": ["DM21"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "AIM9M9",
+      "MaxCountPerStation": {
+        "-1": 1,
+        "6": 1,
+        "-6": 1,
+        "-5": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail"
+      }
+    },
+    {
+      "Store": "AIM132A",
+      "MaxCountPerStation": {
+        "-1": 1,
+        "6": 1,
+        "-6": 1,
+        "-5": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail"
+      }
+    },
+    {
+      "Store": "AGM88A",
+      "MaxCountPerStation": {
+        "-2": 1,
+        "-4": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R3Launcher"
+      }
+    },
+    {
+      "Store": "1500ltrL",
+      "MaxCountPerStation": {
+        "1": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "1500ltrR",
+      "MaxCountPerStation": {
+        "5": 1
+      },
+      "LauncherModelPaths": {}
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 1.0,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.4,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9M9",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Modern Dogfight",
+      "NormalizedFuel": 0.4,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM132A",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM132A",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM132A",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM132A",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "Skyflash6000alt",
+          "Count": 1
+        },
+        {
+          "Station": -2,
+          "Name": "Skyflash6000alt",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "Skyflash6000alt",
+          "Count": 1
+        },
+        {
+          "Station": -4,
+          "Name": "Skyflash6000alt",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9M9",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Ranged Superiority",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "1500ltrL",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "Skyflash6000alt",
+          "Count": 1
+        },
+        {
+          "Station": -2,
+          "Name": "Skyflash6000alt",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "Skyflash6000alt",
+          "Count": 1
+        },
+        {
+          "Station": -4,
+          "Name": "Skyflash6000alt",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "1500ltrR",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9M9",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Modern Superiority",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM132A",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM132A",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        },
+        {
+          "Station": -2,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        },
+        {
+          "Station": -4,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM132A",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM132A",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": -2,
+          "Name": "AGM88A",
+          "Count": 1
+        },
+        {
+          "Station": -4,
+          "Name": "AGM88A",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM9M9",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9M9",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1566 @@
+{
+  "Name": "CT07",
+  "Map": "ActionIsland2",
+  "Description":"An arena version of the current sand island(actionisaland2)\n\ntype onlytheharrier in the menu to play with aircraft mods",
+  "Tactical": "As a <color=white>CAS unit</color>, your main task is to destroy <color=red>ground units</color> that poses a threat to your <color=blue>ground allies</color>, your main task is to provide <color=yellow>support</color>. Not eliminate many targets as much as possible.\n\n<color=white>Take your time</color> identify important targets that are blocking your allies pushing to victory",
+  "Thumbnail": "",
+  "StartTimeHours": 10.0,
+  "TimePasses": true,
+
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": ["USA"],
+  "CoalitionsRed": ["USSR"],
+
+  "InitialCamPosition": [
+    -20405.0,
+    15.0,
+    -13068.0
+  ],
+
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B",
+	"F4E",
+	"F5E"
+  ],
+  "PlayerLoadout": "Strike",
+  "PlayerAmmoBelt": "Armor Piercing",
+  "PilotsAvailable": 3,
+
+  "Objectives": [
+    {
+      "Name": "Weaken",
+      "DisplayName": "Weaken ground forces",
+      "Unit": "",
+      "Goal": "RedTicketsLessThan",
+      "Value": 250,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+	{
+      "Name": "Capturemur",
+      "DisplayName": "Capture Murasa",
+      "Unit": "",
+      "Goal": "Capture",
+      "Target": "Murasa",
+      "Value": 1,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+	{
+      "Name": "Capturetor",
+      "DisplayName": "Capture Toramaru",
+      "Unit": "",
+      "Goal": "Capture",
+      "Target": "Toramaru",
+      "Value": 1,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+	
+	{
+      "Name": "CaptureRS",
+      "DisplayName": "Capture Retreat",
+      "Unit": "",
+      "Goal": "Capture",
+      "Target": "LastLine",
+      "Value": 1,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+  ],
+
+  "UseTickets": true,
+  "TicketsBlue": 500,
+  "TicketsRed": 500,
+
+  "Homebase": "Nazrin",
+  "StrategicTargets": [
+	{
+      "MapName": "Nue",
+      "DisplayName": "Nue Expeditionary Airstrip",
+	  "HudName": "H2",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 0,
+      "MaxSupply": 0,
+      "IsInvincible": false,
+      "Airfield": {
+        "MapName": "SandIslandBase",
+		"DefensiveFlights": [
+		]
+      },
+      "Groups": [
+	  
+      ],
+      "Links": [
+      ], "ClearDefaultLinks": true
+    },
+    {
+      "MapName": "Byakuren",
+      "DisplayName": "Sand Island Airfield",
+	  "HudName": "H1",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 50, 
+      "MaxSupply": 50,
+      "IsInvincible": false,
+      "Groups": [ ],
+      "Airfield": {
+        "MapName": "SandIslandBase",
+		"DefensiveFlights": []
+      },
+      "Links": [
+      ], "ClearDefaultLinks": true
+    },
+    {
+      "MapName": "Nazrin",
+      "DisplayName": "Nazrin Army Airfield",
+	  "HudName": "N",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 75,
+      "MaxSupply": 75,
+      "IsInvincible": true,
+      "Airfield": {
+        "DefensiveFlights": [
+		{
+            "Faction": "USA",
+            "WingName": "Sharks",
+            "Callsigns": [],
+            "Aircraft": "AV8B",
+            "Count": 4,
+            "Loadout": "Dogfight",
+            "Skill": "Ace",
+            "Mission": "CombatAirPatrol",
+            "Stance": "Aggressive"
+          },
+		]
+      },
+      "Groups": [
+        {
+          "Name": "Alpha",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "Ichirin"
+        },
+		{
+          "Name": "Bravo",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "Murasa"
+        },
+		{
+          "Name": "Alpha",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": "Ichirin"
+        },
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M1A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 20,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 45.0,
+          "Cost": 8,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M48Chap",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 45.0,
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "Bravo",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": "Murasa"
+        }
+      ],
+      "Links": [
+	  "FlankingGroup",
+	  "Kogasa",
+	  "Ichirin",
+	  "Murasa"
+      ]
+    },
+	{
+      "MapName": "Kogasa",
+      "DisplayName": "Kogasa Vehicle Base",
+      "HudName": "K1",
+      "Faction": "USSR",
+      "Strength": 100,
+      "MaxStrength": 100,
+      "Supply": 60, 
+      "MaxSupply": 60,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+	    {
+          "Name": "Charlie",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "Kudamaki"
+        },
+        {
+          "Name": "Charlie",
+          "Faction": "USA",
+          "VehicleType": "M1",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Attack",
+          "MissionTarget": "Kudamaki"
+        },
+		{
+          "Name": "Delta",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "Murasa"
+        },
+		{
+          "Name": "Delta",
+          "Faction": "USA",
+          "VehicleType": "M1",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Attack",
+          "MissionTarget": "Murasa"
+        },
+		{
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M1A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 20,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T72",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Attack",
+          "MissionTarget": "FlankingGroup"
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T72",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Attack",
+          "MissionTarget": "Nazrin"
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T80B",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 20,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "BTR70",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "FlankingGroup"
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "BTR70",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "Nazrin"
+        },
+      ],
+      "Links": [
+	  "FlankingGroup",
+	  "Kudamaki",
+	  "Ichirin",
+	  "Nazrin",
+	  "Murasa"
+      ], "ClearDefaultLinks": true
+    },
+    {
+      "MapName": "Kudamaki",
+      "DisplayName": "Kudamaki",
+	  "HudName": "K2",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 50, 
+      "MaxSupply": 50,
+      "IsInvincible": false,
+      "Airfield": {
+      },
+      "Groups": [
+	  {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 16,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Captured",
+          "Faction": "USA",
+          "VehicleType": "Ural375D",
+          "GroupSize": 5,
+          "GroupCount": 1,
+          "BuildTime": 115,
+          "Cost": 5,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": "FlankingGroup"
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T72",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "BTR70",
+          "GroupSize": 6,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": "FlankingGroup"
+        },
+		{
+          "Name": "Ural",
+          "Faction": "USSR",
+          "VehicleType": "Ural375D",
+          "GroupSize": 5,
+          "GroupCount": 1,
+          "BuildTime": 115,
+          "Cost": 5,
+          "Mission": "Capture",
+          "MissionTarget": "FlankingGroup"
+        },
+		{
+          "Name": "Guard",
+          "Faction": "USSR",
+          "VehicleType": "ShilkaM3",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 115,
+          "Cost": 5,
+          "Mission": "Attack",
+          "MissionTarget": "FlankingGroup"
+        },
+      ],
+      "Links": [
+	  "Toramaru",
+	  "Kogasa"
+      ]
+    },
+    {
+      "MapName": "Ichirin",
+      "DisplayName": "Ichirin Army Garrison",
+	  "HudName": "I",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 50, 
+      "MaxSupply": 50,
+      "IsInvincible": false,
+      "Groups": [
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "Murasa"
+        },
+		{
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": "Murasa"
+        },
+		{
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 16,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": "Nazrin"
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T72",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 16,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "BTR70",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Attack",
+          "MissionTarget": "Nazrin"
+        }
+      ],
+      "Airfield": { },
+      "Links": [
+	  "Nazrin",
+	  "Kogasa",
+	  "Murasa"
+      ]
+    },
+	{
+      "MapName": "Murasa",
+      "DisplayName": "Murasa Airbase",
+	  "HudName": "M",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 50, 
+      "MaxSupply": 50,
+      "IsInvincible": false,
+      "Airfield": {
+        "MapName": "SandIslandBase"
+      },
+      "Groups": [
+	    {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "Gohei"
+        },
+		{
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": "Gohei"
+        },
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 16,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "BTR70",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "Nazrin"
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T72",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 16,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": "Nazrin"
+        }
+      ],
+      "Links": [
+	  "Gohei",
+	  "Kogasa",
+	  "Ichirin",
+	  "Nazrin"
+      ]
+    },
+	{
+      "MapName": "IchirinAA",
+      "DisplayName": "Anti-Air Position",
+      "HudName": "AA",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 10,
+      "MaxSupply":10,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "AA9",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 2,
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "AA57",
+          "Faction": "USSR",
+          "VehicleType": "ZSU57",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 2,
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Mechanized",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [],
+      "ClearDefaultLinks": true
+    },
+	{
+      "MapName": "MurasaAA",
+      "DisplayName": "Anti-Air Position",
+      "HudName": "AA",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 10,
+      "MaxSupply":10,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "AA9",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 2,
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 2,
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Mechanized",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [],
+      "ClearDefaultLinks": true
+    },
+	{
+      "MapName": "KogasaAA",
+      "DisplayName": "Anti-Air Position",
+      "HudName": "AA",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 10,
+      "MaxSupply":10,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "AA9",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 2,
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 2,
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Mechanized",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [],
+      "ClearDefaultLinks": true
+    },
+	{
+      "MapName": "KudamakiAA",
+      "DisplayName": "Anti-Air Position",
+      "HudName": "AA",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 10,
+      "MaxSupply":10,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "AA9",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 2,
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 2,
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Mechanized",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [],
+      "ClearDefaultLinks": true
+    },
+	{
+      "MapName": "Gohei",
+      "DisplayName": "Gohei",
+      "HudName": "G",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 20,
+      "MaxSupply":20,
+      "IsInvincible": true,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+	  {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 5.0,
+          
+          "Cost": 6,
+          "Mission": "Attack",
+          "MissionTarget": "StagingPoint"
+        },
+		{
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 5,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": "StagingPoint"
+        },
+	    {
+          "Name": "Guards",
+          "Faction": "USSR",
+          "VehicleType": "BMP1",
+          "GroupSize": 5,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 15,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Guards",
+          "Faction": "USSR",
+          "VehicleType": "ShilkaM3",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 5,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Ural",
+          "Faction": "USSR",
+          "VehicleType": "Ural375D",
+          "GroupSize": 5,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 5,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+	  ],
+      "Links": [
+        "Murasa",
+        "StagingPoint",
+		"Toramaru"
+      ],
+      "ClearDefaultLinks": false
+    },
+	{
+      "MapName": "DefenseLine",
+      "DisplayName": "Defense",
+      "HudName": "D",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 20,
+      "MaxSupply":20,
+      "IsInvincible": true,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+	  {
+          "Name": "Captured",
+          "Faction": "USA",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 1.0,
+          "Cost": 6,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Captured",
+          "Faction": "USA",
+          "VehicleType": "BMP1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 12,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+	  {
+          "Name": "Defense",
+          "Faction": "USSR",
+          "VehicleType": "BMP1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 12,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+		 {
+          "Name": "Defense",
+          "Faction": "USSR",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 1.0,
+          "Cost": 6,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+	  ],
+      "Links": [
+        "StagingPoint",
+		"LastLine",
+		"Toramaru"
+      ],
+      "ClearDefaultLinks": false
+    },
+	{
+      "MapName": "LastLine",
+      "DisplayName": "Retreat Sector",
+      "HudName": "R",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 35,
+      "MaxSupply":35,
+      "IsInvincible": true,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+	  {
+          "Name": "Captured",
+          "Faction": "USA",
+          "VehicleType": "T72",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 1.0,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Captured",
+          "Faction": "USA",
+          "VehicleType": "T80B",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          "Cost": 20,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+	  {
+          "Name": "Defense",
+          "Faction": "USSR",
+          "VehicleType": "T80B",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 1,
+          
+          "Cost": 20,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+		 {
+          "Name": "Defense",
+          "Faction": "USSR",
+          "VehicleType": "T72",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 1.0,
+          
+          "Cost": 8,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Defense",
+          "Faction": "USSR",
+          "VehicleType": "SA2Launcher",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 1.0,
+          
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        }
+		],
+      "Links": [
+        "DefenseLine",
+		"FinalAA"
+      ],
+      "ClearDefaultLinks": false
+    },
+		{
+      "MapName": "FinalAA",
+      "DisplayName": "Anti-Air Position",
+      "HudName": "AA",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 10,
+      "MaxSupply":10,
+      "IsInvincible": true,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+		{
+          "Name": "Defense",
+          "Faction": "USSR",
+          "VehicleType": "SA2Launcher",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 1.0,
+          
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Defense",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 1.0,
+          
+          "Cost": 5,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        }
+	  ],
+      "Links": [
+        "LastLine"
+      ],
+      "ClearDefaultLinks": false
+    },
+	{
+      "MapName": "StagingPoint",
+      "DisplayName": "Staging Point",
+      "HudName": "S",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 20,
+      "MaxSupply":20,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+	    {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 4.0,
+          
+          "Cost": 6,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "StagingAPC",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 3,
+          "Cost": 8,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "StagingAPC",
+          "Faction": "USSR",
+          "VehicleType": "BMP1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 4,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "StagingTanks",
+          "Faction": "USSR",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 7,
+          "Cost": 8,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [
+        "Gohei",
+		"Toramaru",
+		"DefenseLine"
+      ],
+      "ClearDefaultLinks": false
+    },
+	{
+      "MapName": "FlankingGroup",
+      "DisplayName": "Flanking Group",
+      "HudName": "F",
+      "Faction": "USA",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 55,
+      "MaxSupply":55,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "Mechanized",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 10,
+          "GroupCount": 1,
+          "BuildTime": 6.5,
+          "Cost": 20,
+          "Mission": "Capture",
+          "MissionTarget": "Kogasa"
+        },
+        {
+          "Name": "Armor",
+          "Faction": "USA",
+          "VehicleType": "M1A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 6.5,
+          "Cost": 20,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "Armor",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 6.5,
+          "Cost": 12,
+          "Mission": "Attack",
+          "MissionTarget": "Kogasa"
+        }
+      ],
+      "Links": [
+        "Kogasa",
+		"Nazrin"
+      ],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "Toramaru",
+      "DisplayName": "Shou Airbase",
+	  "HudName": "T",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 80, 
+      "MaxSupply": 80,
+      "IsInvincible": false,
+      "Groups": [
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "BMP1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Capture",
+          "MissionTarget": "Kudamaki"
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "BMP1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 12,
+          "Mission": "Capture",
+          "MissionTarget": "Kogasa"
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T80B",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 20,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T72",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 16,
+          "Mission": "Attack",
+          "MissionTarget": "Kogasa"
+        },
+		{
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T72",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 115.0,
+          "Cost": 16,
+          "Mission": "Attack",
+          "MissionTarget": "Kudamaki"
+        }
+      ],
+      "Airfield": {
+        "MapName": "ToramaruAirfield",
+		"DefensiveFlights": [
+		{
+            "Faction": "USSR",
+            "WingName": "Bear",
+            "Callsigns": [],
+            "Aircraft": "Mig21bis",
+            "Count": 4,
+            "Loadout": "Dogfight",
+            "Skill": "Ace",
+            "Mission": "CombatAirPatrol",
+            "Stance": "Aggressive"
+          },
+		]
+      },
+      "Links": [
+	  "Kudamaki",
+	  "Gohei",
+	  "StagingPoint",
+	  "DefenseLine"
+      ]
+    }
+  ],
+  "CustomStrategicTargets": [
+    {
+      "MapName": "Gohei",
+      "WorldPosition": [
+        -26590.2246,
+        72.5513458,
+        -22851.7813
+      ],
+      "Spawns": [],
+      "Heading": 308.767,
+      "Radius": 552.3
+    },
+	 {
+      "MapName": "DefenseLine",
+      "WorldPosition": [
+        -31380.2246,
+        72.5513458,
+        -33961.7813
+      ],
+      "Spawns": [],
+      "Heading": 308.767,
+      "Radius": 100
+    },
+	 {
+      "MapName": "LastLine",
+      "WorldPosition": [
+        -31380.2246,
+        72.5513458,
+        -36961.7813
+      ],
+      "Spawns": [],
+      "Heading": 308.767,
+      "Radius": 100
+    },
+	{
+      "MapName": "FinalAA",
+      "WorldPosition": [
+        -34080.2246,
+        72.5513458,
+        -41261.7813
+      ],
+      "Spawns": [],
+      "Heading": 308.767,
+      "Radius": 100
+    },
+    {
+      "MapName": "StagingPoint",
+      "WorldPosition": [
+        -30134.0,
+        19.7,
+        -29008.0
+      ],
+      "Spawns": [
+        {
+          "Position": [
+            -49.3118553,
+            -1.60242462,
+            63.6966057
+          ],
+          "Heading": 33.0
+        },
+        {
+          "Position": [
+            29.879303,
+            -1.60242081,
+            -2.301962
+          ],
+          "Heading": 34.0
+        }
+      ],
+      "Heading": 308.767,
+      "Radius": 125.0
+    },
+	{
+      "MapName": "FlankingGroup",
+      "WorldPosition": [
+         -15005.0,
+          15.0,
+         -16068.0
+      ],
+      "Spawns": [
+        {
+          "Position": [
+          1,
+          -1,
+         -1
+          ],
+          "Heading": 33.0
+        },
+		 {
+          "Position": [
+          1.5,
+          -1.5,
+         -1.5
+          ],
+          "Heading": 33.0
+        },
+      ],
+      "Heading": 308.767,
+      "Radius": 150.0
+    },
+	{
+      "MapName": "IchirinAA",
+      "WorldPosition": [
+         -27380.55,
+          16.57,
+         -16631.42
+      ],
+      "Spawns": [
+        {
+          "Position": [
+          1,
+          -1,
+         -1
+          ],
+          "Heading": 33.0
+        },
+		 {
+          "Position": [
+          2,
+          -2,
+         -2
+          ],
+          "Heading": 33.0
+        },
+      ],
+      "Heading": 308.767,
+      "Radius": 100.0
+    },
+	{
+      "MapName": "MurasaAA",
+      "WorldPosition": [
+         -27833.52,
+          56.43,
+         -23766.58
+      ],
+      "Spawns": [
+        {
+          "Position": [
+          1,
+          -1,
+         -1
+          ],
+          "Heading": 33.0
+        },
+		 {
+          "Position": [
+          2,
+          -2,
+         -2
+          ],
+          "Heading": 33.0
+        },
+      ],
+      "Heading": 308.767,
+      "Radius": 100.0
+    },
+	{
+      "MapName": "KogasaAA",
+      "WorldPosition": [
+         -12404.75,
+          79.51,
+         -23852.99
+      ],
+      "Spawns": [
+        {
+          "Position": [
+          1,
+          -1,
+         -1
+          ],
+          "Heading": 33.0
+        },
+		 {
+          "Position": [
+          2,
+          -2,
+         -2
+          ],
+          "Heading": 33.0
+        },
+      ],
+      "Heading": 308.767,
+      "Radius": 100.0
+    },
+	{
+      "MapName": "KudamakiAA",
+      "WorldPosition": [
+         -17599.14,
+          50.13,
+         -24456.88
+      ],
+      "Spawns": [
+        {
+          "Position": [
+          1,
+          -1,
+         -1
+          ],
+          "Heading": 33.0
+        },
+		 {
+          "Position": [
+          1.5,
+          -1.5,
+         -1.5
+          ],
+          "Heading": 33.0
+        },
+      ],
+      "Heading": 308.767,
+      "Radius": 100.0
+    }
+  ]
+}
+

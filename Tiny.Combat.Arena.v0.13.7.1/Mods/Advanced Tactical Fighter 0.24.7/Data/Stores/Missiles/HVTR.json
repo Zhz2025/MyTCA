@@ -1,0 +1,58 @@
+{
+    "Name": "HVTBR",
+    "DisplayName": "HVTBR",
+    "Description": "High velocity tracking burst rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/sharedassets/hvtr.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 20.0,
+    "Length": 2.75,
+    "Diameter": 0.2,
+    "Drag": 0.01,
+    
+  "MotorStages": [
+    {
+      "Duration": 5,
+      "Delay": 0.01,
+      "Thrust": 40.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+
+  "Guidance": {
+    "GuideType": "Visual",
+    "MaxRange": 20000.0,
+    "EffectiveRange": 15000.0,
+    "MaxG": 50,
+    "SeekerDelay": 0.2,
+    "MaxTurnRate": 180,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+
+  "Warhead": {
+    "ArmTime": 0.8,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 15,
+    "SplashDamage": 25,
+    "SplashPenetration": 3,
+    "Force": 1000.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 40.0,
+    "IsClusterMunition": true,
+    "BombletCount": 25,
+    "BombletSpread": 15.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionGroundSmall"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.1,
+    "Deployed": "FFARFinsDeployed",
+    "Retracted": "FFARFins"
+  }
+}

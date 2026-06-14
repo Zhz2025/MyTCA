@@ -1,0 +1,18 @@
+[
+  {
+    "Name": "RBK250",
+    "DisplayName": "RBK-250",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Cluster bomb designed for taking out vehicles and armored units.",
+    "Tactics": "Cluster bombs use an airburst fuze. The lower to the ground they are deployed, the tighter the spread of bomblets."
+  },
+  {
+    "Name": "RBK500",
+    "DisplayName": "RBK-500",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Cluster bomb designed for taking out vehicles and armored units.",
+    "Tactics": "Cluster bombs use an airburst fuze. The lower to the ground they are deployed, the tighter the spread of bomblets."
+  }
+]

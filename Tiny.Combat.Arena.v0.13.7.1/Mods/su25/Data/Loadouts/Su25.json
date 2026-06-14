@@ -1,0 +1,652 @@
+{
+  "Name": "Su25",
+  "AmmoBelts": [
+    {
+      "Name": "Standard",
+      "Ammo": ["30mm Gsh30"]
+    },
+    {
+      "Name": "Mixed",
+      "Ammo": ["30mm Gsh30 HE", "30mm Gsh30 AP"]
+    },
+    {
+      "Name": "Armor Piercing",
+      "Ammo" : ["30mm Gsh30 AP"]
+    },
+    {
+      "Name": "High Explosive",
+      "Ammo": ["30mm Gsh30 HE"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "R60",
+      "MaxCountPerStation": {
+        "1": 1,
+        "10": 1
+      },
+      "LauncherModelPaths": {
+      }
+    },
+    {
+      "Store": "S8Rocket",
+      "MaxCountPerStation": {
+        "9": 20,
+        "8": 20,
+        "7": 20,
+        "6": 20,
+        "5": 20,
+        "4": 20,
+        "3": 20,
+        "2": 20
+      },
+      "LauncherModelPaths": {
+        "1": "assets/mod/b8m1.fbx",
+        "20": "assets/mod/b8m1.fbx"
+      }
+    },
+    {
+      "Store": "X25ML",
+      "MaxCountPerStation": {
+        "8": 1,
+        "7": 1,
+        "4": 1,
+        "3": 1
+      },
+      "LauncherModelPaths": {
+      }
+    },
+    {
+      "Store": "X29L",
+      "MaxCountPerStation": {
+        "5": 1,
+        "6": 1
+      },
+      "LauncherModelPaths": {
+      }
+    },
+    {
+      "Store": "S25L",
+      "MaxCountPerStation": {
+        "9": 1,
+        "8": 1,
+        "7": 1,
+        "6": 1,
+        "5": 1,
+        "4": 1,
+        "3": 1,
+        "2": 1
+      },
+      "LauncherModelPaths": {
+        "1":"assets/mod/s25lcase.fbx"
+      }
+    },
+    {
+      "Store": "FAB120_100",
+      "MaxCountPerStation": {
+        "9": 1,
+        "8": 1,
+        "7": 1,
+        "6": 1,
+        "5": 1,
+        "4": 1,
+        "3": 1,
+        "2": 1
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx",
+        "4": "assets/mod/weapons/launchers/soviet4er.fbx"
+      }
+    },
+    {
+      "Store": "FAB250_62",
+      "MaxCountPerStation": {
+        "9": 1,
+        "8": 1,
+        "7": 1,
+        "6": 1,
+        "5": 1,
+        "4": 1,
+        "3": 1,
+        "2": 1
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx",
+        "4": "assets/mod/weapons/launchers/soviet4er.fbx"
+      }
+    },
+    {
+      "Store": "FAB500_62",
+      "MaxCountPerStation": {
+        "9": 1,
+        "8": 1,
+        "7": 1,
+        "6": 1,
+        "5": 1,
+        "4": 1,
+        "3": 1,
+        "2": 1
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx",
+        "4": "assets/mod/weapons/launchers/soviet4er.fbx"
+      }
+    },
+    {
+      "Store": "RBK250",
+      "MaxCountPerStation": {
+        "9": 1,
+        "8": 1,
+        "7": 1,
+        "6": 1,
+        "5": 1,
+        "4": 1,
+        "3": 1,
+        "2": 1
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx",
+        "4": "assets/mod/weapons/launchers/soviet4er.fbx"
+      }
+    },
+    {
+      "Store": "RBK500",
+      "MaxCountPerStation": {
+        "9": 1,
+        "8": 1,
+        "7": 1,
+        "6": 1,
+        "5": 1,
+        "4": 1,
+        "3": 1,
+        "2": 1
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx",
+        "4": "assets/mod/weapons/launchers/soviet4er.fbx"
+      }
+    },
+    {
+      "Store": "PTB800",
+      "MaxCountPerStation": {
+        "8": 1,
+        "6": 1,
+        "5": 1,
+        "3": 1
+      },
+      "LauncherModelPaths": {
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.76,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "R60",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 0.93,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 3,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "X25ML",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "X25ML",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 10,
+          "Name": "R60",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "\"Death from afar\"",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "X25ML",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "X25ML",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "X29L",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "X29L",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "X25ML",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "X25ML",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "R60",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Close Air Support",
+      "NormalizedFuel": 0.9,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 3,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 4,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 9,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 10,
+          "Name": "R60",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Bombing",
+      "NormalizedFuel": 0.88,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "R60",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Interdiction",
+      "NormalizedFuel": 0.95,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 3,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "PTB800",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "PTB800",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 10,
+          "Name": "R60",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Precision Interdiction",
+      "NormalizedFuel": 0.96,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 3,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 4,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "PTB800",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "PTB800",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 9,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 10,
+          "Name": "R60",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Scattered Interdiction",
+      "NormalizedFuel": 0.94,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "PTB800",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "PTB800",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "R60",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "S-25 Load",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 3,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "S25L",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 10,
+          "Name": "R60",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

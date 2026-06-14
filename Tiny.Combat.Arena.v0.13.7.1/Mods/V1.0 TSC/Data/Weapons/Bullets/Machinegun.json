@@ -1,0 +1,157 @@
+[
+  {//use proj diameter for damage, input penetration as needed - autocannon AP rounds get guaranteed damage against armor equivalent to one fifth of their proj diameter//
+    "Name": "12.7 M2",
+    "BulletType": "Machinegun",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.05,
+    "TracerLength": 1,
+
+    "TimeToLive": 5,
+    "Gravity": 1,
+    "IsThick": false,
+    "BulletDiameter": 1,
+
+    "ImpactDamage": 13,
+    "ImpactPenetration": 1,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassMG",
+    "WaterImpactFxName": "WaterMG",
+    "HitFxName": "HitMG",
+    "ExplodeFxName": "ExplosionMG",
+    "PenetrateFxName": "PenetrateMG"
+  },
+  {
+    "Name": "7.62 M80",
+    "BulletType": "Machinegun",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.10,
+    "TracerLength": 0,
+
+    "TimeToLive": 5,
+    "Gravity": 2,
+    "IsThick": false,
+    "BulletDiameter": 1,
+
+    "ImpactDamage": 7,
+    "ImpactPenetration": 1,
+    "ImpactForce": 1,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassMG",
+    "WaterImpactFxName": "WaterMG",
+    "HitFxName": "HitMG",
+    "ExplodeFxName": "ExplosionMG",
+    "PenetrateFxName": "PenetrateMG"
+  },
+  {
+    "Name": "25mm M791",
+    "BulletType": "Machinegun",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.1,
+    "TracerLength": 1,
+
+    "TimeToLive": 7,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 1,
+
+    "ImpactDamage": 25,
+    "ImpactPenetration": 4,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 3.0,
+    "SplashPenetration": 50,
+    "SplashDamage": 5,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  },
+  {
+    "Name": "14.5 KPVT",
+    "BulletType": "Machinegun",
+
+    "TracerColor": [144, 255, 83],
+    "TracerSize": 0.05,
+    "TracerLength": 1,
+
+    "TimeToLive": 5,
+    "Gravity": 1,
+    "IsThick": false,
+    "BulletDiameter": 1,
+
+    "ImpactDamage": 15,
+    "ImpactPenetration": 2,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassMG",
+    "WaterImpactFxName": "WaterMG",
+    "HitFxName": "HitMG",
+    "ExplodeFxName": "ExplosionMG",
+    "PenetrateFxName": "PenetrateMG"
+  },
+  {
+    "Name": "30mm 3UBR6",
+    "BulletType": "Machinegun",
+
+    "TracerColor": [144, 255, 83],
+    "TracerSize": 0.1,
+    "TracerLength": 1,
+
+    "TimeToLive": 5,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 1,
+
+    "ImpactDamage": 30,
+    "ImpactPenetration": 3,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 3.0,
+    "SplashPenetration": 50,
+    "SplashDamage": 6,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  }
+]

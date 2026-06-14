@@ -1,0 +1,107 @@
+{
+  "Name": "SA-10C",
+  "ModelPath": "assets/tsc/vehicles/pact/5p85.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 80,
+  "Armor": 0,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "SAM",
+  "IsStatic": false,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.4} ],
+    "Radar": [ {"Angle": 0, "Signature": 40000} ],
+    "Radiation": 1,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 1.9,
+    "Width": 2.3,
+    "Length": 5.7
+  },
+  "Movement": {
+    "MaxSpeed": 20,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Sensors": [
+    {
+      "Name": "5N63E",
+      "MountPoint": "Turret",
+      "Domain": "Air",
+      "MaxRange": 145000,
+      "EffectiveRange": 210000,
+      "MinAltitude": 25,
+      "Detectability": 1.0,
+      "FieldOfView": 360
+    }
+  ],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "5V55RM",
+        "FireDelay": 17,
+        "LaunchSpeed": 50,
+        "ReloadTime": 130,
+        "ReloadCount": -1,
+        "HideMunition": false
+      },
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "Hydraulics",
+        "TurretElevation": "Elevation",
+        "LauncherMounts": ["Tube0", "Tube1", "Tube2", "Tube3", "Tube4"]
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 3,
+        "PassiveResponseTime": 6,
+        "MaxRange": 105000,
+        "PriorityType": "Attacker",
+        "UsesSensor": "5N63E",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+          "AimTimeMin": 0,
+          "AimTimeMax": 0
+      },
+      "Motion": {
+        "ElevationSpeed": 10,
+        "Elevation": 90,
+        "Depression": -90,
+        "TraverseSpeed": 0,
+        "IsTraverseLimited": false,
+        "LeftLimit": 0.0,
+        "RightLimit": 0.0
+      }
+    }
+  ]
+}

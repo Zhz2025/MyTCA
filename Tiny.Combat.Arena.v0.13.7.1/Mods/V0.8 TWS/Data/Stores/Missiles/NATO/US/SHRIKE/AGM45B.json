@@ -1,0 +1,59 @@
+{
+    "Name": "AGM45B",
+    "DisplayName": "AGM-45B Shrike",
+    "Description": "Sparrow-derived SA-2 hunting missile. Much better range.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/agm45/agm-45b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 177.6,
+    "Length": 3.05,
+    "Diameter": 0.203,
+    "Drag": 0.027,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.1,
+      "Delay": 0.0,
+      "Thrust": 33.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 19.5,
+      "Delay": 1.1,
+      "Thrust": 3.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 1.0,
+    "LoftMinTTI": 50.0,
+    "LoftMaxTTI": 100.0,
+    "MaxG": 20,
+    "MaxRange": 52000,
+    "EffectiveRange": 0.9,
+    "SeekerDelay": 1.50,
+    "SeekerFOV": 30,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 20.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 105
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

@@ -1,0 +1,57 @@
+{
+    "Name": "AIM9P4",
+    "DisplayName": "AIM-9P4",
+    "Description": "US Air Force All-Aspect IR guided air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim9/aim9p/aim9p4.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 77.2,
+    "Length": 2.9,
+    "Diameter": 0.127,
+    "Drag": 0.04,
+
+  "MotorStages": [
+    {
+      "Duration": 2.3,
+      "Delay": 0.0,
+      "Thrust": 19.3,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 0.5,
+      "Delay": 0.0,
+      "Thrust": 0.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 24,
+    "MaxRange": 8000,
+    "EffectiveRange": 5625,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 80,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 400,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 0.9
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 10.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 150,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

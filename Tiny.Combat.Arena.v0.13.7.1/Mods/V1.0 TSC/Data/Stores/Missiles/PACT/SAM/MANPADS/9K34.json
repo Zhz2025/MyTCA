@@ -1,0 +1,70 @@
+{
+  "Name": "9K34",
+  "DisplayName": "SA-14 Gremlin",
+  "Description": "IR guided surface to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/9k34.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchLight",
+  "DotColors": [ 234, 234, 234 ],
+  "Mass": 10.3,
+  "Length": 1.47,
+  "Diameter": 0.72,
+  "Drag": 0.01,
+
+  "MotorStages": [
+    {
+      "Duration": 0.1,
+      "Delay": 0.05,
+      "Thrust": 1.5,
+      "Discard": "Cap",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 0.1,
+      "Delay": 0.15,
+      "Thrust": -1.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 4.0,
+      "Delay": 0.4,
+      "Thrust": 1.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 14,
+    "MaxRange": 4500,
+    "EffectiveRange": 2500,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 16,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 1.2
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 90,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 0.5
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.4,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

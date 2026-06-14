@@ -1,0 +1,182 @@
+{
+  "Name": "M1A1HC",
+  "ModelPath": "assets/tsc/vehicles/nato/m1a1hc.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 670, //exceptional hp due to all-blowout-rack ammo stowage//
+  "Armor": 28,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "Armor",
+  "IsStatic": false,
+  "IsImportant": false,
+  "Signature": {
+    "Infrared": [	
+	{"Angle": 0, "Signature": 0.0},
+	{"Angle": 1, "Signature": 1.0},
+	{"Angle": 2, "Signature": 0.0},
+	{"Angle": 3, "Signature": 1.0},
+	{"Angle": 4, "Signature": 0.0},
+	{"Angle": 5, "Signature": 1.0},
+	{"Angle": 6, "Signature": 0.0},
+	{"Angle": 7, "Signature": 1.0},
+	{"Angle": 8, "Signature": 0.0},
+	{"Angle": 9, "Signature": 1.0},
+	{"Angle": 10, "Signature": 0.0},
+	{"Angle": 11, "Signature": 1.0},
+	{"Angle": 12, "Signature": 0.0},
+	{"Angle": 13, "Signature": 1.0},
+	{"Angle": 14, "Signature": 0.0},
+	{"Angle": 15, "Signature": 1.0},
+	{"Angle": 16, "Signature": 0.0},
+	{"Angle": 17, "Signature": 1.0},
+	{"Angle": 18, "Signature": 0.0},
+	{"Angle": 19, "Signature": 1.0},
+	{"Angle": 20, "Signature": 0.0},
+	{"Angle": 21, "Signature": 1.0},
+	{"Angle": 22, "Signature": 0.0},
+	{"Angle": 23, "Signature": 1.0},
+	{"Angle": 24, "Signature": 0.0},
+	{"Angle": 25, "Signature": 1.0},
+	{"Angle": 26, "Signature": 0.0},
+	{"Angle": 27, "Signature": 1.0},
+	{"Angle": 28, "Signature": 0.0},
+	{"Angle": 29, "Signature": 1.0},
+	{"Angle": 30, "Signature": 0.0},
+	{"Angle": 31, "Signature": 1.0},
+	{"Angle": 32, "Signature": 0.0},
+	{"Angle": 33, "Signature": 1.0},
+	{"Angle": 34, "Signature": 0.0},
+	{"Angle": 35, "Signature": 1.0},
+	{"Angle": 36, "Signature": 0.0},
+	{"Angle": 37, "Signature": 1.0},
+	{"Angle": 38, "Signature": 0.0},
+	{"Angle": 39, "Signature": 1.0},
+	{"Angle": 40, "Signature": 0.3}
+	],
+    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radiation": 0,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 3.5,
+    "Width": 4.12,
+    "Length": 7.45
+  },
+  "Movement": {
+    "MaxSpeed": 21,
+    "Acceleration": 11,
+    "TurnRate": 50
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Weapon": "M256_A1",
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "Turret",
+        "TurretElevation": "Gun",
+        "Barrels": [
+          {"Barrel": "Barrel", "FirePoint": "HpFire1"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 120,
+        "Elevation": 20,
+        "Depression": 10,
+        "TraverseSpeed": 40,
+        "IsTraverseLimited": false,
+        "LeftLimit": 120,
+        "RightLimit": 120
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 3,
+        "MaxRange": 4700,
+        "PriorityType": "Armor",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 2
+      },
+      "Error": {
+        "Leading": 50
+      },
+      "Recoil": {
+        "Distance": 0.25,
+        "Recovery": 1
+      }
+    },
+    {
+      "Weapon": "M2",
+      "Model": {
+        "TurretParent": "Turret",
+        "TurretAzimuth": "MGturret",
+        "TurretElevation": "M2",
+        "Barrels": [
+          {"Barrel": "M2", "FirePoint": "fire2"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 30,
+        "Elevation": 70,
+        "Depression": 10,
+        "TraverseSpeed": 20,
+        "IsTraverseLimited": false,
+        "LeftLimit": 120,
+        "RightLimit": 120
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 3,
+        "MaxRange": 2000,
+        "PriorityType": "Vehicle",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 2,
+        "BurstLength": 8,
+        "BurstDelay": 2.5
+      },
+      "Error": {
+        "Leading": 50,
+        "EffectiveRange": 150,
+        "FalloffRange": 450,
+        "FalloffError": 50,
+        "OffsetSpeed": 0.3
+      },
+      "Recoil": { }
+    }
+  ]
+}

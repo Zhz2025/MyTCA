@@ -1,0 +1,95 @@
+[
+  {
+    "Name": "25mm PGU47/U HE",
+    "BulletType": "Aircraft",
+
+    "TracerColor": [195, 255, 116],
+    "TracerSize": 0.15,
+    "TracerLength": 1,
+
+    "TimeToLive": 3.2,
+    "Gravity": 2.23,
+    "IsThick": true,
+    "BulletDiameter": 10.0,
+
+    "ImpactDamage": 3,
+    "ImpactPenetration": 3,
+    "ImpactForce": 3,
+    "IsFriendlyFireEnabled": true,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 20.0,
+    "SplashPenetration": 1,
+    "SplashDamage": 25,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC",
+  },
+  {
+    "Name": "25mm PGU47/U APEX",
+    "BulletType": "Aircraft",
+
+    "TracerColor": [195, 255, 116],
+    "TracerSize": 0.15,
+    "TracerLength": 1,
+
+    "TimeToLive": 3.2,
+    "Gravity": 2.23,
+    "IsThick": true,
+    "BulletDiameter": 10.0,
+
+    "ImpactDamage": 12,
+    "ImpactPenetration": 6,
+    "ImpactForce": 8,
+    "IsFriendlyFireEnabled": true,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 7.0,
+    "SplashPenetration": 3,
+    "SplashDamage": 15,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC_AP",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC_AP",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC_AP"
+  },
+  {
+    "Name": "25mm PGU47/U APEX-S",
+    "BulletType": "Aicraft",
+
+    "TracerColor": [195, 255, 116],
+    "TracerSize": 0.15,
+    "TracerLength": -1,
+
+    "TimeToLive": 3.2,
+    "Gravity": 2.23,
+    "IsThick": true,
+    "BulletDiameter": 10.0,
+
+    "ImpactDamage": 12,
+    "ImpactPenetration": 6,
+    "ImpactForce": 8,
+    "IsFriendlyFireEnabled": true,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 7.0,
+    "SplashPenetration": 3,
+    "SplashDamage": 15,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC_AP",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC_AP",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC_AP"
+  }
+]

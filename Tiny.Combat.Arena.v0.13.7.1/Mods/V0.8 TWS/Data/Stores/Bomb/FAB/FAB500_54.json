@@ -1,0 +1,30 @@
+{
+  "Name": "FAB500_54",
+  "DisplayName": "FAB-500 M54",
+  "Description": "Moderate drag 500kg unguided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/fab/fab500_54.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 474.0,
+  "Length": 1.79,
+  "Diameter": 0.45,
+  "Drag": 0.1,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 500,
+    "Force": 8000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Large"
+  }
+}

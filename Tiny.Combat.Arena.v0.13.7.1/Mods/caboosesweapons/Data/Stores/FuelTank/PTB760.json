@@ -1,0 +1,16 @@
+{
+  "Name": "PTB760",
+  "DisplayName": "PTB-760",
+  "Description": "Extra fuel at the cost of increased weight and drag",
+  "StoreType": "FuelTank",
+  "ModelPath": "assets/mod/ptb760.fbx",
+  "DotColors": [ 143, 149, 163 ],
+  "Mass": 75.0,
+  "Length": 4.7,
+  "Diameter": 0.5,
+  "Drag": 0.1,
+
+  "Fuel": {
+    "FuelWeight": 631.0
+  }
+}

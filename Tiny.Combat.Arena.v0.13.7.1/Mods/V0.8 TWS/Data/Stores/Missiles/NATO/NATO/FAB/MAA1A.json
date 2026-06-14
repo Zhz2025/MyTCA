@@ -1,0 +1,52 @@
+{
+  "Name": "MAA1A",
+  "DisplayName": "MAA-1A Piranha",
+  "Description": "High performance infrared guided air to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/fab/maa1a.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchLight",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 91.2,
+  "Length": 2.75,
+  "Diameter": 0.152,
+  "Drag": 0.032,
+
+  "MotorStages": [
+    {
+      "Duration": 2.5,
+      "Delay": 0.0,
+      "Thrust": 28.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 50,
+    "MaxRange": 30000,
+    "EffectiveRange": 14500,
+    "SeekerDelay": 0.6,
+    "SeekerFOV": 74,
+    "CagedSeekerFOV": 1.8,
+    "MaxTurnRate": 40,
+    "SpeedOptimal": 380,
+    "SpeedMinimum": 190,
+    "CountermeasureRate": 0.6
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 25.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 250,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 10.0,
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

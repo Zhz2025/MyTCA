@@ -1,0 +1,117 @@
+{
+  "Name": "SAM_TEST",
+  "Map": "ActionIsland2",
+  "Description": "Test mission with SAMs only, no vehicles or aircraft.\n\nTry keeping low and using standoff weapons to take care of these SAMs!\n\nAlternatively, this is a very resource-conservative map with very little performance impact!",
+  "Thumbnail": "MapThumbnails/C01/T01",
+  "StartTimeHours": 11.0,
+  "TimePasses": true,
+
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": ["USA"],
+  "CoalitionsRed": ["USSR"],
+
+  "InitialCamPosition": [-4481, 10, -805],
+
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "Clean",
+  "PilotsAvailable": 8,
+
+  "Objectives": [
+    {"Name": "DisableShou", "DisplayName": "Disable Shou Airbase", "Unit": "_Player", "Goal": "Disable", "Target": "Toramaru", "StarsAwarded": 2, "IsPrimary": true},
+    {"Name": "CaptureShou", "DisplayName": "Capture Shou Airbase", "Unit": "_Player", "Goal": "Capture", "Target": "Toramaru", "StarsAwarded": 1, "IsPrimary": true},
+  ],
+
+  "UseTickets": true,
+  "TicketsBlue": 30000,
+  "TicketsRed": 30000,
+
+  "Homebase": "Byakuren",
+  "StrategicTargets": [
+    {
+      "MapName": "Nazrin",
+      "DisplayName": "Nazrin Army Airfield",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 500,
+      "MaxSupply": 500,
+      "Airfield": {
+        "DefensiveFlights": [
+        ]
+      },
+      "Groups": [
+      ],
+      "Links": [
+        "Byakuren",
+        "Toramaru",
+        "Nazrin"
+      ]
+    },
+    {
+      "MapName": "Byakuren",
+      "DisplayName": "Sand Island Airfield",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 100,
+      "MaxSupply": 100,
+      "Groups": [
+      ],
+      "Airfield": {
+        "MapName": "SandIslandBase",
+        "DefensiveFlights": [
+          {"Faction": "USA", "Aircraft": "Mig21bis", "Count": 4, "Loadout": "Air Superiority", "Skill": "Ace", "Mission": "CombatAirPatrol"},
+          {"Faction": "USA", "Aircraft": "F4E", "Count": 4, "Loadout": "Air Superiority", "Skill": "Ace", "Mission": "CombatAirPatrol"}
+        ]
+      },
+      "Links": [
+        "Nazrin"
+      ]
+    },
+    {
+      "MapName": "Ichirin",
+      "DisplayName": "Ichirin Army Garrison",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 100,
+      "MaxSupply": 100,
+      "IsInvincible": false,
+      "Groups": [
+      ],
+      "Airfield": { },
+      "Links": [
+        "Toramaru",
+        "Nazrin"
+      ]
+    },
+    {
+      "MapName": "Toramaru",
+      "DisplayName": "Shou Airbase",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 550,
+      "MaxSupply": 550,
+      "Groups": [
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-10A", "Mission": "Defend", "GroupSize": 1, "GroupCount": 4, "BuildTime": 1, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-8B", "Mission": "Defend", "GroupSize": 2, "GroupCount": 2, "BuildTime": 1, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-6C", "Mission": "Defend", "GroupSize": 1, "GroupCount": 2, "BuildTime": 1, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ShilkaM3", "Mission": "Defend", "GroupSize": 2, "GroupCount": 3, "BuildTime": 1, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA9", "Mission": "Defend", "GroupSize": 1, "GroupCount": 2, "BuildTime": 1, "Cost": 10},
+      ],
+      "Airfield": {
+        "MapName": "ToramaruAirfield",
+        "DefensiveFlights": [
+        ]
+      },
+      "Links": [
+        "Nazrin",
+        "Ichirin"
+      ]
+    }
+  ]
+}

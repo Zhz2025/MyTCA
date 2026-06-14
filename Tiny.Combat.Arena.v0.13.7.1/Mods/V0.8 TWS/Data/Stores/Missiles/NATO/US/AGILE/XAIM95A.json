@@ -1,0 +1,80 @@
+{
+    "Name": "XAIM95A",
+    "DisplayName": "XAIM-95A AGILE",
+    "Description": "Advanced IR guided air to air missile with CM Resistance and off-boresight abilities.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aaam/xaim95a.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 126.5,
+    "Length": 2.6,
+    "Diameter": 0.203,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.0,
+      "Delay": 0.0,
+      "Thrust": 0.0,
+      "Discard": "RearCap",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 2.0,
+      "Delay": 0.0,
+      "Thrust": 22.27,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 0.0,
+      "Delay": 0.1,
+      "Thrust": 0.0,
+      "Discard": "Cap",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 22.0,
+      "Delay": 0.0,
+      "Thrust": 5.56,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 50,
+    "Responsiveness": 1.5, //dynamically unstable fin layout & TVC//
+    "MaxRange": 37000,
+    "EffectiveRange": 24500,
+    "SeekerDelay": 0.4,
+    "SeekerFOV": 330,
+    "MaxTurnRate": 80,
+    "SpeedOptimal": 2,
+    "SpeedMinimum": 1,
+    "CountermeasureRate": 0.6 //rosette (pseudo imaging) scanning and speed-weight biasing//
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 180,
+    "Force": 1500.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 22
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.2,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

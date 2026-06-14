@@ -1,0 +1,55 @@
+{
+    "Name": "R77-1",
+    "DisplayName": "R-77-1",
+    "Description": "Radar guided air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/adder/r77-1.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 235 ],
+    "Mass": 191.1,
+    "Length": 3.71,
+    "Diameter": 0.201,
+    "Drag": 0.042,
+	
+  "MotorStages": [
+    {
+      "Duration": 6.3,
+      "Delay": 0.35,
+      "Thrust": 21.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 18.0,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 12.5,
+    "MaxG": 55,
+    "Responsiveness": 1.2, //Grid fins make for good aero surfaces when turning.//
+    "MaxRange": 85000,
+    "EffectiveRange": 67325,
+    "SeekerDelay": 1.35,
+    "SeekerFOV": 100,
+    "MaxTurnRate": 60,
+    "SpeedOptimal": 451,
+    "SpeedMinimum": 450,
+    "CountermeasureRate": 0.70
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 215,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 10,
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

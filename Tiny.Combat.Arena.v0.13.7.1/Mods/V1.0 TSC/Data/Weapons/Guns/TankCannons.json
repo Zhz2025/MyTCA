@@ -1,0 +1,783 @@
+[
+  {
+    "Name": "M68",
+    "DisplayName": "105mm M68",
+    "Projectile": "Projectiles/TankShell",
+    "Bullet": "105mm M774",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 4.3,
+      "FireDelayRandomization": 3.4,
+      "MuzzleVelocity": 1500,
+      "Deviation": 0.09,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "M68E1",
+    "DisplayName": "105mm M68E1",
+    "Projectile": "Projectiles/TankShell",
+    "Bullet": "105mm M774",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 4.3,
+      "FireDelayRandomization": 3.4,
+      "MuzzleVelocity": 1500,
+      "Deviation": 0.09,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "M68A1_M1",
+    "DisplayName": "105mm M68A1",
+    "Projectile": "Projectiles/TankShell",
+    "Bullet": "105mm M774",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 3.8,
+      "FireDelayRandomization": 3.0,
+      "MuzzleVelocity": 1500,
+      "Deviation": 0.007,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "M68A1",
+    "DisplayName": "105mm M68A1",
+    "Projectile": "Projectiles/TankShell",
+    "Bullet": "105mm M833",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 3.8,
+      "FireDelayRandomization": 3.0,
+      "MuzzleVelocity": 1485,
+      "Deviation": 0.007,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "M256",
+    "DisplayName": "120mm M256",
+    "Projectile": "Projectiles/TankShell",
+    "Bullet": "120mm M829",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 4,
+      "FireDelayRandomization": 3.1,
+      "MuzzleVelocity": 1670,
+      "Deviation": 0.005,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "M256_A1",
+    "DisplayName": "120mm M256",
+    "Projectile": "Projectiles/TankShell",
+    "Bullet": "120mm M829A1",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 4,
+      "FireDelayRandomization": 3.1,
+      "MuzzleVelocity": 1575,
+      "Deviation": 0.005,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "M256_A2",
+    "DisplayName": "120mm M256E1",
+    "Projectile": "Projectiles/TankShell",
+    "Bullet": "120mm M829A2",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 4,
+      "FireDelayRandomization": 3.1,
+      "MuzzleVelocity": 1680,
+      "Deviation": 0.004,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "JM120",
+    "DisplayName": "120mm Rh-120 L/44",
+    "Projectile": "Projectiles/TankShell",
+    "Bullet": "120mm JM33",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 4,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1650,
+      "Deviation": 0.005,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "ZIS-S-53",
+    "DisplayName": "85mm ZIS-S-53",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "85mm BR365A",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 9.5,
+      "FireDelayRandomization": 3.5,
+      "MuzzleVelocity": 800,
+      "Deviation": 0.3,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "D10T_60",
+    "DisplayName": "100mm D10T",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "100mm BR412D",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 9.5,
+      "FireDelayRandomization": 4.0,
+      "MuzzleVelocity": 850,
+      "Deviation": 0.2,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "D10T",
+    "DisplayName": "100mm D10T",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "100mm 3BM8",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 9.8,
+      "FireDelayRandomization": 4.0,
+      "MuzzleVelocity": 1410,
+      "Deviation": 0.2,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "D10T_77",
+    "DisplayName": "100mm D10T",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "100mm 3BM20",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 9.8,
+      "FireDelayRandomization": 4.0,
+      "MuzzleVelocity": 1450,
+      "Deviation": 0.1,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "D10T_80",
+    "DisplayName": "100mm D10T",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "100mm 3BM25",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 9.8,
+      "FireDelayRandomization": 4.0,
+      "MuzzleVelocity": 1450,
+      "Deviation": 0.1,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "U5TS",
+    "DisplayName": "115mm U-5TS",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "115mm 3BM6V",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 10.5,
+      "FireDelayRandomization": 4.5,
+      "MuzzleVelocity": 1685,
+      "Deviation": 0.1,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A20",
+    "DisplayName": "115mm 2A20",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "115mm 3BM21",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 10.5,
+      "FireDelayRandomization": 4.5,
+      "MuzzleVelocity": 1600,
+      "Deviation": 0.1,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A26",
+    "DisplayName": "125mm 2A26",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM9",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 8.5,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1800,
+      "Deviation": 0.07,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A26-1",
+    "DisplayName": "125mm 2A26",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM15",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 8.5,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1800,
+      "Deviation": 0.07,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A46",
+    "DisplayName": "125mm 2A46",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM15",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 8.5,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1800,
+      "Deviation": 0.07,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A46-1",
+    "DisplayName": "125mm 2A46-1",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM22",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 8.5,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1800,
+      "Deviation": 0.06,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A46-2",
+    "DisplayName": "125mm 2A46-2",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM26",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 8.5,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1800,
+      "Deviation": 0.06,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A46-3",
+    "DisplayName": "125mm 2A46-3",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM32",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 8.5,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1800,
+      "Deviation": 0.05,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A46M",
+    "DisplayName": "125mm 2A46M",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM32",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 7.8,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1800,
+      "Deviation": 0.05,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A46M-1",
+    "DisplayName": "125mm 2A46M-1",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM42",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 7.8,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1700,
+      "Deviation": 0.04,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A46M-2",
+    "DisplayName": "125mm 2A46M-2",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM46",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 7.8,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1700,
+      "Deviation": 0.04,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A46M-5",
+    "DisplayName": "125mm 2A46M-5",
+    "Projectile": "Projectiles/TankShellG",
+    "Bullet": "125mm 3BM59",
+    "MuzzleFlash": "Effects/MuzzleFlash/TankMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 7.8,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 1750,
+      "Deviation": 0.03,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "S-68AT",
+    "Bullet": "57mm S68 AT",
+    "MuzzleFlash": "Effects/MuzzleFlash/FlakMuzzleFlash",
+    "UseAmmo": true,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.65,
+      "FireDelayRandomization": 0.2,
+      "MuzzleVelocity": 1000,
+      "Deviation": 0.3,
+      "UseSequentialFiring": false
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.4,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A28",
+    "DisplayName": "73mm 2A28",
+    "Projectile": "Projectiles/TankShell",
+    "Bullet": "73mm PG-15V",
+    "MuzzleFlash": "Effects/MuzzleFlash/MGMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 5,
+      "FireDelayRandomization": 0.1,
+      "MuzzleVelocity": 690,
+      "Deviation": 0.6,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.5,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  }
+]

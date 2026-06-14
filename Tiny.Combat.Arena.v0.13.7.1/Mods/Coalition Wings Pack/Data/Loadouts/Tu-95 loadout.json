@@ -1,0 +1,74 @@
+{
+  "Name": "Tu-95",
+  "AllowedStores": [
+    {
+      "Store": "FAB250_62",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "12": "assets/mod/sharedassets/tu95 launcher.fbx"
+      }
+    },
+	{
+      "Store": "Mk84",
+      "MaxCountPerStation": {
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6,
+        "5": 6,
+      },
+      "LauncherModelPaths": {
+        "2": "Launchers/BombTER",
+        "3": "Launchers/BombTER",
+        "4": "Launchers/BombMER5",
+        "5": "Launchers/BombMER5",
+        "6": "Launchers/BombMER6"
+      }
+    },
+    {
+      "Store": "FAB500_62",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "12": "assets/mod/sharedassets/tu95 launcher.fbx"
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 1.0,
+      "Stores": []
+    },
+    {
+      "Name": "Fictional Bomber",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "Mk84",
+          "Count": 6
+        },
+        {
+          "Station": 2, 
+          "Name": "Mk84",
+          "Count": 6
+        },
+        {
+          "Station": 3, 
+          "Name": "Mk84",
+          "Count": 6
+        },
+        {
+          "Station": 4, 
+          "Name": "Mk84",
+          "Count": 6
+        },
+        {
+          "Station": 5, 
+          "Name": "Mk84",
+          "Count": 6
+        }
+      ]
+    }
+  ]
+}

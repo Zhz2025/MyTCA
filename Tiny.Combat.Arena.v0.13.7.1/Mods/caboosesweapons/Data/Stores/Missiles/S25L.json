@@ -1,0 +1,51 @@
+{
+  "Name": "S25L",
+  "DisplayName": "S-25L",
+  "Description": "IR guided air to ground guided missile",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/s25l.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchMedium",
+  "DotColors": [ 155, 165, 172 ],
+  "Mass": 370.0,
+  "Length": 3.56,
+  "Diameter": 0.34,
+  "Drag": 0.1,
+
+  "MotorStages": [
+    {
+      "Duration": 8.0,
+      "Delay": 0.0,
+      "Thrust": 30.0,
+      "FXParent": "Motor",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 12.0,
+    "LoftMinTTI": 3.0,
+    "LoftMaxTTI": 12.0,
+    "MaxRange": 12000.0,
+    "MaxG": 7,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 30,
+    "MaxTurnRate": 180,
+    "SpeedOptimal": 1300,
+    "SpeedMinimum": 75
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 200,
+    "ImpactPenetration": 2,
+    "SplashDamage": 50,
+    "Force": 1500.0,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

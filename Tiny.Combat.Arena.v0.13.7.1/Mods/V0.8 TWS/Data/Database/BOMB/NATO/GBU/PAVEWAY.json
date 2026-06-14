@@ -1,0 +1,194 @@
+[
+  {
+    "Name": "GBU1",
+    "DisplayName": "GBU-1/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Initially known as the BOLT-117. This is an laser-guided 750lb high explosive bomb with low drag. Early model has limited tactical capability, but is still an improvement over unguided bombs.",
+    "Tactics": "Early laser guided bombs must be guided the entire flight, else they will fall short of their target. Try slowing down after dropping the LGB to better ensure hits on targets."
+  },
+  {
+    "Name": "GBU11",
+    "DisplayName": "GBU-11/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 3000lb high explosive bomb with low drag. Very devastating.",
+    "Tactics": "Early laser guided bombs must be guided the entire flight, else they will fall short of their target. Try slowing down after dropping the LGB to better ensure hits on targets."
+  },
+  {
+    "Name": "GBU10B",
+    "DisplayName": "GBU-10B/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 2000lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU10C",
+    "DisplayName": "GBU-10C/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 2000lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU10C_N",
+    "DisplayName": "GBU-10C/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 2000lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU10D",
+    "DisplayName": "GBU-10D/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 2000lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU10D_N",
+    "DisplayName": "GBU-10D/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 2000lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU10G",
+    "DisplayName": "GBU-10G/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 2000lb bunker-buster bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers. Bunker busters trade blast damage for incredible single-target damage."
+  },
+  {
+    "Name": "GBU10J",
+    "DisplayName": "GBU-10J/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 2000lb bunker-buster bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers. Bunker busters trade blast damage for incredible single-target damage."
+  },
+  {
+    "Name": "GBU12B",
+    "DisplayName": "GBU-12B/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 500lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU12C",
+    "DisplayName": "GBU-12C/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 500lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU12C_N",
+    "DisplayName": "GBU-12C/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 500lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU12D",
+    "DisplayName": "GBU-12D/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 500lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU12D_N",
+    "DisplayName": "GBU-12D/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 500lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU16",
+    "DisplayName": "GBU-16/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 1000lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU16B_N",
+    "DisplayName": "GBU-16B/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 1000lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU16C_N",
+    "DisplayName": "GBU-16C/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Laser-guided 1000lb bomb with low drag.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU22",
+    "DisplayName": "GBU-22/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Advanced GPS/laser-guided 500lb bomb with low drag.",
+    "Tactics": "GPS/laser guided bombs are complex, advanced, and long ranged, capable of multiple simultaneous bomb strikes against separate targets while retaining the high accuracy of laser guided bombs. The best of both worlds."
+  },
+  {
+    "Name": "GBU24",
+    "DisplayName": "GBU-24/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Advanced GPS/laser-guided 2000lb bomb with low drag.",
+    "Tactics": "GPS/laser guided bombs are complex, advanced, and long ranged, capable of multiple simultaneous bomb strikes against separate targets while retaining the high accuracy of laser guided bombs. The best of both worlds."
+  },
+  {
+    "Name": "GBU24A",
+    "DisplayName": "GBU-24A/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Advanced GPS/laser-guided 2000lb bomb with low drag.",
+    "Tactics": "GPS/laser guided bombs are complex, advanced, and long ranged, capable of multiple simultaneous bomb strikes against separate targets while retaining the high accuracy of laser guided bombs. The best of both worlds."
+  },
+  {
+    "Name": "GBU24B",
+    "DisplayName": "GBU-24B/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Advanced GPS/laser-guided 2000lb bunker-buster bomb with low drag.",
+    "Tactics": "GPS/laser guided bombs are complex, advanced, and long ranged, capable of multiple simultaneous bomb strikes against separate targets while retaining the high accuracy of laser guided bombs. The best of both worlds."
+  },
+  {
+    "Name": "GBU24N",
+    "DisplayName": "GBU-24N/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Advanced GPS/laser-guided 2000lb bomb with low drag.",
+    "Tactics": "GPS/laser guided bombs are complex, advanced, and long ranged, capable of multiple simultaneous bomb strikes against separate targets while retaining the high accuracy of laser guided bombs. The best of both worlds."
+  },
+  {
+    "Name": "GBU27",
+    "DisplayName": "GBU-27/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Advanced GPS/laser-guided 2000lb bunker-buster bomb with low drag.",
+    "Tactics": "GPS/laser guided bombs are complex, advanced, and long ranged, capable of multiple simultaneous bomb strikes against separate targets while retaining the high accuracy of laser guided bombs. The best of both worlds."
+  },
+  {
+    "Name": "GBU28",
+    "DisplayName": "GBU-28/B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Advanced GPS/laser-guided 5000lb bunker-buster bomb with low drag. Very devastating.",
+    "Tactics": "GPS/laser guided bombs are complex, advanced, and long ranged, capable of multiple simultaneous bomb strikes against separate targets while retaining the high accuracy of laser guided bombs. The best of both worlds. This bomb is a 5000 pound super-heavy bunker buster bomb with a 625 pound explosive charge. The charge may not seem like much, but the sheer kinetic energy from this bomb imparts a mild earthquake effect to nearby buildings, obliterating anything non-hardened in the blast, while ensuring whatever the bomb directly hit ceases to be."
+  }
+]

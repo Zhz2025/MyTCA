@@ -1,0 +1,55 @@
+{
+  "Name": "CBU103",
+  "DisplayName": "CBU-103",
+  "Description": "Anti-tank cluster bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/cbu/cbu103.fbx",
+  "DotColors": [ 215, 216, 210 ],
+  "Mass": 430.9,
+  "Length": 2.3368,
+  "Diameter": 0.39,
+  "Drag": 0.05,
+
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.0,
+    "MaxG": 16,
+    "MaxRange": 145000.0,
+    "EffectiveRange": 165000,
+    "SeekerDelay": 1.5,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 100,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 5.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 35,
+    "SplashDamage": 35,
+    "SplashPenetration": 40,
+    "Force": 3000.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 200.0,
+    "IsClusterMunition": true,
+    "BombletCount": 103, //~0.5 IRL value for performance's sake//
+    "BombletSpread": 25.0,
+    "SelfDestruct": 600
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ClusterAirBurst",
+    "Ground": "Effects/Explosion/ClusterGroundBurst",
+    "Water": "Effects/Impacts/WaterImpactSpike",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.5,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "Name": "M901A",
+  "ModelPath": "assets/tsc/vehicles/nato/m901.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 30,
+  "Armor": 0,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "SAM",
+  "IsStatic": true,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.4} ],
+    "Radar": [ {"Angle": 0, "Signature": 50000} ],
+    "Radiation": 1,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 1.9,
+    "Width": 2.3,
+    "Length": 5.7
+  },
+  "Movement": {
+    "MaxSpeed": 0,
+    "Acceleration": 0,
+    "TurnRate": 0
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Sensors": [
+    {
+      "Name": "MPQ-53",
+      "MountPoint": "radarempty",
+      "Domain": "Air",
+      "MaxRange": 175000,
+      "EffectiveRange": 1340000,
+      "MinAltitude": 15,
+      "Detectability": 0.2,
+      "FieldOfView": 360
+    },
+  ],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "MIM104A",
+        "FireDelay": 9,
+        "LaunchSpeed": 12,
+        "ReloadTime": 100,
+        "ReloadCount": -1,
+        "HideMunition": false
+      },
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "TurretTraverse",
+        "TurretElevation": "TurretElevation",
+        "LauncherMounts": ["Mount0", "Mount01", "Mount1", "Mount2", "Mount3", "Mount4"]
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 2,
+        "PassiveResponseTime": 5,
+        "MaxRange": 105000,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+          "AimTimeMin": 0,
+          "AimTimeMax": 0
+      },
+      "Motion": {
+        "ElevationSpeed": 5,
+        "Elevation": 45,
+        "Depression": -45,
+        "TraverseSpeed": 10,
+        "IsTraverseLimited": false
+      }
+    }
+  ]
+}

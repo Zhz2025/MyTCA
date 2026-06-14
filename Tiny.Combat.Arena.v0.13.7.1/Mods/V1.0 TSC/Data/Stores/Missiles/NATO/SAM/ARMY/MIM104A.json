@@ -1,0 +1,63 @@
+{
+  "Name": "MIM104A",
+  "DisplayName": "MIM-104A",
+  "Description": "It's a long range SAM. What more do you want from me?",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/mim104a.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 210, 118, 118 ],
+  "Mass": 912.2,
+  "Length": 5.3,
+  "Diameter": 0.41,
+  "Drag": 0.07,
+
+  "MotorStages": [
+    {
+      "Duration": 0.0,
+      "Delay": 0.05,
+      "Thrust": 0.0,
+      "Discard": "Cap",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 12.0,
+      "Delay": 0.0,
+      "Thrust": 115.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Command",
+    "Navigation": "Loft",
+    "LoftAngleMax": 30.0,
+    "LoftMinTTI": 12.5,
+    "LoftMaxTTI": 25.0,
+	"Responsiveness": 1.1,
+	"Proportionality": 50,
+    "MaxG": 30,
+    "MaxRange": 105000,
+    "EffectiveRange": 999999999, //guided by radar set//
+    "SeekerFOV": 180,
+    "SeekerDelay": 1.5,
+    "MaxTurnRate": 160,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 350
+  },
+  "Warhead": {
+    "ArmTime": 3.5,
+    "BlastRadius": 60.0,
+    "ImpactDamage": 50,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 120
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  }
+}

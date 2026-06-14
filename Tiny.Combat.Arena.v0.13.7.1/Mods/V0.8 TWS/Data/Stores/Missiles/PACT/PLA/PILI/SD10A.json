@@ -1,0 +1,61 @@
+{
+    "Name": "SD10A",
+    "DisplayName": "SD-10A",
+    "Description": "Medium-Range Active Radar guided air to air missile with countermeasure rejection.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/pili/sd10a.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 207.0,
+    "Length": 3.7,
+    "Diameter": 0.203,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.0,
+      "Delay": 0.5,
+      "Thrust": 35.7,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 4.0,
+      "Delay": 6.5,
+      "Thrust": 6.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 12.0,
+    "LoftMinTTI": 20.0,
+    "LoftMaxTTI": 30.0,
+    "MaxG": 34,
+    "MaxRange": 70000,
+    "EffectiveRange": 60000,
+    "SeekerDelay": 0.95,
+    "SeekerFOV": 57,
+    "MaxTurnRate": 27,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 0.73
+  },
+  "Warhead": {
+    "ArmTime": 2,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 11.0,
+    "SelfDestruct": 95
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

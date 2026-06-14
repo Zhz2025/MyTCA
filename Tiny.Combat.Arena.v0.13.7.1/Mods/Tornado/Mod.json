@@ -1,0 +1,13 @@
+{
+  "Name": "BM's Panaiva Tornado Pack",
+  "ShortName": "TRND",
+  "DisplayName": "Tornado",
+  "Summary": "Adds 4 Variaints of the Panavia Tornado",
+  "Description": "Adds Tornado (fuck Viper) Needs Unsmart’s weapons and TWS",
+  "Thumbnail": "assets/mod/kitty.png",
+  "Preview": "assets/mod/kitty.png",
+  "Id": 3433651643,
+  "Assets": [
+    "assetsBM's Panaiva Tornado Pack"
+  ]
+}

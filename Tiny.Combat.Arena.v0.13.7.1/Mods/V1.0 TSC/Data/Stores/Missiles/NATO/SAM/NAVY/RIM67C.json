@@ -1,0 +1,64 @@
+{
+    "Name": "RIM67C",
+    "DisplayName": "RIM-67C SM-2ER",
+    "Description": "Heavyweight USN Long-Range SAM.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/rim67c.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 1630.0,
+    "Length": 8.0,
+    "Diameter": 0.35,
+    "Drag": 0.075,
+	
+  "MotorStages": [
+    {
+      "Duration": 6.6,
+      "Delay": 0.0,
+      "Thrust": 342.2, //Hercules Mk70 Booster//
+      "Discard": "Booster",
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 22.1,
+      "Delay": 6.4,
+      "Thrust": 43.7, //Aerojet Mk30 Mod 4 (fills out extra missile length gained from SM-2 modification)//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 48.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Proportionality": 500,
+    "Responsiveness": 0.9,
+    "MaxG": 24,
+    "MaxRange": 230000,
+    "EffectiveRange": 285000,
+    "SeekerDelay": 3.0,
+    "SeekerFOV": 110,
+    "MaxTurnRate": 42,
+    "SpeedOptimal": 450,
+    "SpeedMinimum": 180,
+    "CountermeasureResistance": 0.2
+  },
+  "Warhead": {
+    "ArmTime": 5.2,
+    "BlastRadius": 70,
+    "ImpactDamage": 0,
+    "SplashDamage": 260,
+    "Force": 5000.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 240
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

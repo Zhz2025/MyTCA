@@ -1,0 +1,62 @@
+[
+  {
+    "Name": "GSh-30S",
+    "Bullet": "30mm CWP HE-T",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 30mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 150,
+    "RecoilForce": 300,
+    "Gun":
+    {
+      "FireDelay": 0.018,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 900,
+      "Deviation": 0.28,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.03,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "NR-30S",
+    "Bullet": "30mm CWP HEI",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 30mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 160,
+    "RecoilForce": 300,
+    "Gun":
+    {
+      "FireDelay": 0.034,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 780,
+      "Deviation": 0.25,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.03,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  }
+]

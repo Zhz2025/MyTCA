@@ -1,0 +1,66 @@
+{
+    "Name": "AIM132B",
+    "DisplayName": "AIM-132B ASRAAM",
+    "Description": "Advanced IR guided air to air missile with CM Resistance and off-boresight abilities.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/bae/aim132b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 103.5,
+    "Length": 2.9,
+    "Diameter": 0.165,
+    "Drag": 0.022,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.5,
+      "Delay": 0.0,
+      "Thrust": 16.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 21.5,
+      "Delay": 0.0,
+      "Thrust": 3.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 0.6,
+      "Delay": 0.0,
+      "Thrust": 0.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 60,
+    "Responsiveness": 1.7, //body lifting & TVC//
+    "MaxRange": 70000,
+    "EffectiveRange": 85000,
+    "SeekerDelay": 0.8,
+    "SeekerFOV": 360,
+    "MaxTurnRate": 95,
+    "SpeedOptimal": 201,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 0.18
+  },
+  "Warhead": {
+    "ArmTime": 1.2,
+    "BlastRadius": 20.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 230,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5,
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "B57",
+    "DisplayName": "B57 Mod 5",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 20 kiloton atomic bomb with low drag.",
+    "Tactics": "Nuclear weapons have a wide range of explosive yields, but are all significantly more devastating than any single conventional weapon.\n\nLower yield nuclear weapons are large enough to clear out entire airbases or towns, but aren't large enough to pose a serious threat to yourself and your allies."
+  },
+  {
+    "Name": "B61-4",
+    "DisplayName": "B61 Mod 4",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 45 kiloton atomic bomb with low drag.",
+    "Tactics": "Nuclear weapons have a wide range of explosive yields, but are all significantly more devastating than any single conventional weapon.\n\nLower yield nuclear weapons are large enough to clear out entire airbases or towns, but aren't large enough to pose a serious threat to yourself and your allies."
+  },
+  {
+    "Name": "B61-4R",
+    "DisplayName": "B61 Mod 4R",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Unguided 45 kiloton atomic bomb with high-drag parachute.",
+    "Tactics": "Nuclear weapons have a wide range of explosive yields, but are all significantly more devastating than any single conventional weapon.\n\nLower yield nuclear weapons are large enough to clear out entire airbases or towns, but aren't large enough to pose a serious threat to yourself and your allies.\n\nThe B-61 can be used as a parachute bomb as well, providing ample time to clear the blast radius."
+  }
+]

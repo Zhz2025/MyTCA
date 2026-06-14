@@ -1,0 +1,330 @@
+{
+  "Name": "E-3 Sentry",
+  "AllowedStores": [
+    {
+      "Store": "AIM9X",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "3": "assets/mod/sharedassets/3x launcher.fbx"
+      }
+    },
+    {
+      "Store": "GBU39A",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "4": "assets/mod/sharedassets/bru-61a.fbx"
+      }
+    },
+    {
+      "Store": "AGM130A",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4",
+        "3": "assets/mod/sharedassets/3x launcher.fbx"
+      }
+    },
+    {
+      "Store": "AGM154A",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4",
+        "3": "assets/mod/sharedassets/3x launcher.fbx"
+      }
+    },
+    {
+      "Store": "AIM120D3",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AGM65Launcher",
+        "2": "Launchers/AGM65LauncherX3",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+    {
+      "Store": "AIM7Q",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4",
+        "3": "assets/mod/sharedassets/3x launcher.fbx"
+      }
+    },
+    {
+      "Store": "MPBM",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4",
+        "3": "assets/mod/sharedassets/3x launcher.fbx"
+      }
+    },
+    {
+      "Store": "V2P",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4",
+        "3": "assets/mod/sharedassets/3x launcher.fbx"
+      }
+    },
+    {
+      "Store": "F18Droptank",
+      "MaxCountPerStation": {
+        "3": 1,
+        "4": 1,
+        "15": 1
+      },
+      "LauncherModelPaths": {}
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 1.0,
+      "Stores": []
+    },
+    {
+      "Name": "Air to Air",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9X",
+          "Count": 3
+        },
+        {
+          "Station": 10,
+          "Name": "AIM9X",
+          "Count": 3
+        },
+        {
+          "Station": 2,
+          "Name": "AIM120D3",
+          "Count": 3
+        },
+        {
+          "Station": 9,
+          "Name": "AIM120D3",
+          "Count": 3
+        },
+        {
+          "Station": 3,
+          "Name": "AIM120D3",
+          "Count": 3
+        },
+        {
+          "Station": 8,
+          "Name": "AIM120D3",
+          "Count": 3
+        },
+        {
+          "Station": 4,
+          "Name": "AIM7Q",
+          "Count": 3
+        },
+        {
+          "Station": 6,
+          "Name": "AIM7Q",
+          "Count": 3
+        }
+      ]
+    },
+    {
+	"Name": "Overkill [Air]",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9X",
+          "Count": 3
+        },
+        {
+          "Station": 10,
+          "Name": "AIM9X",
+          "Count": 3
+        },
+        {
+          "Station": 2,
+          "Name": "AIM120D3",
+          "Count": 3
+        },
+        {
+          "Station": 9,
+          "Name": "AIM120D3",
+          "Count": 3
+        },
+        {
+          "Station": 3,
+          "Name": "AIM120D3",
+          "Count": 3
+        },
+        {
+          "Station": 8,
+          "Name": "AIM120D3",
+          "Count": 3
+        },
+        {
+          "Station": 4,
+          "Name": "AIM7Q",
+          "Count": 3
+        },
+        {
+          "Station": 6,
+          "Name": "AIM7Q",
+          "Count": 3
+        },
+        {
+          "Station": 5,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 7,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 12,
+          "Name": "V2P",
+          "Count": 1
+        }
+      ]
+    },
+    {
+	"Name": "Overkill [Ground]",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9X",
+          "Count": 3
+        },
+        {
+          "Station": 10,
+          "Name": "AIM9X",
+          "Count": 3
+        },
+        {
+          "Station": 2,
+          "Name": "GBU39A",
+          "Count": 4
+        },
+        {
+          "Station": 9,
+          "Name": "GBU39A",
+          "Count": 4
+        },
+        {
+          "Station": 3,
+          "Name": "AGM154A",
+          "Count": 2
+        },
+        {
+          "Station": 8,
+          "Name": "AGM154A",
+          "Count": 2
+        },
+        {
+          "Station": 4,
+          "Name": "AGM130A",
+          "Count": 3
+        },
+        {
+          "Station": 6,
+          "Name": "AGM130A",
+          "Count": 3
+        },
+        {
+          "Station": 5,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 7,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 12,
+          "Name": "V2P",
+          "Count": 1
+        }
+      ]
+    },
+    {
+	"Name": "Just why?",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 10,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 2,
+          "Name": "V2P",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "V2P",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 8,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 4,
+          "Name": "V2P",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "V2P",
+          "Count": 1
+        },
+        {
+          "Station": 11,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 13,
+          "Name": "MPBM",
+          "Count": 3
+        },
+        {
+          "Station": 12,
+          "Name": "V2P",
+          "Count": 1
+        }
+      ]
+    },
+    {
+	"Name": "WHAT THE FUCK IS A KILOMETER!",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 14,
+          "Name": "F15C",
+          "Count": 20
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+    "Name": "RIM66A",
+    "DisplayName": "RIM-66A SM-1MR",
+    "Description": "Medium weight medium range naval SAM.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/rim66a.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 565.5,
+    "Length": 4.57,
+    "Diameter": 0.35,
+    "Drag": 0.06,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.0,
+      "Delay": 0.0,
+      "Thrust": 75.6, //Aerojet Mk27 Dual-Thrust motor//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 10.0,
+      "Delay": 4.0,
+      "Thrust": 22.6, //Aerojet Mk27 Dual-Thrust motor//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 1.0,
+    "LoftMinTTI": 15.0,
+    "LoftMaxTTI": 30.0,
+    "Proportionality": 500,
+    "MaxG": 16, //should be like 25-30 but come on. its already practically undodgeable as it already is with proportional guidance//
+    "MaxRange": 46000,
+    "EffectiveRange": 90000,
+    "SeekerDelay": 1.0,
+    "SeekerFOV": 75,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 450,
+    "SpeedMinimum": 180,
+    "CountermeasureResistance": 0.6
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 65,
+    "ImpactDamage": 0,
+    "SplashDamage": 230,
+    "Force": 5000.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 120
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "Name": "R27ER",
+  "DisplayName": "R-27ER",
+  "Description": "Medium-long range high speed SARH missile.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/alamo/r27er.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 348.7,
+  "Length": 4.78,
+  "Diameter": 0.26,
+  "Drag": 0.038,
+
+  "MotorStages": [
+    {
+      "Duration": 2.5,
+      "Delay": 0.00,
+      "Thrust": 56.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 5.5,
+      "Delay": 2.50,
+      "Thrust": 34.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 35,
+    "Responsiveness": 0.7, //It's a lighter telephone pole.//
+    "MaxRange": 95000,
+    "EffectiveRange": 68575,
+    "SeekerDelay": 1.00,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 300,
+    "CountermeasureRate": 0.75
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 250,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 8.0,
+    "SelfDestruct": 105
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

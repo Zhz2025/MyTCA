@@ -1,0 +1,179 @@
+{
+  "Name": "M247", //hypothetical service variant with upgraded sensors and fire control on an M60A3 chassis//
+  "ModelPath": "assets/tsc/vehicles/nato/m247.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 250,
+  "Armor": 5,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "AAA",
+  "IsStatic": false,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radar": [ {"Angle": 0, "Signature": 1400.0} ],
+    "Radiation": 1,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 3.5,
+    "Width": 4.12,
+    "Length": 7.45
+  },
+  "Movement": {
+    "MaxSpeed": 20,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Sensors": [
+    {
+      "Name": "APG66",
+      "MountPoint": "FCRadar",
+      "Domain": "Air",
+      "MaxRange": 150000,
+      "EffectiveRange": 56000,
+      "MinAltitude": 10,
+      "Detectability": 0.0,
+      "FieldOfView": 120
+    },
+    {
+      "Name": "Optics",
+      "MountPoint": "Model",
+      "Domain": "All",
+      "MaxRange": 6000,
+      "EffectiveRange": 9000,
+      "MinAltitude": 0,
+      "Detectability": 0.0,
+      "FieldOfView": 360
+    },
+    {
+      "Name": "APG68V0",
+      "MountPoint": "SRadar",
+      "Domain": "Air",
+      "MaxRange": 160000,
+      "EffectiveRange": 85000,
+      "MinAltitude": 30,
+      "Detectability": 0.0,
+      "FieldOfView": 360
+    }
+  ],
+  "Spinners": [
+    {
+      "PartName": "SearchRadar",
+      "Speed": [0, 190, 0]
+    }
+	],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Weapon": "40mm/L70",
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "Turret",
+        "TurretElevation": "Gun",
+        "Barrels": [
+          {"Barrel": "BarrelL", "FirePoint": "FireL"},
+          {"Barrel": "BarrelR", "FirePoint": "FireR"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 40,
+        "Elevation": 85,
+        "Depression": 10,
+        "TraverseSpeed": 45,
+        "IsTraverseLimited": false,
+        "LeftLimit": 120,
+        "RightLimit": 120
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 5,
+        "MaxRange": 8000,
+        "PriorityType": "Attacker",
+        "UsesSensor": "Optics",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": true,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 4,
+        "BurstLength": 8,
+        "BurstDelay": 0.5,
+        "UseTimedFuze": true
+      },
+      "Error": {
+        "Leading": 100,
+        "EffectiveRange": 3000,
+        "FalloffRange": 3500,
+        "FalloffError": 100,
+        "MinHeight": 2,
+        "OffsetSpeed": 0.3
+      },
+      "Recoil": {
+        "Distance": 0.35,
+        "Recovery": 1.5
+      }
+    },
+    {
+      "Weapon": "DUMMYGUN",
+      "Model": {
+        "TurretParent": "Turret",
+        "TurretAzimuth": "RadarTraverse",
+        "TurretElevation": "RadarElevation",
+        "Barrels": [
+          {"Barrel": "Dish", "FirePoint": "FCRadar"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 40,
+        "Elevation": 85,
+        "Depression": 10,
+        "TraverseSpeed": 65,
+        "IsTraverseLimited": false
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 2,
+        "MaxRange": 150000,
+        "PriorityType": "Attacker",
+        "UsesSensor": "APG66",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 99998,
+        "AimTimeMax": 99999
+      },
+      "Error": { },
+      "Recoil": {}
+    }
+  ]
+}

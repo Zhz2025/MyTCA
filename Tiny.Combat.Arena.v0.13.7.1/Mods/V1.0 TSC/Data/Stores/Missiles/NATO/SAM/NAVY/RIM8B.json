@@ -1,0 +1,65 @@
+{
+    "Name": "RIM8B",
+    "DisplayName": "RIM-8B Talos",
+    "Description": "Extremely large and extremely long ranged naval SAM. 0.5 kiloton nuclear warhead",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/rim8b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 3310.0,
+    "Length": 9.5,
+    "Diameter": 0.7,
+    "Drag": 0.10,
+	
+  "MotorStages": [
+    {
+      "Duration": 5.4,
+      "Delay": 0.0,
+      "Thrust": 488.5, //Hercules Mk11//
+      "Discard": "Booster",
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 120.0,
+      "Delay": 5.6,
+      "Thrust": 20.0, //Bendix Ramjet Sustainer(??)//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Command",
+    "Navigation": "Loft",
+    "LoftAngleMax": 18.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Proportionality": 50,
+    "Responsiveness": 0.7,
+    "MaxG": 15,
+    "MaxRange": 112000,
+    "EffectiveRange": 9999999999,
+    "SeekerDelay": 10.0,
+    "SeekerFOV": 180,
+    "MaxTurnRate": 10,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 350,
+    "CountermeasureResistance": 0.8
+  },
+  "Warhead": {
+    "ArmTime": 10.0,
+    "BlastRadius": 350.0,
+    "ImpactDamage": 175000,
+    "SplashDamage": 600,
+    "Force": 4500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 50.0,
+    "SelfDestruct": 260
+  },
+  "Effects": {
+    "Air": "assets/mod/fx/2ktab.prefab",
+    "Ground": "assets/mod/fx/2ktab.prefab",
+    "Water": "assets/mod/fx/2ktab.prefab",
+    "CraterSize": "Huge"
+  }
+}

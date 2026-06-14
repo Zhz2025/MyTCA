@@ -1,0 +1,57 @@
+{
+    "Name": "9K116",
+    "DisplayName": "9M117 Bastion GLATGM",
+    "Description": "Beam-Riding Guided Gun-Launched ATGM fired from T-55AM and T-62M tanks.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/9k112.fbx",
+    "FireSound": "event:/Weapons/CannonMedium",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 18.8,
+    "Length": 1.15,
+    "Diameter": 0.100,
+    "Drag": 0.01,
+	
+  "MotorStages": [
+    {
+      "Duration": 6.0,
+      "Delay": 0.0,
+      "Thrust": 0.6,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Navigation": "Loft",
+    "LoftAngleMax": 3.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 50.0,
+    "Prediction": 0.1,
+    "Proportionality": 500,
+    "MaxG": 5,
+    "MaxRange": 4000,
+    "EffectiveRange": 12000,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 20,
+    "MaxTurnRate": 10,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 1.1
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 5.0,
+    "ImpactDamage": 250,
+    "ImpactPenetration": 14,
+    "SplashDamage": 75,
+    "SplashPenetration": 40,
+    "Force": 1500.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 17
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

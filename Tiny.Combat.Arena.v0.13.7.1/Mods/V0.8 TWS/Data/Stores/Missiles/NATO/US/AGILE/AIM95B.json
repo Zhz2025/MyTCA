@@ -1,0 +1,65 @@
+{
+    "Name": "AIM95B",
+    "DisplayName": "AIM-95B AGILE",
+    "Description": "Advanced IR guided air to air missile with CM Resistance and off-boresight abilities.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aaam/aim95b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 182.5,
+    "Length": 2.9,
+    "Diameter": 0.203,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.0,
+      "Delay": 0.0,
+      "Thrust": 35.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 34.0,
+      "Delay": 0.0,
+      "Thrust": 4.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 85,
+    "Responsiveness": 1.5, //dynamically unstable fin layout & TVC//
+    "MaxRange": 52000,
+    "EffectiveRange": 74500,
+    "SeekerDelay": 0.2,
+    "SeekerFOV": 359,
+    "MaxTurnRate": 120,
+    "SpeedOptimal": 2,
+    "SpeedMinimum": 1,
+    "CountermeasureRate": 0.4
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 180,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5,
+    "SelfDestruct": 34
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.2,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

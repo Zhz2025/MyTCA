@@ -1,0 +1,93 @@
+[
+  {
+    "Name": "DM13",
+    "BulletType": "Aicraft",
+
+    "TracerColor": [255, 128, 64],
+    "TracerSize": 0.15,
+    "TracerLength": 1,
+
+    "TimeToLive": 1.8,
+    "Gravity": 3,
+    "IsThick": true,
+    "BulletDiameter": 2.7,
+
+    "ImpactDamage": 10,
+    "ImpactPenetration": 2,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": true,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 10.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 12,
+
+    "GroundImpactFxName": "GrassAC_AP",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC_AP",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC_AP"
+  },
+  {
+    "Name": "DM33",
+    "BulletType": "Aicraft",
+
+    "TracerColor": [255, 128, 64],
+    "TracerSize": 0.15,
+    "TracerLength": 0,
+
+    "TimeToLive": 2,
+    "Gravity": 3,
+    "IsThick": true,
+    "BulletDiameter": 2.7,
+
+    "ImpactDamage": 18,
+    "ImpactPenetration": 3,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": true,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "GroundImpactFxName": "GrassAC_AP",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC_AP",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC_AP"
+  },
+  {
+    "Name": "DM21",
+    "BulletType": "Aicraft",
+
+    "TracerColor": [255, 225, 128],
+    "TracerSize": 0.15,
+    "TracerLength": 0,
+
+    "TimeToLive": 1.8,
+    "Gravity": 3,
+    "IsThick": true,
+    "BulletDiameter": 2.7,
+
+    "ImpactDamage": 0,
+    "ImpactPenetration": 0,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": true,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 13,
+    "SplashPenetration": 1,
+    "SplashDamage": 20,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  },
+]

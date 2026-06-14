@@ -1,0 +1,65 @@
+{
+  "Name": "SA-N-3M",
+  "DisplayName": "M-11M Shtorm 4K65",
+  "Description": "Tactical anti-aircraft missile system targeting low-altitude aircraft.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/v611m.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 234, 234, 234 ],
+  "Mass": 1845.1,
+  "Length": 6.1,
+  "Diameter": 0.650,
+  "Drag": 0.12,
+
+  "MotorStages": [
+    {
+      "Duration": 6.5,
+      "Delay": 0.0,
+      "Thrust": 142.5,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 35.5,
+      "Delay": 6.3,
+      "Thrust": 23.5,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance":
+  {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 15.0,
+    "LoftMinTTI": 15.0,
+    "LoftMaxTTI": 30.0,
+    "Prediction": 1.0,
+    "Responsiveness": 0.9,
+    "Proportionality": 500,
+    "MaxG": 22,
+    "MaxRange": 56000,
+    "EffectiveRange": 85000,
+    "SeekerFOV": 180,
+    "SeekerDelay": 0.1,
+    "MaxTurnRate": 16,
+    "SpeedOptimal": 400,
+    "SpeedMinimum": 150,
+    "CountermeasureRate": 0.6
+  },
+  "Warhead": {
+    "ArmTime": 3.5,
+    "BlastRadius": 80.0,
+    "ImpactDamage": 350,
+    "SplashDamage": 270,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 30,
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

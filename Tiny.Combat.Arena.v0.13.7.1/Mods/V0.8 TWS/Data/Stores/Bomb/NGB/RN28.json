@@ -1,0 +1,30 @@
+{
+  "Name": "RN28",
+  "DisplayName": "RN-28-4",
+  "Description": "Low drag 260kg unguided 30 kiloton tactical atomic bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/rn/rn28.fbx",
+  "DotColors": [ 235, 235, 231 ],
+  "Mass": 261.5,
+  "Length": 3.2,
+  "Diameter": 0.45,
+  "Drag": 0.019,
+
+  "Warhead": {
+    "ArmTime": 6.0,
+    "BlastRadius": 2000.0,
+    "ImpactDamage": 800000000,
+    "ImpactPenetration": 800,
+    "SplashPenetration": 16,
+    "SplashDamage": 2000,
+    "Force": 3000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 600
+  },
+  "Effects": {
+    "Air": "assets/mod/fx/20ktblastab.prefab",
+    "Ground": "assets/mod/fx/20ktblast.prefab",
+    "Water": "assets/mod/fx/20ktblast.prefab",
+    "CraterSize": "Huge"
+  }
+}

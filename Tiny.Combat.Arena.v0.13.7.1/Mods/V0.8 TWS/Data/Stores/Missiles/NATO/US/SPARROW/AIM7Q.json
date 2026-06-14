@@ -1,0 +1,62 @@
+{
+    "Name": "AIM7Q",
+    "DisplayName": "AIM-7Q",
+    "Description": "ARH/IR guided air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim7/aim7p/aim7q.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 241.0,
+    "Length": 3.7,
+    "Diameter": 0.200,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 5.0,
+      "Delay": 0.0,
+      "Thrust": 25.7,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 18.0,
+      "Delay": 5.0,
+      "Thrust": 5.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "Navigation": "Loft",
+    "LoftAngleMax": 15.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 30,
+    "MaxRange": 210000,
+    "EffectiveRange": 310000,
+    "SeekerDelay": 0.85,
+    "SeekerFOV": 160,
+    "MaxTurnRate": 35,
+    "SpeedOptimal": 540,
+    "SpeedMinimum": 270,
+    "CountermeasureRate": 0.20
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 220,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 240
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

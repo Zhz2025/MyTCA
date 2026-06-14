@@ -1,0 +1,55 @@
+{
+    "Name": "S13OF",
+    "DisplayName": "122mm S-13OF",
+    "Description": "Soviet 122mm HE rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/s13of.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 69.0,
+    "Length": 2.97,
+    "Diameter": 0.122,
+    "Drag": 0.002,
+    
+  "MotorStages": [
+    {
+      "Duration": 3.0,
+      "Delay": 0.0,
+      "Thrust": 12.9,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "None",
+    "MaxG": 0,
+    "MaxRange": 4000,
+    "EffectiveRange": 3000,
+    "SeekerDelay": 0.0,
+    "SeekerFOV": 0,
+    "MaxTurnRate": 0,
+    "SpeedMinimum": 10
+  },
+  "Warhead": {
+      "ArmTime": 0.1,
+      "BlastRadius": 9.0,
+      "ImpactDamage": 452,
+      "ImpactPenetration": 4,
+      "SplashPenetration": 2,
+      "SplashDamage": 150,
+      "Force": 9375.0,
+      "Fuze": "Impact"
+    },
+     "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionGroundMedium",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.1,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

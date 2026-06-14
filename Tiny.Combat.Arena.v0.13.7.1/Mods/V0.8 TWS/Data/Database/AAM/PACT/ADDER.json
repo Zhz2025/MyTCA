@@ -1,0 +1,10 @@
+[
+  {
+    "Name": "R77",
+    "DisplayName": "R-77-2",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Russian active radar homing air to air missile.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nR-77 is a modern MRAAM with an active radar seeker for guidance. Poor performance at range, but maintains excellent agility when it has speed."
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "Name": "CBU87",
+  "DisplayName": "CBU-87",
+  "Description": "Anti-tank cluster bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/cbu/cbu87.fbx",
+  "DotColors": [ 215, 216, 210 ],
+  "Mass": 430.9,
+  "Length": 2.3368,
+  "Diameter": 0.39,
+  "Drag": 0.05,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 25,
+    "SplashDamage": 25,
+    "SplashPenetration": 40,
+    "Force": 3000.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 900.0,
+    "IsClusterMunition": true,
+    "BombletCount": 103, //0.5 IRL value for performance's sake//
+    "BombletSpread": 17.0,
+    "SelfDestruct": 600
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ClusterAirBurst",
+    "Ground": "Effects/Explosion/ClusterGroundBurst",
+    "Water": "Effects/Impacts/WaterImpactSpike",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.5,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "Name": "GBU12C",
+  "DisplayName": "GBU-12C Paveway II",
+  "Description": "Low drag 500lb laser-guided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/gbu12/gbu-12c.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 277.1,
+  "Length": 3.32,
+  "Diameter": 0.280,
+  "Drag": 0.02,
+
+  "Guidance": {
+    "GuideType": "Laser",
+    "Navigation": "Loft",
+    "LoftAngleMax": 10,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.5,
+    "MaxG": 10,
+    "MaxRange": 120400,
+    "EffectiveRange": 25625,
+    "SeekerDelay": 1.5,
+    "MaxTurnRate": 15,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 250,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 36000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.33,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

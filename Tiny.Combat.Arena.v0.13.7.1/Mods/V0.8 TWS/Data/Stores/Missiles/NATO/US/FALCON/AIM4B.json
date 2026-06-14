@@ -1,0 +1,49 @@
+{
+    "Name": "AIM4B",
+    "DisplayName": "AIM-4B",
+    "Description": "Short range early IR guided missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim4/aim4b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 55.1,
+    "Length": 2.02,
+    "Diameter": 0.163,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.38,
+      "Delay": 0.0,
+      "Thrust": 20.46,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 19,
+    "MaxRange": 12040,
+    "EffectiveRange": 1905,
+    "SeekerDelay": 1.2,
+    "SeekerFOV": 24,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 3.0
+  },
+  "Warhead": {
+    "ArmTime": 1.4,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 60,
+    "Force": 1500.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 17
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

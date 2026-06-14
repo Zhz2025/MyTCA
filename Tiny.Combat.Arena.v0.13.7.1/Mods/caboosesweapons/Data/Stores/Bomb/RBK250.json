@@ -1,0 +1,38 @@
+{
+  "Name": "RBK250",
+  "DisplayName": "RBK-250",
+  "Description": "Anti-tank cluster bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/rbk250.fbx",
+  "DotColors": [ 143, 149, 163 ],
+  "Mass": 273.0,
+  "Length": 2.119,
+  "Diameter": 0.325,
+  "Drag": 0.05,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 25,
+    "SplashDamage": 25,
+    "SplashPenetration": 2,
+    "Force": 3000.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 450.0,
+    "IsClusterMunition": true,
+    "BombletCount": 150,
+    "BombletSpread": 34.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ClusterAirBurst",
+    "Ground": "Effects/Explosion/ClusterGroundBurst",
+    "Water": "Effects/Impacts/WaterImpactSpike",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.5,
+    "Deployed": "Mk20FinsDeployed",
+    "Retracted": "Mk20Fins"
+  }
+}

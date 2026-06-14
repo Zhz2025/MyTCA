@@ -1,0 +1,68 @@
+{
+    "Name": "BGM71A",
+    "DisplayName": "BGM-71A TOW",
+    "Description": "Wire guided surface to surface missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/bgm71a.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 18.7,
+    "Length": 1.54,
+    "Diameter": 0.127,
+    "Drag": 0.01,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.6,
+      "Delay": 0.15,
+      "Thrust": 1.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 1.6,
+      "Delay": 0.15,
+      "Thrust": 1.4,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Navigation": "Loft",
+    "LoftAngleMax": 1.5,
+    "LoftMinTTI": 10.001,
+    "LoftMaxTTI": 50.0,
+    "Proportionality": 50,
+    "MaxG": 12,
+    "MaxRange": 3000,
+    "EffectiveRange": 12000,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 40,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 1.3
+  },
+  "Warhead": {
+    "ArmTime": 3.0,
+    "BlastRadius": 5.0,
+    "ImpactDamage": 305,
+    "ImpactPenetration": 12,
+    "SplashDamage": 100,
+    "SplashPenetration": 40,
+    "Force": 1500.0,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.5,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

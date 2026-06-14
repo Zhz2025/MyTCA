@@ -1,0 +1,54 @@
+{
+    "Name": "Aspide1Aalt",
+    "DisplayName": "Aspide Mk.1A",
+    "Description": "Italian Aspide variant with clipped fins and better agility.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aspide/aspide1aalt.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 195.7,
+    "Length": 3.6,
+    "Diameter": 0.200,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 3.5,
+      "Delay": 0.3,
+      "Thrust": 37.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 10.0,
+    "LoftMinTTI": 15.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 36,
+    "MaxRange": 90000,
+    "EffectiveRange": 59000,
+    "SeekerDelay": 1.00,
+    "SeekerFOV": 92,
+    "MaxTurnRate": 44,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 210,
+    "CountermeasureRate": 0.4
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 105
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

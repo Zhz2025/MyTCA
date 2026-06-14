@@ -1,0 +1,166 @@
+{
+  "Name": "X-31A",
+  "AmmoBelts": [
+    {
+      "Name": "Mixed Tracer",
+      "Ammo": ["20mm FWP AP-T", "20mm FWP HEF-T"]
+    },
+    {
+      "Name": "Mixed Stealth",
+      "Ammo": ["20mm FWP AP", "20mm FWP HE"]
+    },
+    {
+      "Name": "Armor Piercing Tracer",
+      "Ammo" : ["20mm FWP AP-T"]
+    },
+    {
+      "Name": "High Explosive Tracer",
+      "Ammo": ["20mm FWP HEF-T"]
+    },
+    {
+      "Name": "Stealth Armor Piercing",
+      "Ammo" : ["20mm FWP AP"]
+    },
+    {
+      "Name": "Stealth High Explosive",
+      "Ammo": ["20mm FWP HE"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "AIM2000",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4"
+      }
+    },
+    {
+      "Store": "AIM120C5alt",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4"
+      }
+    },
+    {
+      "Store": "AGM154A",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4"
+      }
+    },
+    {
+      "Store": "AGM65D",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AGM65Launcher",
+        "2": "Launchers/AGM65LauncherX3",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+	  ]
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.25,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AIM2000",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AIM2000",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AIM2000",
+          "Count": 2
+        },
+        {
+          "Station": 8,
+          "Name": "AIM2000",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        },
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 2,
+          "Name": "AGM65D",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "AGM65D",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Long range strike",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AGM154A",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AGM154A",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM120C5alt",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+    "Name": "AGM114R9X",
+    "DisplayName": "AGM-114R9X Hellfire",
+    "Description": "Silly looking thing tbh",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/agm114/agm-114r9x.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 51.2,
+    "Length": 1.8,
+    "Diameter": 0.178,
+    "Drag": 0.017,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.0,
+      "Delay": 0.0,
+      "Thrust": 6.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 12.0,
+      "Delay": 2.0,
+      "Thrust": 0.6,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Laser",
+    "Navigation": "Loft",
+    "LoftAngleMax": 16.5,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 10.0,
+    "MaxG": 15,
+    "MaxRange": 7000,
+    "EffectiveRange": 10500,
+    "SeekerDelay": 0.20,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 0.45
+  },
+  "Warhead": {
+    "ArmTime": 0.1,
+    "BlastRadius": 0.0,
+    "ImpactDamage": 60,
+	"ImpactPenetration": 2,
+	"SplashPenetration": 0,
+    "SplashDamage": 0,
+    "Force": 2000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Collision/CollisionImpactSoft",
+    "Ground": "Effects/Collision/CollisionImpactHard",
+    "Water": "Effects/Collision/CollisionImpactWater"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 4.5,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

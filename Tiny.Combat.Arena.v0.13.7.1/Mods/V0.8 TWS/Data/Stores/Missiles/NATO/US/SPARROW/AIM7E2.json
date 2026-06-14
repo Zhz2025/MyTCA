@@ -1,0 +1,49 @@
+{
+    "Name": "AIM7E2",
+    "DisplayName": "AIM-7E2",
+    "Description": "Radar guided air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim7/aim7e/aim7e2.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 193.7,
+    "Length": 3.6,
+    "Diameter": 0.200,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.8,
+      "Delay": 0.0,
+      "Thrust": 35.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 25,
+    "MaxRange": 50000,
+    "EffectiveRange": 26000,
+    "SeekerDelay": 0.70,
+    "SeekerFOV": 70,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 210
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 105
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

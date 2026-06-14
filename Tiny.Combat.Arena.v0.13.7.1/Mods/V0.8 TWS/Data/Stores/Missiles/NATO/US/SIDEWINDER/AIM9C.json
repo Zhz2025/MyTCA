@@ -1,0 +1,51 @@
+{
+  "Name": "AIM9C",
+  "DisplayName": "AIM-9C",
+  "Description": "IR guided air to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/aim9/aim9c/aim9c.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchLight",
+  "DotColors": [ 235, 235, 231 ],
+  "Mass": 95.3,
+  "Length": 2.85,
+  "Diameter": 0.127,
+  "Drag": 0.05,
+
+  "MotorStages": [
+    {
+      "Duration": 5.0,
+      "Delay": 0.0,
+      "Thrust": 11.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Proportionality": 50,
+    "MaxG": 18,
+    "MaxRange": 14000,
+    "EffectiveRange": 8000,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 1.10
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 10.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

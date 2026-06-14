@@ -1,0 +1,39 @@
+{
+  "Name": "Mk20",
+  "DisplayName": "CBU-100",
+  "Description": "Anti-tank cluster bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/cbu/cbu100.fbx",
+  "DotColors": [ 215, 216, 210 ],
+  "Mass": 222.0,
+  "Length": 2.69,
+  "Diameter": 0.335,
+  "Drag": 0.05,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 25.0,
+    "ImpactDamage": 20,
+    "SplashDamage": 20,
+    "SplashPenetration": 30,
+    "Force": 3000.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 900.0,
+    "IsClusterMunition": true,
+    "BombletCount": 110, //0.5 IRL value for performance's sake//
+    "BombletSpread": 17.0,
+    "SelfDestruct": 600
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ClusterAirBurst",
+    "Ground": "Effects/Explosion/ClusterGroundBurst",
+    "Water": "Effects/Impacts/WaterImpactSpike",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.5,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

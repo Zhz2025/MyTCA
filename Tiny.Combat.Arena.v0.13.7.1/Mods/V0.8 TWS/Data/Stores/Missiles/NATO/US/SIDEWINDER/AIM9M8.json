@@ -1,0 +1,58 @@
+{
+    "Name": "AIM9M8",
+    "DisplayName": "AIM-9M-8",
+    "Description": "IR guided air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim9/aim9m/aim9m.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 90.2,
+    "Length": 2.85,
+    "Diameter": 0.127,
+    "Drag": 0.03,
+
+  "MotorStages": [
+    {
+      "Duration": 6.0,
+      "Delay": 0.0,
+      "Thrust": 12.8, //hercules mk38 mod 12//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 0.6,
+      "Delay": 0.0,
+      "Thrust": 0.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 42,
+    "MaxRange": 22000,
+    "EffectiveRange": 11550,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 80,
+    "MaxTurnRate": 35,
+    "SpeedOptimal": 400,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 0.7
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 10.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

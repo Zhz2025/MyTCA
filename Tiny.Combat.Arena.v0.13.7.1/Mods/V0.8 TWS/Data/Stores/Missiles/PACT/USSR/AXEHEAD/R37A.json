@@ -1,0 +1,68 @@
+{
+  "Name": "R37A",
+  "DisplayName": "R-37A",
+  "Description": "Even greater range and an active seeker head at the cost of heavily impacted agility and warhead size.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/axehead/r37a.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 514.2,
+  "Length": 4.06,
+  "Diameter": 0.380,
+  "Drag": 0.065,
+
+  "MotorStages": [
+    {
+      "Duration": 2.0,
+      "Delay": 0.45,
+      "Thrust": 97.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 31.5,
+      "Delay": 2.25,
+      "Thrust": 19.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax":12.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 10.0,
+    "MaxG": 15,
+    "Responsiveness": 0.4, //holy mother of telephone pole//
+    "MaxRange": 398000,
+    "EffectiveRange": 132500,
+    "SeekerDelay": 2.10,
+    "SeekerFOV": 110,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 800,
+    "SpeedMinimum": 350,
+    "CountermeasureRate": 0.65
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 240,
+    "Force": 4500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20.0,
+    "SelfDestruct": 300
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.33,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

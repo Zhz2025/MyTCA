@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "AGM84A",
+    "DisplayName": "AGM-84A Harpoon",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "American active radar homing long-range anti shipping missile. Direct flight profile.",
+    "Tactics": "Active-radar-homing missiles do not require target illumination the entire flight, so they can be launched fire-and-forget against a target.\n\nAnti ship missiles are dedicated missiles that can only target sea targets, but possess long ranges and heavy warheads."
+  },
+  {
+    "Name": "AGM84C",
+    "DisplayName": "AGM-84C Harpoon",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "American active radar homing long-range anti shipping missile. Top-attack flight profile.",
+    "Tactics": "Active-radar-homing missiles do not require target illumination the entire flight, so they can be launched fire-and-forget against a target.\n\nAnti ship missiles are dedicated missiles that can only target sea targets, but possess long ranges and heavy warheads."
+  },
+  {
+    "Name": "AGM119B",
+    "DisplayName": "AGM-119B Penguin",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Norweigan/US made IR guided anti-shipping missile.",
+    "Tactics": "IR seeker head allows fire-and-forget launches, but also allows for the seeker to engage IR contrasting surface targets as well, such as tanks."
+  },
+  {
+    "Name": "SeaEagle",
+    "DisplayName": "BAe Sea Eagle",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "British active radar homing long-range anti shipping missile.",
+    "Tactics": "Active-radar-homing missiles do not require target illumination the entire flight, so they can be launched fire-and-forget against a target.\n\nAnti ship missiles are dedicated missiles that can only target sea targets, but possess long ranges and heavy warheads."
+  },
+  {
+    "Name": "AS341",
+    "DisplayName": "AS.34 Kormoran 1",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "German-Italian ctive radar homing short-range anti shipping missile.",
+    "Tactics": "Active-radar-homing missiles do not require target illumination the entire flight, so they can be launched fire-and-forget against a target.\n\nThe Kormoran is primarily an anti-ship missile, but retains some ability to be used against ground targets."
+  },
+  {
+    "Name": "AS342",
+    "DisplayName": "AS.34 Kormoran 2",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "German-Italian active radar homing medium-range anti shipping missile.",
+    "Tactics": "Active-radar-homing missiles do not require target illumination the entire flight, so they can be launched fire-and-forget against a target.\n\nThe Kormoran is primarily an anti-ship missile, but retains some ability to be used against ground targets."
+  }
+]

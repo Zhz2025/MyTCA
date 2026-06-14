@@ -1,0 +1,242 @@
+[
+  {
+    "Name": "M61A2SH",
+    "Bullet": "20mm FWP HEF-T",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 20mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 412,
+    "RecoilForce": 240,
+    "Gun":
+    {
+      "FireDelay": 0.009,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1030,
+      "Deviation": 0.23,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "M61A1C",
+    "Bullet": "20mm FWP HEF-T",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 20mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 578,
+    "RecoilForce": 225,
+    "Gun":
+    {
+      "FireDelay": 0.009,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1030,
+      "Deviation": 0.25,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "M61A1E",
+    "Bullet": "20mm FWP HEF-T",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 20mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 940,
+    "RecoilForce": 225,
+    "Gun":
+    {
+      "FireDelay": 0.009,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1030,
+      "Deviation": 0.25,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "M61A1SE",
+    "Bullet": "20mm FWP HEF-T",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 20mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 500,
+    "RecoilForce": 225,
+    "Gun":
+    {
+      "FireDelay": 0.009,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1030,
+      "Deviation": 0.25,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "M61A1T",
+    "Bullet": "20mm FWP HEF-T",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 20mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 675,
+    "RecoilForce": 225,
+    "Gun":
+    {
+      "FireDelay": 0.009,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1030,
+      "Deviation": 0.25,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "M61A2F16",
+    "Bullet": "20mm FWP HEF-T",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 20mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 512,
+    "RecoilForce": 240,
+    "Gun":
+    {
+      "FireDelay": 0.009,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1030,
+      "Deviation": 0.23,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "GAU-2",
+    "Bullet": "20mm FWP HEF-T",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 20mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 300,
+    "RecoilForce": 80,
+    "Gun":
+    {
+      "FireDelay": 0.012,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1020,
+      "Deviation": 0.23,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "GAU-8",
+    "Bullet": "30mm FWP HEI",
+    "MuzzleFlash": "assets/mod/sharedassets/fx/muzzle effect 30mm.prefab",
+    "UseAmmo": true,
+    "AmmoCount": 1150,
+    "RecoilForce": 350,
+    "Gun":
+    {
+      "FireDelay": 0.012,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1010,
+      "Deviation": 0.34,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.05,
+      "IsContinuous": true,
+      "MinRange": 80,
+      "MaxRange": 120
+    }
+  }
+]

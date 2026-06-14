@@ -1,0 +1,64 @@
+{
+    "Name": "RIM7F",
+    "DisplayName": "RIM-7F",
+    "Description": "Radar guided ship to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/rim7f.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 231.0,
+    "Length": 3.7,
+    "Diameter": 0.200,
+    "Drag": 0.035,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.5,
+      "Delay": 0.0,
+      "Thrust": 25.6,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 11,
+      "Delay": 4.5,
+      "Thrust": 4.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Proportionality": 50,
+    "MaxG": 25,
+    "MaxRange": 19000,
+    "EffectiveRange": 43500,
+    "SeekerDelay": 0.85,
+    "SeekerFOV": 70,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 210,
+    "CountermeasureRate": 0.7
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 35.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 250,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 105
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.3,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

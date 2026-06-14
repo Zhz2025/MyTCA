@@ -1,0 +1,38 @@
+[
+  {
+    "Name": "Tornado IDS",
+    "DisplayName": "Tornado A200C",
+    "Category": "FixedWing",
+    "Filter": "Attacker",
+    "IsFancy": true,
+    "Description": "A low altitude Attacker and Interdictor The Panavia Tornado is a capable and proven platform.\n\nMade as a joint development between the UK, Italy, and Germany it serves with all nations as a primary strike and anti shipping aircraft.\n\nThe A200 is the Italian series of Tornados carrying American Mk80 bombs and Paveway LGBs as well as native support of the AS.34 and the MW-1.", 
+    "Tactics": "Low Altitude interdiction works well although at higher speeds the Tornado becomes hard to control so it's best to manage your speed well. Precision weapons or heavy ordnace are a must to take out heavily armoured targets."
+  },
+  {
+    "Name": "Tornado MFG",
+    "DisplayName": "Tornado Marine",
+    "Category": "FixedWing",
+    "Filter": "Attacker",
+    "IsFancy": true,
+    "Description": "A low altitude Attacker and Interdictor The Panavia Tornado is a capable and proven platform.\n\nMade as a joint development between the UK, Italy, and Germany it serves with all nations as a primary strike and anti shipping aircraft.\n\nThe Marineflieger is from the German side of things procured to replace the F-104 for maritime strike missions. The MFG was made to carry AS.34s and was upgraded to carry AGM-88s making it a capable threat at range.",
+    "Tactics": "The MFG Compared to other Tornados has the advantage of long range standoff weapons, Use them to great effect. As well as that it still is quite capable of low alt interdiction."
+  },
+  {
+    "Name": "Tornado F3",
+    "DisplayName": "Tornado EF.3",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "An Initial offshoot of the IDS program the Tornado ADV series was designed to fill a role as soviet bomber interceptor.\n\nThe ADV is a vast improvement to the IDS for air to air, changes include more powerful engines, an extra sidewinder pylon, extra countermeasures and most importantly the Ai.24 Radar.\n\nThe F.3 in UK service has been modernized greatly from the other ADVs supporting the latest version of skyflash, AMRAMM and ASRAAM Missiles as well as support to carry Alarm anti radiation missiles giving it the unofficial name EF.3.",
+    "Tactics": "The EF.3 Is an incredible long range fighter having great long range missiles and a very strong engine however close in it still cant turn great although it's no slouch in a dogfight either especially with its higher end missiles. Compared to other versions you can also perform SEAD sorties filling a slightly larger niche."
+  },
+  {
+    "Name": "Tornado ADV",
+    "DisplayName": "Tornado F.3",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "An Initial offshoot of the IDS program the Tornado ADV series was designed to fill a role as soviet bomber interceptor.\n\nThe ADV is a vast improvement to the IDS for air to air, changes include more powerful engines, an extra sidewinder pylon, extra countermeasures and most importantly the Ai.24 Radar.\n\nThe F.3 in Italian service serves as an interim air defence platform between the ageing F-104S and the Eurofighter, its high price and maintenance costs lead to it being replaced by F-16s in 2004.",
+    "Tactics": "The F.3 Is a great long range fighter having good long range missiles and a very strong engine however close in dogfighting doesn't suit it well and its turn performance isn't the best."
+  }
+]

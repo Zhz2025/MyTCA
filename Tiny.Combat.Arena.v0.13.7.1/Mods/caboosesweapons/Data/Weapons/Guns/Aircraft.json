@@ -1,0 +1,148 @@
+[
+  {
+    "Name": "GSh301",
+    "DisplayName":"GSh-30-1",
+    "Bullet": "30mm Gsh30",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 150,
+    "Gun":
+    {
+      "FireDelay": 0.03, 
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 900,
+      "Deviation": 0.3,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "Gsh23L",
+    "Bullet": "23mm Gsh23",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 280,
+    "Gun":
+    {
+      "FireDelay": 0.1,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 715,
+      "Deviation": 0.3,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "NR30x2",
+    "Bullet": "30mm Gsh30",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 146,
+    "Gun":
+    {
+      "FireDelay": 0.03, 
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 780,
+      "Deviation": 0.3,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "ShVAK",
+    "Bullet": "20mm M61",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 150,
+    "Gun":
+    {
+      "FireDelay": 0.22, 
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 790,
+      "Deviation": 0.3,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "Mk12",
+    "Bullet": "20mm Mk12",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 65,
+    "Gun":
+    {
+      "FireDelay": 0.06,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1010,
+      "Deviation": 0.3,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  }
+]

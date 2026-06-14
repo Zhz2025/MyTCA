@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "R73",
+    "DisplayName": "R-73A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Highly agile all-aspect infrared guided air to air missile from the USSR.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nThe R-73 is a new generation of dogfight AAMs for the Soviets, with greater range and speed than its contemporaries. Lacks true countermeasure resistance."
+  },
+  {
+    "Name": "R73M",
+    "DisplayName": "R-73M",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Highly agile all-aspect infrared guided air to air missile from the USSR.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nImproved seeker lock angle."
+  },
+  {
+    "Name": "R74M",
+    "DisplayName": "R-74M",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Highly agile all-aspect infrared guided air to air missile from the USSR.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nR-74M is a modernized upgrade package for R-73A, including a better seeker and better airframe performance, but still lacks competitive countermeasure resistance."
+  }
+]

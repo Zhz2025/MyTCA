@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "R23R",
+    "DisplayName": "R-23R",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet medium-range semi active radar homing AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe R-23 \"R\" variant is the radar-guided R-23 variant. It represents the first Soviet attempt of a fighter-size medium-range Sparrow counterpart, and matches admirably. Less range, but higher speed."
+  },
+  {
+    "Name": "R23T",
+    "DisplayName": "R-23T",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet medium-range infrared homing AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-23 \"T\" variant is the infrared-guided R-23 variant. It represents the first Soviet attempt of a fighter-size medium-range IR AAM.\nIR seeker constrains range to less than what the airframe is capable of."
+  },
+  {
+    "Name": "R24R",
+    "DisplayName": "R-24R",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet medium-range semi active radar homing AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe R-24 \"R\" variant is the radar-guided R-24 variant. Increased performance against its predecessor in all categories, most notably launch range and agility."
+  },
+  {
+    "Name": "R24T",
+    "DisplayName": "R-24T",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet medium-range infrared homing AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-24 \"T\" variant is the infrared-guided R-24 variant. Increased performance against its predecessor in all categories, most notably launch range and agility.\nIR seeker constrains range to less than what the airframe is capable of."
+  },
+  {
+    "Name": "R24RM",
+    "DisplayName": "R-24RM",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet medium-range semi active radar homing AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe R-24 \"RM\" variant a modernization package for R-24R, and includes a more capable guidance algorithm, allowing greater range against aircraft."
+  }
+]

@@ -1,0 +1,59 @@
+{
+    "Name": "PL10E",
+    "DisplayName": "PL-10E",
+    "Description": "Advanced IR guided air to air missile with CM Resistance and off-boresight abilities.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/pili/pl10e.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 108.5,
+    "Length": 2.96,
+    "Diameter": 0.160,
+    "Drag": 0.04,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.8,
+      "Delay": 0.0,
+      "Thrust": 0.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 3.5,
+      "Delay": 0.0,
+      "Thrust": 22.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 60,
+    "Responsiveness": 1.5, //dynamically unstable fin layout & TVC//
+    "MaxRange": 20000,
+    "EffectiveRange": 15500,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 180,
+    "MaxTurnRate": 50,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 0.8
+  },
+  "Warhead": {
+    "ArmTime": 0.9,
+    "BlastRadius": 25.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 240,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 11,
+    "SelfDestruct": 45
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

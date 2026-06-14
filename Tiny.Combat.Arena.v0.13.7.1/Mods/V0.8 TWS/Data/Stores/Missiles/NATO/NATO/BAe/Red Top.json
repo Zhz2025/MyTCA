@@ -1,0 +1,51 @@
+{
+  "Name": "RedTop",
+  "DisplayName": "Red Top",
+  "Description": "IR guided air to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/bae/red top.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchMedium",
+  "DotColors": [ 120, 132, 140 ],
+  "Mass": 154.6,
+  "Length": 3.35,
+  "Diameter": 0.23,
+  "Drag": 0.03,
+
+  "MotorStages": [
+    {
+      "Duration": 2.8,
+      "Delay": 0.0,
+      "Thrust": 29.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+	"Proportionality": 50,
+    "MaxG": 17,
+    "MaxRange": 22000,
+    "EffectiveRange": 4450,
+    "SeekerDelay": 0.8,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 180,
+    "CountermeasureRate": 1.4
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 13.5,
+    "SelfDestruct": 30
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

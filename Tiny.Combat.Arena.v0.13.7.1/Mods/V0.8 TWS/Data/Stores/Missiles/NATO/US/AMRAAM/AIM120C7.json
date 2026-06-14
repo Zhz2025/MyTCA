@@ -1,0 +1,62 @@
+{
+    "Name": "AIM120C7",
+    "DisplayName": "AIM-120C7",
+    "Description": "Medium-Range Active Radar guided air to air missile with countermeasure rejection.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim120/aim120c/aim120c7.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 152.2,
+    "Length": 3.7,
+    "Diameter": 0.178,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.5,
+      "Delay": 0.0,
+      "Thrust": 0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 10.5,
+      "Delay": 0.0,
+      "Thrust": 19.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Proportionality": 50,
+    "Navigation": "Loft",
+    "LoftAngleMax": 25.0,
+    "LoftMinTTI": 1.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 40,
+    "MaxRange": 150000,
+    "EffectiveRange": 150000,
+    "SeekerDelay": 0.9,
+    "SeekerFOV": 140,
+    "MaxTurnRate": 45,
+    "SpeedOptimal": 350,
+    "SpeedMinimum": 225,
+    "CountermeasureRate": 0.39
+  },
+  "Warhead": {
+    "ArmTime": 2,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 250,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 12.5,
+    "SelfDestruct": 165
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

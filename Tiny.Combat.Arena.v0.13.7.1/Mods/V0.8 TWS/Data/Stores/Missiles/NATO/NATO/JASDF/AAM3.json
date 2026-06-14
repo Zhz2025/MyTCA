@@ -1,0 +1,57 @@
+{
+    "Name": "AAM3",
+    "DisplayName": "AAM-3",
+    "Description": "IR guided air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/jasdf/aam3.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 90.7,
+    "Length": 3.019,
+    "Diameter": 0.127,
+    "Drag": 0.04,
+
+  "MotorStages": [
+    {
+      "Duration": 3.7,
+      "Delay": 0.0,
+      "Thrust": 16.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 1.0,
+      "Delay": 0.0,
+      "Thrust": 0.3,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 53,
+    "MaxRange": 20000,
+    "EffectiveRange": 7125,
+    "SeekerDelay": 0.35,
+    "SeekerFOV": 146,
+    "MaxTurnRate": 165,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 150,
+    "CountermeasureRate": 0.7
+  },
+  "Warhead": {
+    "ArmTime": 1.65,
+    "BlastRadius": 17.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 230,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 9.7,
+    "SelfDestruct": 65
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

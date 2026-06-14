@@ -1,0 +1,16 @@
+{
+  "Name": "F-16A370Gal",
+  "DisplayName": "370Gal Wing",
+  "Description": "Extra fuel at the cost of increased weight and drag",
+  "StoreType": "FuelTank",
+  "ModelPath": "assets/mod/f-16a/f-16droptankwing.fbx",
+  "DotColors": [ 157, 157, 157 ],
+  "Mass": 200.0,
+  "Length": 5.8,
+  "Diameter": 0.75,
+  "Drag": 0.1,
+
+  "Fuel": {
+    "FuelWeight": 1400.0
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Mig19P",
+    "DisplayName": "Mig-19P",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "A twin-jet fighter and the first mass produced super-sonic aircraft. \n\n The \"P\" variant was equipped with a radar in the nose, a third airbrake surface, and late in its service life AAM capability was added. Seeing more combat when in-use by Vietnam than the USSR, it performed surprisingly well against its more modern opponents, though it could be easily outsped and out-ranged.",
+    "Tactics": "An excellent turn rate, good energy retention, and powerful cannons make the 19P a fearsome gunfighter. But it's poor radar and limited AAM capabilities don't quite allow it to maintain its superiority amongst later craft."
+  }
+]

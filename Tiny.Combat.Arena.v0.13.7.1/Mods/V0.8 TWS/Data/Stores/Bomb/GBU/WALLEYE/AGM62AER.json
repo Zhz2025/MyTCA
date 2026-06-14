@@ -1,0 +1,45 @@
+{
+  "Name": "AGM62AER",
+  "DisplayName": "AGM-62A ERDL Walleye I",
+  "Description": "Low drag 1000lb electro-optically guided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/agm62/walleye_ierdl.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 524.6,
+  "Length": 3.45,
+  "Diameter": 0.318,
+  "Drag": 0.02,
+
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "MaxG": 8,
+    "MaxRange": 45000,
+    "EffectiveRange": 45000,
+    "SeekerDelay": 3.5,
+    "SeekerFOV": 270,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 3.0,
+    "BlastRadius": 65.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 500,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 36000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Large"
+  }
+}

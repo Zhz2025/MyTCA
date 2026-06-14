@@ -1,0 +1,18 @@
+{
+  "Name": "TSC",
+  "DisplayName": "Tiny Test Missions",
+  "Missions": [
+    {
+      "Name": "SAM Alley",
+      "Arena": "SAM_Alley"
+    },
+    {
+      "Name": "LITE Alley",
+      "Arena": "LITE_Alley"
+    },
+    {
+      "Name": "SAM TEST",
+      "Arena": "SAM_TEST"
+    }
+  ]
+}

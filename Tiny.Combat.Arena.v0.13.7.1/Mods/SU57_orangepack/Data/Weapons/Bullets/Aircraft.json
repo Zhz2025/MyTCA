@@ -1,0 +1,33 @@
+[
+  {
+    "Name": "30mm",
+    "BulletType": "Aicraft",
+
+    "TracerColor": [195, 255, 116],
+    "TracerSize": 0.25,
+    "TracerLength": 1,
+
+    "TimeToLive": 3.8,
+    "Gravity": 2.5,
+    "IsThick": true,
+    "BulletDiameter": 3.0,
+
+    "ImpactDamage": 8,
+    "ImpactPenetration": 3,
+    "ImpactForce": 8,
+    "IsFriendlyFireEnabled": true,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 10.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 15,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC",
+  }
+]

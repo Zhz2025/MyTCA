@@ -1,0 +1,620 @@
+{
+  "Name": "Su24M",
+  "AmmoBelts": [
+    {
+      "Name": "Standard",
+      "Ammo": ["23mm Gsh23"]
+    },
+    {
+      "Name": "Mixed",
+      "Ammo": ["23mm Gsh23 HE", "23mm Gsh23 AP"]
+    },
+    {
+      "Name": "Armor Piercing",
+      "Ammo" : ["23mm Gsh23 AP"]
+    },
+    {
+      "Name": "High Explosive",
+      "Ammo": ["23mm Gsh23 HE"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "R60M",
+      "MaxCountPerStation": {
+        "1": 2,
+        "8": 2
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R60Launcher",
+        "2": "Launchers/R60Launcher2"
+      }
+    },
+    {
+      "Store": "X29L",
+      "MaxCountPerStation": {
+        "2": 1,
+        "7": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "PTB3000",
+      "MaxCountPerStation": {
+        "2": 1,
+        "5": 1,
+        "7": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "X25ML",
+      "MaxCountPerStation": {
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/AGM65Launcher",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+    {
+      "Store": "X23",
+      "MaxCountPerStation": {
+        "1": 1,
+        "2": 1,
+        "7": 1,
+        "8": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "X58U",
+      "MaxCountPerStation": {
+        "1": 1,
+        "2": 1,
+        "7": 1,
+        "8": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "R55M",
+      "MaxCountPerStation": {
+        "1": 1,
+        "8": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "S8Rocket",
+      "MaxCountPerStation": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20,
+        "8": 20
+      },
+      "LauncherModelPaths": {
+        "1": "assets/mod/b8m1.fbx",
+        "20": "assets/mod/b8m1.fbx"
+      }
+    },
+    {
+      "Store": "RBK250",
+      "MaxCountPerStation": {
+        "9": 1,
+        "8": 1,
+        "7": 1,
+        "6": 1,
+        "5": 1,
+        "4": 1,
+        "3": 1,
+        "2": 1
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx",
+        "3": "assets/mod/weapons/launchers/soviet4er.fbx",
+        "4": "assets/mod/weapons/launchers/soviet4er.fbx"
+      }
+    },
+    {
+      "Store": "RBK500",
+      "MaxCountPerStation": {
+        "9": 1,
+        "8": 1,
+        "7": 1,
+        "6": 1,
+        "5": 1,
+        "4": 1,
+        "3": 1,
+        "2": 1
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx",
+        "3": "assets/mod/weapons/launchers/soviet4er.fbx",
+        "4": "assets/mod/weapons/launchers/soviet4er.fbx"
+      }
+    },
+    {
+      "Store": "FAB120_100",
+      "MaxCountPerStation": {
+        "1": 6,
+        "2": 6,
+        "3": 5,
+        "4": 5,
+        "5": 5,
+        "6": 5,
+        "7": 6,
+        "8": 6
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx",
+        "3": "assets/mod/weapons/launchers/soviet4er.fbx",
+        "4": "assets/mod/weapons/launchers/soviet4er.fbx",
+        "5": "assets/mod/weapons/launchers/soviet4er.fbx",
+        "6": "assets/mod/weapons/launchers/soviet4er.fbx"
+        
+      }
+    },
+    {
+      "Store": "FAB250_62",
+      "MaxCountPerStation": {
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 4,
+        "5": 4,
+        "6": 4,
+        "7": 6,
+        "8": 4
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx",
+        "3": "assets/mod/weapons/launchers/soviet4er.fbx",
+        "4": "assets/mod/weapons/launchers/soviet4er.fbx"
+      }
+    },
+    {
+      "Store": "FAB500_62",
+      "MaxCountPerStation": {
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/weapons/launchers/soviet2er.fbx"
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.6,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60M",
+          "Count": 2
+        },
+        {
+          "Station": 8,
+          "Name": "R60M",
+          "Count": 2
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60M",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "PTB3000",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "PTB3000",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "PTB3000",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "R60M",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "FAB250_62",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "PTB3000",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "FAB250_62",
+          "Count": 2
+        },
+        {
+          "Station": 4,
+          "Name": "FAB250_62",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "FAB250_62",
+          "Count": 2
+        },
+        {
+          "Station": 6,
+          "Name": "FAB250_62",
+          "Count": 2
+        },
+        {
+          "Station": 7,
+          "Name": "PTB3000",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "FAB250_62",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Light Bombs",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "FAB120_100",
+          "Count": 6
+        },
+        {
+          "Station": 2,
+          "Name": "FAB120_100",
+          "Count": 6
+        },
+        {
+          "Station": 3,
+          "Name": "FAB120_100",
+          "Count": 5
+        },
+        {
+          "Station": 5,
+          "Name": "FAB120_100",
+          "Count": 4
+        },
+        {
+          "Station": 6,
+          "Name": "FAB120_100",
+          "Count": 5
+        },
+        {
+          "Station": 7,
+          "Name": "FAB120_100",
+          "Count": 6
+        },
+        {
+          "Station": 8,
+          "Name": "FAB120_100",
+          "Count": 6
+        }
+      ]
+    },
+    {
+      "Name": "Base Attack",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "FAB500_62",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "FAB250_62",
+          "Count": 4
+        },
+        {
+          "Station": 3,
+          "Name": "FAB500_62",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "FAB250_62",
+          "Count": 4
+        },
+        {
+          "Station": 6,
+          "Name": "FAB250_62",
+          "Count": 4
+        },
+        {
+          "Station": 7,
+          "Name": "FAB250_62",
+          "Count": 4
+        },
+        {
+          "Station": 8,
+          "Name": "FAB500_62",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Heavy Attack",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "FAB500_62",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "FAB500_62",
+          "Count": 4
+        },
+        {
+          "Station": 3,
+          "Name": "FAB500_62",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "FAB500_62",
+          "Count": 2
+        },
+        {
+          "Station": 6,
+          "Name": "FAB500_62",
+          "Count": 2
+        },
+        {
+          "Station": 7,
+          "Name": "FAB500_62",
+          "Count": 4
+        },
+        {
+          "Station": 8,
+          "Name": "FAB500_62",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Convoy Attack",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "RBK500",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "RBK500",
+          "Count": 4
+        },
+        {
+          "Station": 3,
+          "Name": "RBK500",
+          "Count": 4
+        },
+        {
+          "Station": 5,
+          "Name": "RBK500",
+          "Count": 4
+        },
+        {
+          "Station": 6,
+          "Name": "RBK500",
+          "Count": 4
+        },
+        {
+          "Station": 7,
+          "Name": "RBK500",
+          "Count": 4
+        },
+        {
+          "Station": 8,
+          "Name": "RBK500",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Endurance",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R60M",
+          "Count": 2
+        },
+        {
+          "Station": 2,
+          "Name": "PTB3000",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "FAB250_62",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "PTB3000",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "FAB250_62",
+          "Count": 2
+        },
+        {
+          "Station": 7,
+          "Name": "PTB3000",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "R60M",
+          "Count": 2
+        }
+      ]
+    },
+    {
+      "Name": "Close Air Support",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "X25ML",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "X25ML",
+          "Count": 3
+        },
+        {
+          "Station": 3,
+          "Name": "X25ML",
+          "Count": 3
+        },
+        {
+          "Station": 5,
+          "Name": "RBK500",
+          "Count": 2
+        },
+        {
+          "Station": 6,
+          "Name": "RBK500",
+          "Count": 2
+        },
+        {
+          "Station": 7,
+          "Name": "X25ML",
+          "Count": 3
+        },
+        {
+          "Station": 8,
+          "Name": "X25ML",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "SEAD/DEAD",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "X58U",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "X58U",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "X58U",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "X58U",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Heavy Anti-Tank",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "X25ML",
+          "Count": 3
+        },
+        {
+          "Station": 2,
+          "Name": "X25ML",
+          "Count": 3
+        },
+        {
+          "Station": 3,
+          "Name": "X25ML",
+          "Count": 3
+        },
+        {
+          "Station": 7,
+          "Name": "X25ML",
+          "Count": 3
+        },
+        {
+          "Station": 8,
+          "Name": "X25ML",
+          "Count": 3
+        }
+      ]
+    },
+    {
+      "Name": "Ranged Anti-Tank",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 2,
+          "Name": "X29L",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "X29L",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "X29L",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

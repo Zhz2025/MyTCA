@@ -1,0 +1,46 @@
+{
+  "Name": "GBU15V1",
+  "DisplayName": "GBU-15V1",
+  "Description": "Low drag 2000lb electro-optically guided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/gbu15/gbu-15v1.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 1051.1,
+  "Length": 3.91,
+  "Diameter": 0.457,
+  "Drag": 0.05,
+
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.8,
+    "MaxG": 12,
+    "MaxRange": 45000,
+    "EffectiveRange": 16500,
+    "SeekerDelay": 1.5,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 14,
+    "SpeedOptimal": 100,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 150.0,
+    "ImpactDamage": 4000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 900,
+    "Force": 12000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 900
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Huge"
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "Name": "AIM120A",
+    "DisplayName": "AIM-120A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced Medium Range Air To Air Missile.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe \"A\" model has less range and speed relative to late AIM-7 variants and AIM-54 variants, yet makes up for this with unparalleled medium-range agility and seeker performance."
+  },
+  {
+    "Name": "AIM120B",
+    "DisplayName": "AIM-120B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced Medium Range Air To Air Missile.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe \"B\" model is a mild software upgrade over the \"A\" model, introducing a more efficient flight path for better energy management."
+  },
+  {
+    "Name": "AIM120C",
+    "DisplayName": "AIM-120C",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced Medium Range Air To Air Missile.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe \"C\" model has a new guidance section, alongside clipped fins for internal stowage."
+  },
+  {
+    "Name": "AIM120C5",
+    "DisplayName": "AIM-120C-5",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced Medium Range Air To Air Missile.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe \"C-5\" model trades the older boost-sustain motor of the earlier models for a powerful boost-glide profile for incredible medium range kinematic performance, alongside the usual seeker upgrades."
+  },
+  {
+    "Name": "AIM120C7",
+    "DisplayName": "AIM-120C-7",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced Medium Range Air To Air Missile.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe \"C-7\" model brings a longer, even higher power motor to the table, accomplishing this by reducing the volume of the guidance and seeker sections."
+  },
+  {
+    "Name": "AIM120D",
+    "DisplayName": "AIM-120D-1",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced \"Medium\" Range Air To Air Missile.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe \"D\" emphasizes long-range performance to fill the void left by the retirement of the AIM-54. Improved boost-sustain motor profile and further guidance improvements increase effective range dramatically."
+  },
+  {
+    "Name": "AIM120D3",
+    "DisplayName": "AIM-120D-3",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced \"Medium\" Range Air To Air Missile.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe \"D-3\" model lengthens the fuselage (and motor section) to gain even more range to compete with certain Pacific competitors."
+  }
+]

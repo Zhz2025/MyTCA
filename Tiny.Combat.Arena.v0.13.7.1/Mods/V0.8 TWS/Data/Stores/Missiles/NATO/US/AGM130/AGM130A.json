@@ -1,0 +1,56 @@
+{
+  "Name": "AGM130A",
+  "DisplayName": "AGM-130A",
+  "Description": "Low drag 2000lb electro-optically guided missile",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/agm130/agm-130a.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 1323.5,
+  "Length": 3.91,
+  "Diameter": 0.457,
+  "Drag": 0.03,
+
+  "MotorStages": [
+    {
+      "Duration": 6.8,
+      "Delay": 0.25,
+      "Thrust": 35.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.8,
+    "MaxG": 15,
+    "MaxRange": 95000,
+    "EffectiveRange": 75000,
+    "SeekerDelay": 1.5,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 14,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 150.0,
+    "ImpactDamage": 2000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 900,
+    "Force": 12000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Huge"
+  }
+}

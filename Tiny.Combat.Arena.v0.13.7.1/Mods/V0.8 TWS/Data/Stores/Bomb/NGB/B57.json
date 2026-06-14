@@ -1,0 +1,30 @@
+{
+  "Name": "B57",
+  "DisplayName": "B57 Mod 5",
+  "Description": "Low drag 500lb unguided 20 kiloton tactical atomic bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/bxx/b57.fbx",
+  "DotColors": [ 235, 235, 231 ],
+  "Mass": 227.5,
+  "Length": 3.1,
+  "Diameter": 0.375,
+  "Drag": 0.017,
+
+  "Warhead": {
+    "ArmTime": 4.0,
+    "BlastRadius": 7500.0,
+    "ImpactDamage": 20000,
+    "ImpactPenetration": 800,
+	"SplashPenetration": 16,
+    "SplashDamage": 2000,
+    "Force": 3000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 600
+  },
+  "Effects": {
+    "Air": "assets/mod/fx/1mtblastab.prefab",
+    "Ground": "assets/mod/fx/1mtblast.prefab",
+    "Water": "assets/mod/fx/1mtblast.prefab",
+    "CraterSize": "Huge"
+  }
+}

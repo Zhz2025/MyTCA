@@ -1,0 +1,62 @@
+{
+    "Name": "AGM114L",
+    "DisplayName": "AGM-114L Hellfire",
+    "Description": "Active Radar Guided ATGM.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/agm114/agm-114l.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 51.2,
+    "Length": 1.8,
+    "Diameter": 0.178,
+    "Drag": 0.015,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.0,
+      "Delay": 0.0,
+      "Thrust": 6.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 12.0,
+      "Delay": 2.0,
+      "Thrust": 0.6,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 30.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 5.01,
+    "MaxG": 15,
+    "MaxRange": 10000,
+    "EffectiveRange": 13000,
+    "SeekerDelay": 0.20,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 0.3
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 11.0,
+    "ImpactDamage": 580,
+	"ImpactPenetration": 46,
+	"SplashPenetration": 0,
+    "SplashDamage": 35,
+    "Force": 1500.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

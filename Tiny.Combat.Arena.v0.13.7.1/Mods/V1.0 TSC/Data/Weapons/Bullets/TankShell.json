@@ -1,0 +1,1056 @@
+[
+  {//START OF US ROUNDS//
+    "Name": "105mm M392",	//1961 - L36//				//some notes on shells://
+    "BulletType": "TankShell",				//so far im using the projectile diameter x2 for damage, and calculating penetration on a scale from 1 to 40//
+											//splash damage is regarded as additional guaranteed post/non-penetration effects caused by impact, identical to projectile diameter//
+    "TracerColor": [255, 134, 83],			//1-40 for pen scale was chosen to be small enough to allow for less powerful rounds to have some chance to match heavier armor—//
+    "TracerSize": 0.3,						//—without making the range too relatively small, while still allowing for decent granularity between armor types and weights//
+    "TracerLength": 2,						//of course this is all subject to change at any time given time with the current system and future updates//
+											////
+    "TimeToLive": 10,						//higher AP round complexity (complex tips and multiple segments, jackets and weird nose types) increases splash penetration//
+    "Gravity": 1,							//additional effects such as DU pyrophoricity and APHE rounds are regarded with higher damage//
+    "IsThick": true,						//DU adds 25% to damage in both impact and splash, APHE adds 50% to impact and 25% to splash//
+    "BulletDiameter": 0,					//heavier rounds will have more damage, faster will have more splash penetration//
+
+    "ImpactDamage": 105,
+    "ImpactPenetration": 11,	//275mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+											//for shaped charge warheads, normal HEAT is 70% of its normal RHAe penetration for balance's sake (most tanks have spaced, highly angled, composite or ERA armor to provide extra effectiveness against these weapons)//
+    "ExplodeOnImpact": false,				//shaped charge warheads with extended probes get this reduced to 80% normal penetration//
+    "ExplodeOnTimeout": false,				//while tandem charges get this to 90%, while triple warheads are a full 100% penetration//
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 85,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "105mm M728",	//1974 - L52//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 105,
+    "ImpactPenetration": 13,	//325mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 85,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "105mm M735",	//1978//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 105,
+    "ImpactPenetration": 15,	//375mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 105,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "105mm M774",	//1980//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 260,
+    "ImpactPenetration": 18,	//450mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 105,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "105mm M833",	//1983//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 260,
+    "ImpactPenetration": 21,	//525mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 105,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "105mm M900",	//1989//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 260,
+    "ImpactPenetration": 24,	//600mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 135,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "120mm M827",	//1983 - DU DM13//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 290,
+    "ImpactPenetration": 20,	//500mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 120,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "120mm M829",	//1985//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 300,
+    "ImpactPenetration": 23,	//575mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 120,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "120mm M829A1",	//1988//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 300,
+    "ImpactPenetration": 26,	//650mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 150,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "120mm M829A2",	//1993//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 300,
+    "ImpactPenetration": 29,	//725mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 150,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "120mm M829A3",	//2003//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 240,
+    "ImpactPenetration": 30,	//750mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 300, //anti-ERA tip//
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "120mm M829A4",	//2015//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 240,
+    "ImpactPenetration": 33,	//825mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 350, //anti-ERA tip//
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {//START OF NATO ROUNDS//
+    "Name": "120mm JM33",	//1987//
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 255, 255],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 240,
+    "ImpactPenetration": 25,	//625mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 120,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {//START OF USSR ROUNDS//
+    "Name": "73mm PG-15V",	//1973//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 3,
+    "IsThick": false,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 146,
+    "ImpactPenetration": 10,	//250mm RHAe//
+    "ImpactForce": 20,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 1,
+    "SplashDamage": 73,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitCA",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA"
+  },
+  {
+    "Name": "85mm BR365A",	//1944//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 2,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 255,
+    "ImpactPenetration": 5,	//125mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 10.0,
+    "SplashPenetration": 2,
+    "SplashDamage": 170,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "100mm BR412D",	//1953//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 2,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 300,
+    "ImpactPenetration": 6,	//150mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 10.0,
+    "SplashPenetration": 3,
+    "SplashDamage": 200,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "100mm 3BM8",	//1968//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 200,
+    "ImpactPenetration": 10,	//250mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 60,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "100mm 3BM20",	//1976//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 200,
+    "ImpactPenetration": 13,	//325mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 100,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "100mm 3BM25",	//1978//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 200,
+    "ImpactPenetration": 14,	//350mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 100,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "115mm 3BM4",	//1963//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 230,
+    "ImpactPenetration": 11,	//275mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 90,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "115mm 3BM6",	//1967//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 230,
+    "ImpactPenetration": 12,	//300mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 90,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "115mm 3BM6V",	//1969//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 230,
+    "ImpactPenetration": 13,	//325mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 90,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "115mm 3BM21",	//1975//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 230,
+    "ImpactPenetration": 15,	//375mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 90,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "115mm 3BM28",	//1978//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 290,
+    "ImpactPenetration": 16,	//400mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 115,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm 3BM9",	//1962//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 250,
+    "ImpactPenetration": 11,	//275mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 100,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm 3BM15",	//1972//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 250,
+    "ImpactPenetration": 14,	//350mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 125,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm 3BM22",	//1976//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 250,
+    "ImpactPenetration": 16,	//400mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 125,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm 3BM26",	//1983//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 250,
+    "ImpactPenetration": 17,	//425mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 180, //anti-NERA design//
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm 3BM32",	//1985//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 310,
+    "ImpactPenetration": 21,	//525mm RHAe//
+    "ImpactForce": 60,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 125,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm 3BM42",	//1986//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 280,
+    "ImpactPenetration": 22,	//550mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 240, //anti-NERA design//
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm 3BM46",	//1991//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 310,
+    "ImpactPenetration": 26,	//650mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 125,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm 3BM59",	//2016//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 310,
+    "ImpactPenetration": 29,	//725mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 260, //anti-NERA design//
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm 3BM60",	//2016//
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 310,
+    "ImpactPenetration": 28,	//700mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 40,
+    "SplashDamage": 280, //anti-NERA design//
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "57mm S68 AT",	////
+    "BulletType": "TankShell",
+
+    "TracerColor": [144, 255, 83],
+    "TracerSize": 0.15,
+    "TracerLength": 2,
+
+    "TimeToLive": 6,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 0.0,
+
+    "ImpactDamage": 114,
+    "ImpactPenetration": 6,	//150mm RHAe//
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 1,
+    "SplashDamage": 57,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+]

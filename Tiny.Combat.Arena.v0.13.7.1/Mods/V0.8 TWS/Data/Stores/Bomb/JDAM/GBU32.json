@@ -1,0 +1,46 @@
+{
+  "Name": "GBU32",
+  "DisplayName": "GBU-32(V1)",
+  "Description": "Low drag 1000lb GPS guided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/jdam/gbu32.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 463.5,
+  "Length": 3.0,
+  "Diameter": 0.37,
+  "Drag": 0.018,
+  
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 10,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.0,
+    "MaxG": 18,
+    "MaxRange": 1800000.0,
+    "EffectiveRange": 1800000,
+    "SeekerDelay": 1.5,
+    "SeekerFOV": 360,
+    "MaxTurnRate": 16,
+    "SpeedOptimal": 150,
+    "SpeedMinimum": 75
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 500,
+    "Force": 8000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Large"
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "Name": "Su24M",
+    "DisplayName": "Su-24M",
+    "Description:": "Adds the Su-24M",
+    "Assets": ["su24massets"]
+  }

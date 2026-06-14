@@ -1,0 +1,206 @@
+{
+  "Name": "SA-19",
+  "ModelPath": "assets/tsc/vehicles/pact/2s6.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 80,
+  "Armor": 2,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "SAM",
+  "IsStatic": false,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.4} ],
+    "Radar": [ {"Angle": 0, "Signature": 700} ],
+    "Radiation": 1,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 6.7,
+    "Width": 2.6,
+    "Length": 4.8
+  },
+  "Movement": {
+    "MaxSpeed": 20,
+    "Acceleration": 10,
+    "TurnRate": 50
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Sensors": [
+    {
+      "Name": "1RL144S",
+      "MountPoint": "1RL144S",
+      "Domain": "Air",
+      "MaxRange": 21000,
+      "EffectiveRange": 14000,
+      "MinAltitude": 35,
+      "Detectability": 1.0,
+      "FieldOfView": 50
+    },
+    {
+      "Name": "1RL144T",
+      "MountPoint": "1RL144T",
+      "Domain": "Air",
+      "MaxRange": 16000,
+      "EffectiveRange": 12000,
+      "MinAltitude": 12,
+      "Detectability": 1.5,
+      "FieldOfView": 70
+    },
+  ],
+  "Spinners": [
+    {
+      "PartName": "SRadarDish",
+      "Speed": [0, 250, 0]
+    }
+	],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+	{
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "9M311",
+        "FireDelay": 6,
+        "LaunchSpeed": 10,
+        "ReloadTime": 135,
+        "ReloadCount": 8,
+        "HideMunition": true
+      },
+      "Model": {
+        "TurretParent": "hull",
+        "TurretAzimuth": "turret",
+        "TurretElevation": "MissileTubes",
+        "LauncherMounts": ["tubeR1", "tubeR2", "tubeR3", "tubeR4", "tubeL1", "tubeL2", "tubeL3", "tubeL4", ]
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 2,
+        "PassiveResponseTime": 5,
+        "MaxRange": 8000,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+          "AimTimeMin": 1,
+          "AimTimeMax": 3
+      },
+      "Motion": {
+        "ElevationSpeed": 60,
+        "Elevation": 85,
+        "Depression": 5,
+        "TraverseSpeed": 90,
+        "IsTraverseLimited": false
+      }
+	},
+    {
+      "Type": "Gun",
+      "Weapon": "2A38x2",
+      "Model": {
+        "TurretParent": "turret",
+        "TurretAzimuth": "guntraverse",
+        "TurretElevation": "Guns",
+        "Barrels": [
+          {"Barrel": "Guns", "FirePoint": "fireL1", "EjectionPort": "eject1", "EjectionSpeed": 8, "ShellDiameter": 50},
+          {"Barrel": "Guns", "FirePoint": "fireL2", "EjectionPort": "eject2", "EjectionSpeed": 8, "ShellDiameter": 50},
+          {"Barrel": "Guns", "FirePoint": "fireR1", "EjectionPort": "eject3", "EjectionSpeed": 8, "ShellDiameter": 50},
+          {"Barrel": "Guns", "FirePoint": "fireR2", "EjectionPort": "eject3", "EjectionSpeed": 8, "ShellDiameter": 50}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 90,
+        "Elevation": 90,
+        "Depression": 15,
+        "TraverseSpeed": 90,
+        "IsTraverseLimited": true,
+        "LeftLimit": 5,
+        "RightLimit": 5
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 5,
+        "MaxRange": 5000,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 4,
+        "BurstLength": 75,
+        "BurstDelay": 2
+      },
+      "Error": {
+        "Leading": 95,
+        "EffectiveRange": 1750,
+        "FalloffRange": 2500,
+        "FalloffError": 250,
+        "OffsetSpeed":0.5
+      },
+      "Recoil": { }
+    },
+    {
+      "Weapon": "DUMMYGUN",
+      "Model": {
+        "TurretParent": "turret",
+        "TurretAzimuth": "radarazimuth",
+        "TurretElevation": "TRadar",
+        "Barrels": [
+          {"Barrel": "TRadar", "FirePoint": "1RL144T"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 40,
+        "Elevation": 85,
+        "Depression": 15,
+        "TraverseSpeed": 90,
+        "IsTraverseLimited": true,
+        "LeftLimit": 1,
+        "RightLimit": 1
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 2,
+        "MaxRange": 16000,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 99998,
+        "AimTimeMax": 99999
+      },
+      "Error": { },
+      "Recoil": {}
+    }
+  ]
+}

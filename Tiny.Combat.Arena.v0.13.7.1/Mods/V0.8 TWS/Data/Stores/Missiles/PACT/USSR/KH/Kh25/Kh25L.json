@@ -1,0 +1,58 @@
+{
+  "Name": "X25L",
+  "DisplayName": "Kh-25L",
+  "Description": "Air to surface missile with",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/kh/kh25l.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchMedium",
+  "DotColors": [ 235, 235, 231 ],
+  "Mass": 314.1,
+  "Length": 3.6,
+  "Diameter": 0.275,
+  "Drag": 0.035,
+
+  "MotorStages": [
+    {
+      "Duration": 4.8,
+      "Delay": 0.00,
+      "Thrust": 18.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 4.8,
+      "Delay": 0.00,
+      "Thrust": 18.5,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Laser",
+    "MaxG": 12,
+    "MaxRange": 10000,
+    "EffectiveRange": 8500,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 30,
+    "MaxTurnRate": 7,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 5.0
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 750,
+    "ImpactPenetration": 24,
+    "SplashDamage": 200,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 120
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall",
+    "CraterSize": "Medium"
+  }
+}

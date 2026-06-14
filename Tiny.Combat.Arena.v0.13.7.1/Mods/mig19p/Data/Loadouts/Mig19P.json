@@ -1,0 +1,140 @@
+{
+  "Name": "Mig19P",
+  "AmmoBelts": [
+    {
+      "Name": "Standard",
+      "Ammo": ["30mm Gsh30"]
+    },
+    {
+      "Name": "Mixed",
+      "Ammo": ["30mm Gsh30 HE", "30mm Gsh30 AP"]
+    },
+    {
+      "Name": "Armor Piercing",
+      "Ammo" : ["30mm Gsh30 AP"]
+    },
+    {
+      "Name": "High Explosive",
+      "Ammo": ["30mm Gsh30 HE"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "R3S",
+      "MaxCountPerStation": {
+        "1": 1,
+        "4": 1
+      },
+      "LauncherModelPaths": {
+        "1": "assets/mod/mig19r3mount.fbx"
+      }
+    },
+    {
+      "Store": "PTB760",
+      "MaxCountPerStation": {
+        "2": 1,
+        "3": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "FAB250_62",
+      "MaxCountPerStation": {
+        "1": 1,
+        "4": 1
+      },
+      "LauncherModelPaths": {}
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.3,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.3,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R3S",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "R3S",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Intercept",
+      "NormalizedFuel": 0.97,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R3S",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "PTB760",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "PTB760",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "R3S",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.8,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R3S",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "PTB760",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "PTB760",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "R3S",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Attack",
+      "NormalizedFuel": 0.8,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "FAB250_62",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "FAB250_62",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

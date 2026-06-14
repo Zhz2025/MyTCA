@@ -1,0 +1,225 @@
+[
+  {
+    "Name": "AZP-23",
+    "Bullet": "23mm AZP23",
+    "MuzzleFlash": "Effects/MuzzleFlash/ShilkaMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.016,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 980,
+      "Deviation": 0.5,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/KPVT",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.2,
+      "IsContinuous": true,
+      "MinRange": 5,
+      "MaxRange": 25
+    }
+  },
+  {
+    "Name": "S-68",
+    "Bullet": "57mm S68",
+    "MuzzleFlash": "Effects/MuzzleFlash/FlakMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.40,
+      "FireDelayRandomization": 0.2,
+      "MuzzleVelocity": 1000,
+      "Deviation": 0.5,
+      "UseSequentialFiring": false
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.4,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "2A38x2",
+    "Bullet": "30mm 2A38",
+    "MuzzleFlash": "Effects/MuzzleFlash/ShilkaMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 200,
+    "Gun":
+    {
+      "FireDelay": 0.012,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 912,
+      "Deviation": 0.5,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/KPVT",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.0083,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+ {
+    "Name": "DUMMYGUN",
+    "Bullet": "DUMMY",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": true,
+    "AmmoCount": 0,
+    "Gun":
+    {
+      "FireDelay": 999.999,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1,
+      "Deviation": 0.15,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.00,
+      "IsContinuous": true,
+      "MinRange": 0,
+      "MaxRange": 0
+    }
+  },
+  {
+    "Name": "M168",
+    "Bullet": "20mm M168",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.01,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1000,
+      "Deviation": 0.4,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.2,
+      "IsContinuous": true,
+      "MinRange": 5,
+      "MaxRange": 25
+    }
+  },
+  {
+    "Name": "M61A1_Mk15",
+    "Bullet": "20mm M58 API",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 640,
+    "RecoilForce": 100,
+    "Gun":
+    {
+      "FireDelay": 0.01333,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1051,
+      "Deviation": 0.35,
+      "UseSequentialFiring": false,
+      "BurstLength": 0,
+      "BurstDelay": 0.0
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.00,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "40mm/L70",
+    "Bullet": "40mm M766",
+    "MuzzleFlash": "Effects/MuzzleFlash/FlakMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 600,
+    "Gun":
+    {
+      "FireDelay": 0.25,
+      "FireDelayRandomization": 0.05,
+      "MuzzleVelocity": 1030,
+      "Deviation": 0.20,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.2,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 25
+    }
+  },
+  {
+    "Name": "OTO-Compact-76mm",
+    "Bullet": "76mm Mk56",
+    "MuzzleFlash": "Effects/MuzzleFlash/FlakMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.70,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 915,
+      "Deviation": 0.02,
+      "UseSequentialFiring": false
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/CannonMedium",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.4,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 90
+    }
+  },
+]

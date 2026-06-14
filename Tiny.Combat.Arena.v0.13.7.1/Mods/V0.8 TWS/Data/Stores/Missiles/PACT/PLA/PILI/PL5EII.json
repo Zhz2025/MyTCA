@@ -1,0 +1,58 @@
+{
+    "Name": "PL5EII",
+    "DisplayName": "PL-5EII",
+    "Description": "Chinese equivalent of between AIM-9L and AIM-9M.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/pili/pl5eii.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 86.5,
+    "Length": 3.05,
+    "Diameter": 0.127,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.5,
+      "Delay": 0.0,
+      "Thrust": 11.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 1.0,
+      "Delay": 0.0,
+      "Thrust": 0.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 40,
+    "MaxRange": 18000,
+    "EffectiveRange": 4575,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 45,
+    "MaxTurnRate": 30,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 1.10
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 13.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 150,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 9.0,
+    "SelfDestruct": 54
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

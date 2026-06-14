@@ -1,0 +1,28 @@
+{
+  "Name": "B61-4R",
+  "DisplayName": "B61-4R",
+  "Description": "Special weapon",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Bombs/Mk80Series/Mk83",
+  "DotColors": [ 221, 221, 221 ],
+  "Mass": 320.0,
+  "Length": 3.0,
+  "Diameter": 0.37,
+  "Drag": 0.02,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 1600.0,
+    "ImpactDamage": 100000,
+    "ImpactPenetration": 1,
+    "SplashDamage": 1000,
+    "Force": 8000.0,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Huge"
+  }
+}

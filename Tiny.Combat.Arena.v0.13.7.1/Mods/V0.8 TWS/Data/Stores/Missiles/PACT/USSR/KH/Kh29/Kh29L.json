@@ -1,0 +1,51 @@
+{
+  "Name": "X29L",
+  "DisplayName": "Kh-29L",
+  "Description": "Air to surface missile with Big Syndrome",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/kh/kh29l.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 235, 235, 231 ],
+  "Mass": 662.6,
+  "Length": 3.9,
+  "Diameter": 0.4,
+  "Drag": 0.1,
+
+  "MotorStages": [
+    {
+      "Duration": 5.8,
+      "Delay": 0.00,
+      "Thrust": 48.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Laser",
+    "MaxG": 10,
+    "MaxRange": 40000,
+    "EffectiveRange": 14500,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 7,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 5.0
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 55.0,
+    "ImpactDamage": 970,
+    "ImpactPenetration": 36,
+    "SplashDamage": 260,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 120
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Medium"
+  }
+}

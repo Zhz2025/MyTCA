@@ -1,0 +1,52 @@
+{
+    "Name": "AIM26A",
+    "DisplayName": "AIM-26A",
+    "Description": "Medium range SARH guided missile. 1 kiloton nuclear warhead.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim4/aim26b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 96.8,
+    "Length": 2.14,
+    "Diameter": 0.279,
+    "Drag": 0.028,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.61,
+      "Delay": 0.0,
+      "Thrust": 25.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 28,
+    "MaxRange": 25600,
+    "EffectiveRange": 21500,
+    "SeekerDelay": 0.61,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 16,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 0.75
+  },
+  "Warhead": {
+    "ArmTime": 5.0,
+    "BlastRadius": 440.0,
+    "ImpactDamage": 20000,
+    "SplashDamage": 800,
+    "SplashPenetration": 14,
+    "Force": 4500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 100.0,
+    "SelfDestruct": 30
+  },
+  "Effects": {
+    "Air": "assets/mod/fx/2ktab.prefab",
+    "Ground": "assets/mod/fx/2ktab.prefab",
+    "Water": "assets/mod/fx/2ktab.prefab",
+    "CraterSize": "Huge"
+  }
+}

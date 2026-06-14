@@ -1,0 +1,623 @@
+{
+  "Name": "Su-33",
+  "AmmoBelts": [
+    {
+      "Name": "Mixed Tracer",
+      "Ammo": ["30mm CWP AP-T", "30mm CWP HE-T"]
+    },
+    {
+      "Name": "Mixed Stealth",
+      "Ammo": ["30mm CWP AP", "30mm CWP HE"]
+    },
+    {
+      "Name": "Armor Piercing Tracer",
+      "Ammo" : ["30mm CWP AP-T"]
+    },
+    {
+      "Name": "High Explosive Tracer",
+      "Ammo": ["30mm CWP HE-T"]
+    },
+    {
+      "Name": "Stealth Armor Piercing",
+      "Ammo" : ["30mm CWP AP"]
+    },
+    {
+      "Name": "Stealth High Explosive",
+      "Ammo": ["30mm CWP HE"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "FAB250_62",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "2": "assets/mod/sharedassets/2x launcher fab250.fbx",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+    {
+      "Store": "FAB500_62",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "2": "assets/mod/sharedassets/2x launcher fab500.fbx",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+    {
+      "Store": "X58U",
+      "MaxCountPerStation": {
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "ZB-500Sh",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "2": "assets/mod/sharedassets/2x launcherru.fbx",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+    {
+      "Store": "S8KO",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "20": "assets/mod/sharedassets/b-8m1.fbx",
+        "40": "assets/mod/sharedassets/b-8m1x2.fbx"
+      }
+    },
+    {
+      "Store": "S13T",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "20": "assets/mod/sharedassets/b-8m1.fbx",
+        "40": "assets/mod/sharedassets/b-8m1x2.fbx"
+      }
+    },
+    {
+      "Store": "S13D",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "20": "assets/mod/sharedassets/b-8m1.fbx",
+        "40": "assets/mod/sharedassets/b-8m1x2.fbx"
+      }
+    },
+    {
+      "Store": "X25MT",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/R60Launcher"
+      }
+    },
+    {
+      "Store": "RBK250",
+      "MaxCountPerStation": {
+        
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/sharedassets/2x launcher fab250.fbx",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+    {
+      "Store": "RBK500",
+      "MaxCountPerStation": {
+        
+      },
+      "LauncherModelPaths": {
+        "2": "assets/mod/sharedassets/2x launcher fab250.fbx",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.6,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 7, 
+          "Name": "R73M",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.35,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "R27ET",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 8, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 7, 
+          "Name": "R73M",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Max Air Superiority",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 11,
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 12,
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "R27ET",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "R27ET",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "X58U",
+          "Count": 1
+        },
+        {
+          "Station": 8, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 7, 
+          "Name": "R77-1",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Mixed SEAD",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R73M",
+          "Count": 1
+        },
+        {
+          "Station": 11,
+          "Name": "X58U",
+          "Count": 1
+        },
+        {
+          "Station": 12,
+          "Name": "X58U",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "X58U",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "X58U",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 8, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 7, 
+          "Name": "R77-1",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 11,
+          "Name": "FAB500_62",
+          "Count": 1
+        },
+        {
+          "Station": 12,
+          "Name": "FAB500_62",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "FAB500_62",
+          "Count": 3
+        },
+        {
+          "Station": 10,
+          "Name": "FAB500_62",
+          "Count": 3
+        },
+        {
+          "Station": 4, 
+          "Name": "FAB250_62",
+          "Count": 3
+        },
+        {
+          "Station": 7, 
+          "Name": "FAB250_62",
+          "Count": 3
+        }
+      ]
+    },
+    {
+      "Name": "Strike II",
+      "NormalizedFuel": 0.25,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "FAB500_62",
+          "Count": 3
+        },
+        {
+          "Station": 6,
+          "Name": "FAB500_62",
+          "Count": 3
+        },
+        {
+          "Station": 9,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 10,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 11,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 12,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 4, 
+          "Name": "X25MT",
+          "Count": 1
+        },
+        {
+          "Station": 7, 
+          "Name": "X25MT",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "CAS",
+      "NormalizedFuel": 0.4,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 8, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 11,
+          "Name": "X25MT",
+          "Count": 1
+        },
+        {
+          "Station": 12,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 5,
+          "Name": "X25MT",
+          "Count": 2
+        },
+        {
+          "Station": 6,
+          "Name": "X25MT",
+          "Count": 2
+        },
+        {
+          "Station": 9,
+          "Name": "X25MT",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 4, 
+          "Name": "X25MT",
+          "Count": 1
+        },
+        {
+          "Station": 7, 
+          "Name": "X25MT",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Convey Strike",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 8, 
+          "Name": "R77-1",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 6,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 9,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 10,
+          "Name": "RBK500",
+          "Count": 3
+        },
+        {
+          "Station": 4,
+          "Name": "RBK250",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "RBK250",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Rocket galore",
+      "NormalizedFuel": 0.25,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "S8KO",
+          "Count": 20
+        },
+        {
+          "Station": 6,
+          "Name": "S8KO",
+          "Count": 20
+        },
+        {
+          "Station": 9,
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 8, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "S13T",
+          "Count": 20
+        },
+        {
+          "Station": 7, 
+          "Name": "S13D",
+          "Count": 20
+        }
+      ]
+    }
+  ]
+}

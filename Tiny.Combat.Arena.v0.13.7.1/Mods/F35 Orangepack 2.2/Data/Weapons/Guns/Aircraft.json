@@ -1,0 +1,31 @@
+[
+  {
+    "Name": "GAU22/A",
+    "Bullet": "25mm PGU47/U APEX",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 220,
+    "Gun":
+    {
+      "FireDelay": 0.05,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 3200,
+      "Deviation": 0.15,
+      "UseSequentialFiring": false,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 120
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "Name": "PTB800",
+  "DisplayName": "PTB-800",
+  "Description": "Extra fuel at the cost of increased weight and drag",
+  "StoreType": "FuelTank",
+  "ModelPath": "assets/mod/ptb800.fbx",
+  "DotColors": [ 143, 149, 163 ],
+  "Mass": 70.0,
+  "Length": 5.0,
+  "Diameter": 0.55,
+  "Drag": 0.1,
+
+  "Fuel": {
+    "FuelWeight": 620.0
+  }
+}

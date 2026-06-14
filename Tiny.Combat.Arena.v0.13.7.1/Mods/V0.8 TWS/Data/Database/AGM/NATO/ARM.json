@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "AGM45A",
+    "DisplayName": "AGM-45A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Sparrow-derived anti-radiation missile with mediocre range and firing envelope.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\nEarly ARMs have severe restrictions on engagement envelopes and what targets they can track.\n\nThe AGM-45A, known as the Shrike, is an anti-radar missile specifically developed from the Sparrow to suppress and kill strategic SAM sites. This missile can only see strategic SAM sites in practical engagement distances."
+  },
+  {
+    "Name": "AGM45B",
+    "DisplayName": "AGM-45B",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Sparrow-derived anti-radiation missile with acceptable range and firing envelope.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\nEarly ARMs have severe restrictions on engagement envelopes and what targets they can track.\n\nThe AGM-45A, known as the Shrike, is an anti-radar missile specifically developed from the Sparrow to suppress and kill SAM sites. This variant can track a wider variety of SAM systems, including some smaller tactical radar missile systems, and includes a new boost-sustain motor."
+  },
+  {
+    "Name": "AGM78A",
+    "DisplayName": "AGM-78A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Standard-derived anti-radiation missile with high range and speed.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\nEarly ARMs have severe restrictions on engagement envelopes and what targets they can track.\n\nThe AGM-78 is a heavy, long range ARM for engaging SAM sites from outside their firing ranges. High speed and heavy warhead make this an attractive missile for aircraft that have the ability to carry it."
+  },
+  {
+    "Name": "AGM78B",
+    "DisplayName": "AGM-78B",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Standard-derived anti-radiation missile with high range and speed.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\nEarly ARMs have severe restrictions on engagement envelopes and what targets they can track.\n\nThe AGM-78 is a heavy, long range ARM for engaging SAM sites from outside their firing ranges. High speed and heavy warhead make this an attractive missile for aircraft that have the ability to carry it.\n\"B\" variant includes a more sensitive seeker that can accurately engage smaller mobile SAM sites without trouble."
+  },
+  {
+    "Name": "AGM88A",
+    "DisplayName": "AGM-88A HARM",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "High speed Anti Radiation Missile. The name speaks for itself.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\n\nThe AGM-88A is a long-range high-speed anti radar missile that utilizes a modern seeker capable of tracking a wide selection of target bands, from heavy strategic SAM sites to tactical missile and gun systems. Seeker range degrades with a smaller target radar, but is still useful against smaller targets if you close the distance."
+  },
+  {
+    "Name": "AGM122A",
+    "DisplayName": "AGM-122A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Sidewinder-derived lightweight anti-radiation missile.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\nEarly ARMs have severe restrictions on engagement envelopes and what targets they can track.\n\nThe AGM-122 Sidearm is an AIM-9C with a modernized motor and an anti-radiation seeker for tracking SAM and radar sites. Mediocre range but decent speed."
+  },
+]

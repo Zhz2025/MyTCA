@@ -1,0 +1,63 @@
+{
+    "Name": "PL15E",
+    "DisplayName": "PL-15E",
+    "Description": "Long Range Active-Radar guided air to air missile with countermeasure rejection.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/pili/pl15e.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 245.0,
+    "Length": 3.9,
+    "Diameter": 0.203,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.0,
+      "Delay": 0.5,
+      "Thrust": 41.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 7.0,
+      "Delay": 4.5,
+      "Thrust": 8.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Proportionality": 50,
+    "Navigation": "Loft",
+    "LoftAngleMax": 20.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 15.0,
+    "MaxG": 35,
+    "Responsiveness": 0.7, ////
+    "MaxRange": 130000,
+    "EffectiveRange": 115000,
+    "SeekerDelay": 0.95,
+    "SeekerFOV": 114,
+    "MaxTurnRate": 25,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 350,
+    "CountermeasureRate": 0.45
+  },
+  "Warhead": {
+    "ArmTime": 2,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 210,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 11.0,
+    "SelfDestruct": 70
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

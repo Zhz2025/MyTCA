@@ -1,0 +1,95 @@
+[
+  {
+    "Name": "105mm NATO",
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 50,
+    "ImpactPenetration": 1,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Medium",
+    "GroundImpactFxName": "GrassCA",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA"
+  },
+  {
+    "Name": "115mm USSR",
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 50,
+    "ImpactPenetration": 1,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Medium",
+    "GroundImpactFxName": "GrassCA",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA"
+  },
+  {
+    "Name": "125mm USSR",
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 75,
+    "ImpactPenetration": 2,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Medium",
+    "GroundImpactFxName": "GrassCA",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA"
+  }
+]

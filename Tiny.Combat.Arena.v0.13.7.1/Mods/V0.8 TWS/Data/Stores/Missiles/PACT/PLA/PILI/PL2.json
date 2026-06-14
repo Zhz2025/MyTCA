@@ -1,0 +1,50 @@
+{
+    "Name": "PL2",
+    "DisplayName": "PL-2 Atoll",
+    "Description": "Chinese license-built R-3S.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/pili/pl2.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 75.3,
+    "Length": 2.8,
+    "Diameter": 0.127,
+    "Drag": 0.05,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.3,
+      "Delay": 0.0,
+      "Thrust": 18.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 11,
+    "MaxRange": 11000,
+    "EffectiveRange": 925,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 56,
+    "MaxTurnRate": 6,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 4.00
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 13.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 170,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0,
+    "SelfDestruct": 21
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

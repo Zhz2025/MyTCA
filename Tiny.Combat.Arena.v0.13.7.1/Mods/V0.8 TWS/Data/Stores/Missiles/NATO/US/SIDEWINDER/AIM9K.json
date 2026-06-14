@@ -1,0 +1,51 @@
+{
+  "Name": "AIM9K",
+  "DisplayName": "AIM-9K",
+  "Description": "IR guided air to air missile", // NOT ACTUALLY THE AIM-9K BUT I RAN OUT OF LETTERS IM SORRY, THE ACTUAL AIM-9K IS THE AIM-9H PIP //
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/aim9/aim9l/aim9k.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchMedium",
+  "DotColors": [ 235, 235, 231 ],
+  "Mass": 157.4,
+  "Length": 2.85,
+  "Diameter": 0.127,
+  "Drag": 0.04,
+
+  "MotorStages": [
+    {
+      "Duration": 2.8,
+      "Delay": 0.25,
+      "Thrust": 35.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 25,
+    "MaxRange": 38000,
+    "EffectiveRange": 9350,
+    "SeekerDelay": 0.45,
+    "SeekerFOV": 80,
+    "MaxTurnRate": 19,
+    "SpeedOptimal": 400,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 1.0
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 10.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

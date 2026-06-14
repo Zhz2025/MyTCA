@@ -1,0 +1,62 @@
+{
+  "Name": "3M9M3", //Kub-M3//
+  "DisplayName": "SA-6C Gainful",
+  "Description": "Tactical anti-aircraft missile system targeting tactical aircraft.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/3m9m3.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 54, 63, 54 ],
+  "Mass": 631.2,
+  "Length": 5.85,
+  "Diameter": 0.38,
+  "Drag": 0.08,
+
+  "MotorStages": [
+    {
+      "Duration": 3.5,
+      "Delay": 0.0,
+      "Thrust": 96.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 21.0,
+      "Delay": 0.0,
+      "Thrust": 21.7,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance":
+  {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 15.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+	"Responsiveness": 0.85,
+    "MaxG": 15,
+    "MaxRange": 28000,
+    "EffectiveRange": 31000,
+    "SeekerFOV": 45,
+    "SeekerDelay": 1.0,
+    "MaxTurnRate": 14,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 4.5,
+    "BlastRadius": 60.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 160,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  }
+}

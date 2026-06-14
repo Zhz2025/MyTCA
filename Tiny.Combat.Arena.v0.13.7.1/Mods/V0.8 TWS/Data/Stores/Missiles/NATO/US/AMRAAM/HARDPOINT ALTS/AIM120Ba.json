@@ -1,0 +1,69 @@
+{
+    "Name": "AIM120Balt",
+    "DisplayName": "AIM-120B",
+    "Description": "Medium-Range Active Radar guided air to air missile with countermeasure rejection.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim120/alt/aim120b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 152.0,
+    "Length": 3.66,
+    "Diameter": 0.178,
+    "Drag": 0.025,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.8,
+      "Delay": 0.5,
+      "Thrust": 0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 6.0,
+      "Delay": 0.5,
+      "Thrust": 16.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 5,
+      "Delay": 6.5,
+      "Thrust": 10.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Proportionality": 50,
+    "Navigation": "Loft",
+    "LoftAngleMax": 12.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 35,
+    "MaxRange": 105000,
+    "EffectiveRange": 105000,
+    "SeekerDelay": 1.0,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 30,
+    "SpeedOptimal": 350,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 0.56
+  },
+  "Warhead": {
+    "ArmTime": 2,
+    "BlastRadius": 45.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 225,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 12.5,
+    "SelfDestruct": 120
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

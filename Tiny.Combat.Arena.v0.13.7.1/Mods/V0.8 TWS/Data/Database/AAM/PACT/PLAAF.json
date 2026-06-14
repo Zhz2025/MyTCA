@@ -1,0 +1,236 @@
+[
+  {
+    "Name": "PL1",
+    "DisplayName": "PL-1",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Primitive beam-riding command AAM based on the R-2SU 'Alkali'.",
+    "Tactics": "Command guided AAMs have poor tracking abilities, so its best to fire them from behind, and against targets not maneuvering much.\n\nFirst PLAAF AAM. Performs poorly against anything that isnt a bomber from the rear quarter."
+  },
+  {
+    "Name": "PL2",
+    "DisplayName": "PL-2",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range air to air missile with poor performance across the board. The PL-2 is a license-produced variant of the Soviet R-3S, which in itself is a reproduction of the US AIM-9B.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "PL2A",
+    "DisplayName": "PL-2A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range air to air missile with poor performance across the board. The PL-2A is an upgrade to the earlier PL-2.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe \"A\" model includes marginally better capabilities in most regards."
+  },
+  {
+    "Name": "PL2B",
+    "DisplayName": "PL-2B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range air to air missile with mediocre performance across the board. The PL-2B is a derivative using aspects from reverse-engineered AIM-9D models.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe \"B\" model has a completely rebuilt nose and seeker section."
+  },
+  {
+    "Name": "PL3",
+    "DisplayName": "PL-3",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.1,
+    "Description": "Descendant of early PL-2 variants. Increased in size to improve range and space for a better seeker, but retains rather mediocre performance in spite of it.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "PL4A",
+    "DisplayName": "PL-4A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-range AAM. Rebuilt AIM-7D with somewhat worse performance.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nDue to its short burning motor and short range seeker, the PL-4A is very difficult to use beyond visual ranges, and due to the guidance delay it proves difficult to use in a dogfight as well."
+  },
+  {
+    "Name": "PL4B",
+    "DisplayName": "PL-4B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": 0.2,
+    "Description": "Infrared homing medium-range AAM. Rebuilt AIM-7D with an IR seeker in place of the original radar seeker.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "PL5",
+    "DisplayName": "PL-5",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range air to air missile. Sidewinder derivative.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nPL-5 is a reverse-engineered AIM-9G with similar performance."
+  },
+  {
+    "Name": "PL5A",
+    "DisplayName": "PL-5A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "SARH guided short range air to air missile. Sidewinder derivative.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nSARH variant of the PL-5, has all-aspect performance."
+  },
+  {
+    "Name": "PL5B",
+    "DisplayName": "PL-5B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range air to air missile. Sidewinder derivative.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nPL-5B is an upgrade of PL-5, and has decent agility, but a mediocre seeker."
+  },
+  {
+    "Name": "PL5C",
+    "DisplayName": "PL-5C",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range air to air missile. Sidewinder derivative.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nPL-5C is an upgrade of PL-5B, with double delta canards for further agility improvements, but still isnt fully all-aspect."
+  },
+  {
+    "Name": "PL5E",
+    "DisplayName": "PL-5E",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range air to air missile. Sidewinder derivative.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nUpgrade of PL-5C with an all-aspect seeker."
+  },
+  {
+    "Name": "PL5EII",
+    "DisplayName": "PL-5EII",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range air to air missile. Sidewinder derivative.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nModernization of PL-5E to make it useful in spite of IRCCM TVC equipped AAMs."
+  },
+  {
+    "Name": "PL7",
+    "DisplayName": "PL-7",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range air to air missile. R.550 Magic derivative.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nSomewhat worse-performing doppelganger of the French R.550 Magic I."
+  },
+  {
+    "Name": "PL8A",
+    "DisplayName": "PL-8A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided medium range dogfight missile. Python-3 derivative.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nIsraelis did not give the PLAAF their own stock of missiles, but special downrated export versions with worse seekers and motors instead."
+  },
+  {
+    "Name": "PL8B",
+    "DisplayName": "PL-8B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided medium range dogfight missile. Python-3 derivative.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nModernized electronics and motor make up for the downrated export variant, making quite the acceptable dogfight missile."
+  },
+  {
+    "Name": "PL9A",
+    "DisplayName": "PL-9A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided medium range dogfight missile.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nPL-9 is a mix of the aerodynamic  traits of PL-5 with the form factor and electronics from PL-8 into a highly adept dogfight missile. Rare in PLAAF service."
+  },
+  {
+    "Name": "PL9C",
+    "DisplayName": "PL-9C",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided medium range dogfight missile. Good IRCCM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nPL-9C has a modernized seeker with countermeasure rejection abilities."
+  },
+  {
+    "Name": "PLASR",
+    "DisplayName": "PL-ASR",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Prototype version of PL-10 with less performance than its service counterpart.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nThe PL-ASR project made a next-generation AAM on par with even the best of its competition, if being heavier than a true dogfight missile."
+  },
+  {
+    "Name": "PL10A",
+    "DisplayName": "PL-10A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced infrared guided air to air missile with a two way datalink and extreme range for a \"short\" ranged missile.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nProduction PL-10s are modern IR AAMs with datalinks for medium range engagements beyond visual range. Domestic PLAAF PL-10s have better performance than export counterparts."
+  },
+  {
+    "Name": "PL10E",
+    "DisplayName": "PL-10E",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced infrared guided air to air missile with a two way datalink and extreme range for a \"short\" ranged missile.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nProduction PL-10s are modern IR AAMs with datalinks for medium range engagements beyond visual range. Export PL-10s have downrated performance compared to domestic counterparts."
+  },
+  {
+    "Name": "PL11",
+    "DisplayName": "PL-11",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-range AAM. Sparrow/Aspide derivative.",
+   "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe PL-11 has unremarkable performance for being an Aspide clone."
+  },
+  {
+    "Name": "PL11A",
+    "DisplayName": "PL-11A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-range AAM. Sparrow/Aspide derivative.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe PL-11A includes a boost-sustain motor profile for increased range, but still lags behind in kinematic performance compared to its western counterparts."
+  },
+  {
+    "Name": "PL11B",
+    "DisplayName": "PL-11B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Active radar-homing medium-range AAM. Sparrow/Aspide derivative.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe PL-11B has a much better active-radar seeker, and has a lofting guidance profile for increased range, turning an unremarkable Sparrow clone into a potent MRAAM."
+  },
+  {
+    "Name": "PL12A",
+    "DisplayName": "PL-12A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Active radar-homing medium-range AAM.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe PL-12A is the product of lessons learned with the PL-11 series, and knowledge taken from western MRAAM developments, to produce a domestic AMRAAM competitor. Using a PL-11 derived motor, and a Soviet R-77 seeker head as reference, they succeeded in creating a potent ARH AAM for their fighter aircraft. Middling endgame kinematic performance but good seeker and boost specs make up for it."
+  },
+  {
+    "Name": "SD10A",
+    "DisplayName": "SD-10A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Active radar-homing medium-range AAM.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nExport PL-12 version with downrated performance. Remains a competent MRAAM."
+  },
+  {
+    "Name": "PL12B",
+    "DisplayName": "PL-12B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Active radar-homing medium-range AAM.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nImproved PL-12A with a longer-ranged motor and more countermeasure resistant seeker."
+  },
+  {
+    "Name": "PL15A",
+    "DisplayName": "PL-15A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Active radar-homing long-range AAM.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nPL-15 is a heavy, long range ARH AAM that combines previous technologies into a heavy fighter weapon for engaging targets at extreme distances. Poor maneuverability."
+  },
+  {
+    "Name": "PL15E",
+    "DisplayName": "PL-15E",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Active radar-homing long-range AAM.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nPL-15E is the downrated export version of the PL-15A. Less range, but somewhat better agility than its longer and heavier domestic counterpart."
+  },
+]

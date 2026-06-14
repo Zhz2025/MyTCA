@@ -1,0 +1,315 @@
+{
+  "Name": "SU57",
+  "AllowedStores": [
+    {
+      "Store": "R74M2",
+      "MaxCountPerStation": {
+        "1": 3,
+        "6": 3
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R60Launcher",
+        "6": "Launchers/R60Launcher2"
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.9,
+      "Stores": []
+	},
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R77",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "R77",
+          "Count": 1
+		},
+		{
+          "Station": 3,
+          "Name": "R77",
+          "Count": 1
+		},
+        {
+          "Station": 4,
+          "Name": "R77",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "R74M2",
+          "Count": 2
+		},
+        {
+          "Station": 6,
+          "Name": "R74M2",
+          "Count": 2
+        }
+       ]
+	   },
+       {
+      "Name": "Air Superiority Externals",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R77",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "R77",
+          "Count": 1
+		},
+		{
+          "Station": 3,
+          "Name": "R77",
+          "Count": 1
+		},
+        {
+          "Station": 4,
+          "Name": "R77",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "R74M2",
+          "Count": 2
+		},
+        {
+          "Station": 6,
+          "Name": "R74M2",
+          "Count": 2
+		},
+        {
+          "Station": 7,
+          "Name": "R74M2",
+          "Count": 2
+		},
+        {
+          "Station": 8,
+          "Name": "R77",
+          "Count": 2
+		},
+        {
+          "Station": 9,
+          "Name": "R77",
+          "Count": 2
+		},
+        {
+          "Station": 10,
+          "Name": "R74M2",
+          "Count": 2
+        }
+       ]
+	  },
+	  {
+      "Name": "Hypersonic Attack",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R37M",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "R37M",
+          "Count": 1
+		},
+		{
+          "Station": 3,
+          "Name": "R37M",
+          "Count": 1
+		},
+        {
+          "Station": 4,
+          "Name": "R37M",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "R74M2",
+          "Count": 2
+		},
+        {
+          "Station": 6,
+          "Name": "R74M2",
+          "Count": 2
+        }
+       ]
+	   },
+	  {
+      "Name": "Hypersonic Attack Externals",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R37M",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "R37M",
+          "Count": 1
+		},
+		{
+          "Station": 3,
+          "Name": "R37M",
+          "Count": 1
+		},
+        {
+          "Station": 4,
+          "Name": "R37M",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "R74M2",
+          "Count": 2
+		},
+        {
+          "Station": 6,
+          "Name": "R74M2",
+          "Count": 2
+		},
+		{
+          "Station": 7,
+          "Name": "R37M",
+          "Count": 1
+		},
+        {
+          "Station": 8,
+          "Name": "R37M",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "R37M",
+          "Count": 2
+		},
+        {
+          "Station": 10,
+          "Name": "R37M",
+          "Count": 2
+        }
+       ]
+	  },
+      {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "R74M2",
+          "Count": 3
+        },
+        {
+          "Station": 2,
+          "Name": "R74M2",
+          "Count": 3
+		},
+		{
+          "Station": 3,
+          "Name": "R74M2",
+          "Count": 3
+		},
+        {
+          "Station": 4,
+          "Name": "R74M2",
+          "Count": 3
+        },
+        {
+          "Station": 5,
+          "Name": "R74M2",
+          "Count": 2
+		},
+        {
+          "Station": 6,
+          "Name": "R74M2",
+          "Count": 2
+        }
+      ]
+	  },
+	  {
+      "Name": "Ground Attack (KAB500)",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "KAB500L",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "KAB500L",
+          "Count": 1
+		},
+		{
+          "Station": 3,
+          "Name": "KAB500L",
+          "Count": 1
+		},
+        {
+          "Station": 4,
+          "Name": "KAB500L",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "R74M2",
+          "Count": 2
+		},
+        {
+          "Station": 6,
+          "Name": "R74M2",
+          "Count": 2
+        }
+      ]
+	  },
+	  {
+      "Name": "Ground Attack (KH Missile)",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "Kh29L",
+          "Count": 2
+        },
+        {
+          "Station": 2,
+          "Name": "Kh29L",
+          "Count": 2
+		},
+		{
+          "Station": 3,
+          "Name": "Kh29L",
+          "Count": 2
+		},
+        {
+          "Station": 4,
+          "Name": "Kh29L",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "R74M2",
+          "Count": 2
+		},
+        {
+          "Station": 6,
+          "Name": "R74M2",
+          "Count": 2
+        }
+      ]
+    }
+  ]
+}

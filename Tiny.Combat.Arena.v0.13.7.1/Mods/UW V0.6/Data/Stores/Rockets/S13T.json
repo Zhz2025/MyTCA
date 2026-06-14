@@ -1,0 +1,55 @@
+{
+    "Name": "S13T",
+    "DisplayName": "122mm S-13T",
+    "Description": "Soviet 122mm anti-armour tandem HEAT rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/s13t.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 75.0,
+    "Length": 2.99,
+    "Diameter": 0.122,
+    "Drag": 0.002,
+    
+  "MotorStages": [
+    {
+      "Duration": 3.0,
+      "Delay": 0.0,
+      "Thrust": 12.9,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "None",
+    "MaxG": 0,
+    "MaxRange": 4000,
+    "EffectiveRange": 3000,
+    "SeekerDelay": 0.0,
+    "SeekerFOV": 0,
+    "MaxTurnRate": 0,
+    "SpeedMinimum": 10
+  },
+  "Warhead": {
+      "ArmTime": 0.1,
+      "BlastRadius": 2.0,
+      "ImpactDamage": 495,
+      "ImpactPenetration": 25,
+      "SplashPenetration": 1,
+      "SplashDamage": 165,
+      "Force": 9375.0,
+      "Fuze": "Impact"
+    },
+     "Effects": {
+      "Air": "Effects/Explosion/ExplosionAirSmall",
+      "Ground": "Effects/Explosion/ExplosionGroundSmall",
+      "Water": "Effects/Explosion/ExplosionWaterSmall",
+      "CraterSize": "Small"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.1,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

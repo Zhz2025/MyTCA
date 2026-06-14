@@ -1,0 +1,46 @@
+{
+  "Name": "EGBU15V31",
+  "DisplayName": "EGBU-15V31",
+  "Description": "Low drag 2000lb electro-optically guided bunker buster bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/gbu15/gbu-15v31.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 1075.1,
+  "Length": 3.91,
+  "Diameter": 0.457,
+  "Drag": 0.03,
+
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.8,
+    "MaxG": 15,
+    "MaxRange": 145000,
+    "EffectiveRange": 165000,
+    "SeekerDelay": 1.5,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 14,
+    "SpeedOptimal": 100,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 4000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 500,
+    "Force": 12000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Huge"
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "Name": "RP2",
+    "DisplayName": "RP-2",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A Royal navy unguided 2-inch HE rocket.",
+    "Tactics": "These rockets are of use when fighting buildings, and maybe trucks."
+  },
+  {
+    "Name": "SNEB",
+    "DisplayName": "SNEB Type 23",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A French unguided HEAT rocket.",
+    "Tactics": "These rockets are of great use when fighting enemy tanks, and buildings."
+  },
+  {
+    "Name": "S24B",
+    "DisplayName": "S-24B",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A large caliber Soviet unguided HE rocket.",
+    "Tactics": "These rockets are of great use when fighting enemy Tanks and bunkers."
+  },
+  {
+    "Name": "RV24",
+    "DisplayName": "RV-24",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A large caliber Soviet unguided air burst HE rocket.",
+    "Tactics": "These rockets are of great use when fighting enemy APCs, trucks, and buildings."
+  },
+  {
+    "Name": "S13",
+    "DisplayName": "S-13",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A large caliber Soviet unguided HEAT rocket.",
+    "Tactics": "These rockets are of great use when fighting older enemy tanks or large buildings."
+  },
+  {
+    "Name": "S13B",
+    "DisplayName": "S-13B",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A large caliber Soviet unguided HEAT rocket.",
+    "Tactics": "These rockets are of great use when fighting older enemy tanks or large buildings."
+  },
+  {
+    "Name": "S13T",
+    "DisplayName": "S-13T",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A large caliber Soviet unguided tandem HEAT rocket.",
+    "Tactics": "These rockets are of great use when fighting enemy tanks."
+  },
+  {
+    "Name": "S13D",
+    "DisplayName": "S-13D",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A large caliber Soviet unguided fuel air explosive rocket.",
+    "Tactics": "These rockets are to be only used when fighting enemy open top vehicles, personnel, and buildings."
+  },
+  {
+    "Name": "S13OF",
+    "DisplayName": "S-13OF",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A large caliber Soviet unguided tandem HE rocket.",
+    "Tactics": "These rockets are of great use when fighting enemy APCs, IFVs, Buildings, and personnel."
+  },
+  {
+    "Name": "S3K",
+    "DisplayName": "S-3K",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A large caliber Soviet unguided HEAT rocket.",
+    "Tactics": "These rockets are of great use when fighting enemy Tanks, APCs, trucks, and buildings. A real do it all outside of its mostly subpar capacity."
+  },
+  {
+    "Name": "S8KO",
+    "DisplayName": "S-8KO",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A Soviet unguided HEAT rocket.",
+    "Tactics": "These rockets are of great use when fighting enemy Tanks and IFVs."
+  },
+  {
+    "Name": "S5K",
+    "DisplayName": "S-5K",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A Soviet unguided HEAT rocket.",
+    "Tactics": "These rockets are of great use when fighting enemy Tanks and IFVs."
+  },
+  {
+    "Name": "S5M",
+    "DisplayName": "S-5M",
+    "Category": "Munition",
+    "Filter": "Rocket",
+    "Description": "A Soviet unguided HE rocket.",
+    "Tactics": "These rockets are of great use when fighting enemy personnel, APCs, and even AA if you are in a pinch."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "Name": "Su-33",
+    "DisplayName": "Su-33",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Sukhoi Su-33 Soviet/Russian all-weather carrier-based twin-engine air superiority fighter designed by Sukhoi and manufactured by Komsomolsk-on-Amur Aircraft Production Association, derived from the Su-27 and initially known as the Su-27K.",
+    "Tactics": "Being able to do naval operations makes it a very flexible air superiority fighter. Its canards makes it even more deadly."
+  },
+  {
+    "Name": "MiG-29SMT",
+    "DisplayName": "MiG-29SMT",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Mikoyan MiG-29 Fulcrum is a twin-engine fighter aircraft designed in the Soviet Union. The SMT is an upgraded version of the base MiG-29A, With more fuel and improvements on radar, arnaments, etc.",
+    "Tactics": "Lightweight and competitive, Don't underestimate it."
+  },
+  {
+    "Name": "Su-47",
+    "DisplayName": "Su-47",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The Sukhoi Su-47 Berkut also designated S-32 and S-37 during initial development, was a Russian experimental supersonic jet fighter developed by the JSC Sukhoi Company.",
+    "Tactics": "While it looks like its a stealth aircraft, its not."
+  },
+  {
+    "Name": "Tu-95 - AI",
+    "DisplayName": "Tu-95",
+    "Category": "FixedWing",
+    "Filter": "Bomber",
+    "IsFancy": true,
+    "Description": "The Tupolev Tu-95 is a large, four-engine turboprop-powered strategic bomber and missile platform. First flown in 1952, the Tu-95 entered service with the Long-Range Aviation of the Soviet Air Forces in 1956 and was first used in combat in 2015. It is expected to serve the Russian Aerospace Forces until at least 2040.",
+    "Tactics": "A strategic bomber that can cause massive casualties if let flown."
+  }
+]

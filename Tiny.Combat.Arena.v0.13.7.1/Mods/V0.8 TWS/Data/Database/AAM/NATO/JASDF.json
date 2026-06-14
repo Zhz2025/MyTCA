@@ -1,0 +1,61 @@
+[
+  {
+    "Name": "AAM2",
+    "DisplayName": "AAM-2",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "Early IR guided short-range AAM with decent capabilities.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nJapanese all-aspect Falcon derivative with a proximity fuze. Rather capable given its a Falcon."
+  },
+  {
+    "Name": "AAM3",
+    "DisplayName": "AAM-3",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.2,
+    "Description": "Japanese short-range infrared guided missile.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nThe AAM-3 is a very advanced IR AAM that focuses on agility and countermeasure resistance above all else, using top of the line seeker electronics."
+  },
+  {
+    "Name": "AAM3B",
+    "DisplayName": "AAM-3 Kai",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.2,
+    "Description": "Japanese short-range infrared guided missile.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nThe AAM-3 Kai is a very advanced IR AAM that focuses on agility and countermeasure resistance above all else, using top of the line seeker electronics.\n\nTechnically a blue fuselage means its an inert training missile, but i thought it would be boring to have the improved variants have the same model."
+  },
+  {
+    "Name": "AAM4",
+    "DisplayName": "AAM-4",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Japanese medium-range active radar guided missile.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe AAM-4 is similar to the AMRAAM, but with much better seeker technology at the expense of some range."
+  },
+  {
+    "Name": "AAM4B",
+    "DisplayName": "AAM-4B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Japanese long range active radar guided missile which features countermeasure resistance.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe AAM-4B is a major step up from the AAM-4, and is one of the very few AAMs with an AESA radar, and the first to have one as well. The seeker is highly capable and can differentiate countermeasures from targets with ease."
+  },
+  {
+    "Name": "AAM5",
+    "DisplayName": "AAM-5",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Japanese advanced short-range infrared-guided missile which features infrared countermeasure resistance and off-boresight capability. What a mouthful.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nThe AAM-5 is a next-generation IR AAM with datalinked capabilities, and an airframe on-par with certain medium-range AAMs."
+  },
+  {
+    "Name": "AAM5B",
+    "DisplayName": "AAM-5B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Japanese advanced short range infrared guided missile which features infrared countermeasure resistance and off-boresight capability. Still a mouthful.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nThe AAM-5B is a next-generation IR AAM with datalinked capabilities, and an airframe on-par with certain medium-range AAMs\n\nTechnically a blue fuselage means its an inert training missile, but i thought it would be boring to have the improved variants have the same model."
+  }
+]

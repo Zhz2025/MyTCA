@@ -1,0 +1,55 @@
+{
+  "Name": "AGM84C",
+  "DisplayName": "AGM-84C",
+  "Description": "1200 pound standoff air-launched anti shipping missile",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/agm84/agm-84c.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 120, 132, 140 ],
+  "Mass": 545.2,
+  "Length": 3.85,
+  "Diameter": 0.343,
+  "Drag": 0.011,
+
+  "MotorStages": [
+    {
+      "Duration": 400.0,
+      "Delay": 0.0,
+      "Thrust": 2.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 1,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "MaxG": 15,
+    "MaxRange": 125000,
+    "EffectiveRange": 0.01,
+    "SeekerDelay": 6.5,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 10,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 800,
+	"ImpactPenetration": 25,
+	"SplashPenetration": 6,
+    "SplashDamage": 100,
+    "Force": 10000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Huge"
+  }
+}

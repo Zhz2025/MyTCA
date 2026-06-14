@@ -1,0 +1,61 @@
+{
+    "Name": "AAM4",
+    "DisplayName": "AAM-4",
+    "Description": "Medium-Range Active Radar guided air to air missile with countermeasure rejection.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/jasdf/aam4.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 218.2,
+    "Length": 3.76,
+    "Diameter": 0.206,
+    "Drag": 0.04,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.0,
+      "Delay": 0.35,
+      "Thrust": 34.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 14,
+      "Delay": 2.35,
+      "Thrust": 18.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 15.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 37,
+    "MaxRange": 160000, //110km effective//
+    "EffectiveRange": 132750,
+    "SeekerDelay": 1.0,
+    "SeekerFOV": 140,
+    "MaxTurnRate": 65,
+    "SpeedOptimal": 550,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 0.41
+  },
+  "Warhead": {
+    "ArmTime": 2,
+    "BlastRadius": 45.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 295,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 12.5,
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

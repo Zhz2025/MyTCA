@@ -1,0 +1,34 @@
+[
+  {
+    "Name": "X25MP",
+    "DisplayName": "Kh-25MP",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Kh-25 variant with an anti-radiation seeker.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\n\nLongest range of any Kh-25 variant thanks to the bulkier guidance system and long-range passive radio seeker. Specifically used against Roland, HAWK, and larger SAM systems in service."
+  },
+  {
+    "Name": "X28",
+    "DisplayName": "Kh-28",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Large, heavy liquid-fueled antiradiation missile.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\n\nLong range and fast cruise speed means this missile is effective against long-range SAM sites, but its seeker cannot track mobile SAMs or AAA systems, or otherwise hard to detect radio emissions."
+  },
+  {
+    "Name": "X58",
+    "DisplayName": "Kh-58",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Heavy high speed antiradiation missile.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\n\nSensitive seeker and advanced guidance means this extremely long-range ARM can either be used at very long range against strategic SAM sites, or as suppression against smaller SAM systems."
+  },
+  {
+    "Name": "X58U",
+    "DisplayName": "Kh-58U",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Heavy high speed antiradiation missile.",
+    "Tactics": "Anti-radiation missiles are high speed air-to-ground missiles that home in on radio signals from radar sites. ARMs cannot target anything that does not emit radar signals, and are otherwise useless against non-SAM targets.\n\nUprated motor with a wider range of threats the seeker can see, this is the peak of Soviet ARM development."
+  }
+]

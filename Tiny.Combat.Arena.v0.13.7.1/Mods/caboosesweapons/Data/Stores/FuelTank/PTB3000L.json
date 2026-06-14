@@ -1,0 +1,16 @@
+{
+  "Name": "PTB3000",
+  "DisplayName": "PTB-3000",
+  "Description": "Extra fuel at the cost of increased weight and drag",
+  "StoreType": "FuelTank",
+  "ModelPath": "assets/mod/ptb3000.fbx",
+  "DotColors": [ 143, 149, 163 ],
+  "Mass": 150.0,
+  "Length": 4.6,
+  "Diameter": 1.15,
+  "Drag": 0.1,
+
+  "Fuel": {
+    "FuelWeight": 2326.0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "Name": "UW",
+  "DisplayName": "Unsmart's Weapons",
+  "Description:": "Adds some bombs, rockets and afew pods to fire from.",
+  "Assets": [ "UWassets" ]
+}

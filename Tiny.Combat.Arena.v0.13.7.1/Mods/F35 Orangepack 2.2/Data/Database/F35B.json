@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "F35B",
+    "DisplayName": "F-35B Lighting II",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The F-35B is the short take-off and vertical landing (STOVL) variant of the aircraft. Similar in size to the A variant, the B sacrifices about a third of the A variant's fuel volume to accommodate the shaft-driven lift fan (SDLF). This variant is limited to 7 g. Unlike other variants, the F-35B has no landing hook. The STOVL/HOOK control instead engages conversion between normal and vertical flight. The F-35B is capable of Mach 1.6 (1,976 km/h) and can perform vertical and/or short take-off and landing (V/STOL).",
+    "Tactics": "Long-range Strike (Recommended), Hit-and-run, Dogfight"
+  }
+]

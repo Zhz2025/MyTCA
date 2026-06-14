@@ -1,0 +1,56 @@
+{
+    "Name": "SeaEagle",
+    "DisplayName": "BAe Sea Eagle",
+    "Description": "Large and ungainly radar guided anti-shipping missile.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/ashm/seaeagle.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 520.0,
+    "Length": 4.2,
+    "Diameter": 0.4,
+    "Drag": 0.08,
+	
+  "MotorStages": [
+    {
+      "Duration": 345.0,
+      "Delay": 1.0,
+      "Thrust": 3.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 1.0,
+    "LoftMinTTI": 6.0,
+    "LoftMaxTTI": 12.0,
+    "MaxG": 5,
+    "MaxRange": 110000,
+    "EffectiveRange": 110000,
+    "SeekerDelay": 1.4,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 9,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureResistance": 0.8
+  },
+  "Warhead": {
+    "ArmTime": 10.0,
+    "BlastRadius": 90,
+    "ImpactDamage": 900,
+	"ImpactPenetration": 25,
+	"SplashPenetration": 6,
+    "SplashDamage": 180,
+    "Force": 25000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 420
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Huge"
+  }
+}

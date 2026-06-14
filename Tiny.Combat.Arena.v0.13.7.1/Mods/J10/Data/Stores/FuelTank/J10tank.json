@@ -1,0 +1,16 @@
+{
+  "Name": "J10tank",
+  "DisplayName": "J-10 Fuel Tank",
+  "Description": "Extra fuel at the cost of increased weight and drag",
+  "StoreType": "FuelTank",
+  "ModelPath": "assets/mod/j10tank1.fbx",
+  "DotColors": [ 157, 157, 157 ],
+  "Mass": 100.0,
+  "Length": 5.8,
+  "Diameter": 0.75,
+  "Drag": 0.1,
+
+  "Fuel": {
+    "FuelWeight": 900.0
+  }
+}

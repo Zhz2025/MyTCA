@@ -1,0 +1,64 @@
+{
+    "Name": "RIM67A",
+    "DisplayName": "RIM-67A SM-1ER",
+    "Description": "Heavyweight USN Long-Range SAM.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/rim67a.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 1340.0,
+    "Length": 8.0,
+    "Diameter": 0.35,
+    "Drag": 0.08,
+	
+  "MotorStages": [
+    {
+      "Duration": 6.5,
+      "Delay": 0.0,
+      "Thrust": 257.5, //Hercules Mk12 Booster//
+      "Discard": "Booster",
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 33.5,
+      "Delay": 6.4,
+      "Thrust": 17.1, //Aerojet Mk20//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 30.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Proportionality": 500,
+    "Responsiveness": 0.8,
+    "MaxG": 16,
+    "MaxRange": 124000,
+    "EffectiveRange": 185000,
+    "SeekerDelay": 3.0,
+    "SeekerFOV": 110,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 450,
+    "SpeedMinimum": 180,
+    "CountermeasureResistance": 0.6
+  },
+  "Warhead": {
+    "ArmTime": 5.2,
+    "BlastRadius": 65,
+    "ImpactDamage": 0,
+    "SplashDamage": 230,
+    "Force": 5000.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 160
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

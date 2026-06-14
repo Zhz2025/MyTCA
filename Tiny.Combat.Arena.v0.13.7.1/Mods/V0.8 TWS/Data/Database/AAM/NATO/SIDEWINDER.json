@@ -1,0 +1,250 @@
+[
+  {
+    "Name": "AIM9B_1953",
+    "DisplayName": "AIM-9B '53",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Infrared guided short range \"dogfight\" missile with poor performance across the board. The \"Bravo\" model is the earliest sidewinder used in service, and as such has poor performance against all but the most appealing of targets.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nTry using this against bombers from the rear aspect. Past that, good luck."
+  },
+  {
+    "Name": "AIM9B",
+    "DisplayName": "AIM-9B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Infrared guided short range \"dogfight\" missile with poor performance across the board. The \"Bravo\" model is the earliest sidewinder used in service, and as such has poor performance against all but the most appealing of targets.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nTry using this against bombers from the rear aspect. Past that, good luck."
+  },
+  {
+    "Name": "Rb24",
+    "DisplayName": "Robot Rb24",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Swedish license-built version of the AIM-9B",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nTry using this against bombers from the rear aspect. Past that, good luck."
+  },
+  {
+    "Name": "AIM9F",
+    "DisplayName": "AIM-9F",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Infrared guided short range \"dogfight\" missile with poor performance across the board. The \"Foxtrot\" model is an export Bravo model, mainly used by the German Luftwaffe. Don't get your hopes up, it still has poor performance against all but the most appealing of targets.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nHey, the front is green!"
+  },
+  {
+    "Name": "AIM9C",
+    "DisplayName": "AIM-9C",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "SARH guided medium range air-to-air missile with mediocre performance across the board. The \"Charlie\" model is a Bravo model with an improved motor and larger fins, but with a semi-active radar homing seeker in place of an infrared seeker.",
+    "Tactics": "Since the Charlie lacks an infrared seeker, it is unable to be decoyed by flares, but radar countermeasures will prove very effective against this instead. All-aspect."
+  },
+  {
+    "Name": "AIM9D",
+    "DisplayName": "AIM-9D",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with average performance across the board. The \"Delta\" model is a significant step up from the Bravo, emphasizing range over agility.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9E",
+    "DisplayName": "AIM-9E",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with mediocre performance across the board. The \"Echo\" model is a significant step up from the Bravo, but still sorely lacking in agility and reliability.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9E2",
+    "DisplayName": "AIM-9E-2",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with average performance across the board. The \"Echo-2\" model is a standard Echo with a reduced-smoke motor, low-vis coat of paint, improved tracking rate and better countermeasure rejection, but still retains the suboptimal airframe of the Echo.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9G",
+    "DisplayName": "AIM-9G",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with acceptable performance across the board. The \"Golf\" model is a development of the Delta, with a better seeker, G loading, and track rate.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9H",
+    "DisplayName": "AIM-9H",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with good performance across the board. The \"Hotel\" model is a derivative of the Golf, but with further enhancements to make it the best non-all-aspect sidewinder available.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9HPIP",
+    "DisplayName": "AIM-9H PIP",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with good performance across the board. The \"Product Improvement Package\" AIM-9H was a short-lived program to arm Navy fighters with an all-aspect capable sidewinder missiles. The AIM-9H PIP is an AIM-9H with a cooled all aspect seeker, and enhanced countermeasure resistance. An AIM-9L with AIM-9G fins, more or less.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9J",
+    "DisplayName": "AIM-9J",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"Juliett\" model has square tipped canards for enhanced turning performance, but this agility comes at the cost of its range.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9JULI",
+    "DisplayName": "AIM-9JULI",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"JULI\" model is a European development of the Juliett model with the seeker of a Lima model, retaining the Juliett airframe.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "Rb24J",
+    "DisplayName": "Robot Rb24J",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Swedish export variant of the AIM-9J.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9K",
+    "DisplayName": "AIM-9K",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with great performance across the board. The \"Kilo\" model is a Lima model with the motor of an AIM-7E. Why? To intercept high-flying very high performance interceptors. You know the one.",
+    "Tactics": "Still has a Lima seeker with only minor improvements to cooling to increase effective range, so the kinematic benefits from the Sparrow motor are less valuable than one would think, so make sure you launch from an ideal angle."
+  },
+  {
+    "Name": "AIM9L",
+    "DisplayName": "AIM-9L",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with great performance across the board. The \"Lima\" model has an accurate and reliable seeker.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "Rb74",
+    "DisplayName": "Robot Rb74",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Swedish export variant of the AIM-9L, initially designated as the Rb 24L.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9M",
+    "DisplayName": "AIM-9M",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"Mike\" model is a Lima model with enhanced tracking, better G load, and immensely improved countermeasure rejection capabilities.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\n"
+  },
+  {
+    "Name": "AIM9M8",
+    "DisplayName": "AIM-9M-8",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"Mike-8\" model is a Mike model with further enhanced countermeasure resistance, somewhat better G load, and a longer ranged seeker.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\n"
+  },
+  {
+    "Name": "AIM9M9",
+    "DisplayName": "AIM-9M-9",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"Mike-9\" model is a Mike model with further enhanced countermeasure resistance, somewhat better G load, and a longer ranged seeker.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\n"
+  },
+  {
+    "Name": "AIM9P",
+    "DisplayName": "AIM-9P",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"Papa\" model is an export Juliett model, boasting a slightly better seeker, but otherwise indistinct.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9P3",
+    "DisplayName": "AIM-9P-3",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"Papa-3\" model is an upgraded P model, boasting a slightly better seeker, but otherwise indistinct.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9P4",
+    "DisplayName": "AIM-9P-4",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"Papa-4\" model is an upgraded Papa-1 model, with an all-aspect seeker.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9P5",
+    "DisplayName": "AIM-9P-5",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"Papa-5\" model is an upgraded Papa-4 model, with a low-smoke motor and better countermeasure resistance.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  },
+  {
+    "Name": "AIM9R",
+    "DisplayName": "AIM-9R",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short range dogfight missile with excellent performance across the board. The \"Romeo\" model is a Mike model with a new infrared imaging seeker, giving unprecedented ability to discriminate flares from a target, alongside much better seeker performance across the board.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\n"
+  },
+  {
+    "Name": "AIM9X",
+    "DisplayName": "AIM-9X",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided medium range dogfight missile with excellent performance across the board. The \"X-Ray\" model is a Sidewinder in name only, including thrust vectoring, off-boresight launching, much longer range, and a seeker that can sort out targets even in the most adverse environments.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nPoint and click. Warranty void when engaging Syrian Su-17M4s."
+  },
+  {
+    "Name": "AIM9X2",
+    "DisplayName": "AIM-9X BlkII",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided medium range dogfight missile with excellent performance across the board. The \"X-Ray II\" model is an X-Ray Sidewinder with a full over-the-shoulder firing capability when paired with a HMD, alongside improved agility and seeker capabilities.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nPoint and click. Now can be pointed at things behind you."
+  },
+  {
+    "Name": "AIM9X3",
+    "DisplayName": "AIM-9X BlkIII",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided medium range dogfight missile with absurd performance across the board. The \"X-Ray III\" model is an X-Ray Block II Sidewinder with a dual-pulse rocket motor and the ability to loft for engaging targets at ranges otherwise unreachable by other sidewinders.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nPoint and click. Can now be clicked when you cant even see the target. Have fun."
+  },
+  {
+    "Name": "XAIM95A",
+    "DisplayName": "XAIM-95A AGILE",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short-medium range missile with incredible dogfight performance.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nElegant, small, and extremely technological, the AGILE program developed a phenomenally high performing air-to-air missile for WVR fights. Thrust vectoring allows for very high agility, while the long-burning motor allows for good range and extreme agility at range. The only downside to AGILE is the lack of a proximity fuze on the prototype model."
+  },
+  {
+    "Name": "AIM95A",
+    "DisplayName": "AIM-95A Lancehead",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided short-medium range missile with incredible dogfight performance.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nElegant, small, and extremely technological, the AGILE program developed a phenomenally high performing air-to-air missile for WVR fights. \nThis is a hypothetical service variant of the AGILE demonstrator vehicle, as if it was produced into a service missile. As such, it has a more modern IIR CCD seeker, a proximity fuze, and the ability to be externally carried without a launch tube."
+  },
+  {
+    "Name": "AIM95B",
+    "DisplayName": "AIM-95B Lancehead",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "IR guided medium range missile with incredible dogfight performance.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\nElegant, small, and extremely technological, the AGILE program developed a phenomenally high performing air-to-air missile for WVR fights. \nThis is another hypothetical variant of AGILE, a modernized variant built for internal carry by stealth fighters. It includes LOAL and a much larger motor, for higher speed intercepts. Truly the epitome of infrared missile design."
+  }
+]

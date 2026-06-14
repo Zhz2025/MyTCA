@@ -1,0 +1,323 @@
+{
+    "Name": "L15B",
+    "AllowedStores": [
+      {
+        "Store": "PLASR",
+        "MaxCountPerStation": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "8": 1,
+          "9": 1,
+          "10": 1
+        },
+        "LauncherModelPaths": {}
+      },
+      {
+        "Store": "SD10A",
+        "MaxCountPerStation": {
+          "1": 1,
+          "10": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "PL15A",
+        "MaxCountPerStation": {
+          "8": 1,
+          "7": 1,
+          "4": 1,
+          "3": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "PL12A",
+        "MaxCountPerStation": {
+          "8": 1,
+          "7": 1,
+          "4": 1,
+          "3": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "PL11B",
+        "MaxCountPerStation": {
+          "5": 1,
+          "6": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "PL10A",
+        "MaxCountPerStation": {
+          "5": 1,
+          "6": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "PL8B",
+        "MaxCountPerStation": {
+          "5": 1,
+          "6": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "FAB100",
+        "MaxCountPerStation": {
+          "9": 1,
+          "8": 1,
+          "7": 1,
+          "6": 1,
+          "5": 1,
+          "4": 1,
+          "3": 1,
+          "2": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "FAB250",
+        "MaxCountPerStation": {
+          "9": 1,
+          "8": 1,
+          "7": 1,
+          "6": 1,
+          "5": 1,
+          "4": 1,
+          "3": 1,
+          "2": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "FAB500",
+        "MaxCountPerStation": {
+          "9": 1,
+          "8": 1,
+          "7": 1,
+          "6": 1,
+          "5": 1,
+          "4": 1,
+          "3": 1,
+          "2": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "RBK250",
+        "MaxCountPerStation": {
+          "9": 1,
+          "8": 1,
+          "7": 1,
+          "6": 1,
+          "5": 1,
+          "4": 1,
+          "3": 1,
+          "2": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "RBK500",
+        "MaxCountPerStation": {
+          "9": 1,
+          "8": 1,
+          "7": 1,
+          "6": 1,
+          "5": 1,
+          "4": 1,
+          "3": 1,
+          "2": 1
+        },
+        "LauncherModelPaths": {
+        }
+      },
+      {
+        "Store": "PTB800",
+        "MaxCountPerStation": {
+          "8": 1,
+          "6": 1,
+          "5": 1,
+          "3": 1
+        },
+        "LauncherModelPaths": {
+        }
+      }
+    ],
+    "Loadouts": [
+      {
+        "Name": "Clean",
+        "NormalizedFuel": 1.0,
+        "Stores": []
+      },
+      {
+        "Name": "Dogfight",
+        "NormalizedFuel": 0.6,
+        "Stores": [
+          {
+            "Station": 1,
+            "Name": "PL10A",
+            "Count": 1
+          },
+          {
+            "Station": 2,
+            "Name": "PL10A",
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "Name": "Interceptor",
+        "NormalizedFuel": 0.6,
+        "Stores": [
+          {
+            "Station": 1,
+            "Name": "PL10A",
+            "Count": 1
+          },
+          {
+            "Station": 2,
+            "Name": "PL10A",
+            "Count": 1
+          },
+          {
+            "Station": 3,
+            "Name": "PL11B",
+            "Count": 1
+          },
+          {
+            "Station": 4,
+            "Name": "PL11B",
+            "Count": 1
+          },
+          {
+            "Station": 5,
+            "Name": "PL12A",
+            "Count": 1
+          },
+          {
+            "Station": 6,
+            "Name": "PL12A",
+            "Count": 1
+          },
+          {
+            "Station": 7,
+            "Name": "PL15A",
+            "Count": 1
+          },
+          {
+            "Station": 8,
+            "Name": "PL15A",
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "Name": "AIR Defense",
+        "NormalizedFuel": 0.6,
+        "Stores": [
+          {
+            "Station": 1,
+            "Name": "PL10A",
+            "Count": 1
+          },
+          {
+            "Station": 2,
+            "Name": "PL10A",
+            "Count": 1
+          },
+          {
+            "Station": 3,
+            "Name": "PL12A",
+            "Count": 1
+          },
+          {
+            "Station": 4,
+            "Name": "PL12A",
+            "Count": 1
+          },
+          {
+            "Station": 5,
+            "Name": "PL12A",
+            "Count": 1
+          },
+          {
+            "Station": 6,
+            "Name": "PL12A",
+            "Count": 1
+          },
+          {
+            "Station": 7,
+            "Name": "PL15A",
+            "Count": 1
+          },
+          {
+            "Station": 8,
+            "Name": "PL15A",
+            "Count": 1
+          }
+        ]
+      },
+      {
+        "Name": "Air Superiority",
+        "NormalizedFuel": 0.6,
+        "Stores": [
+          {
+            "Station": 1,
+            "Name": "PL10A",
+            "Count": 1
+          },
+          {
+            "Station": 2,
+            "Name": "PL10A",
+            "Count": 1
+          },
+          {
+            "Station": 3,
+            "Name": "PLASR",
+            "Count": 1
+          },
+          {
+            "Station": 4,
+            "Name": "PLASR",
+            "Count": 1
+          },
+          {
+            "Station": 5,
+            "Name": "PL12A",
+            "Count": 1
+          },
+          {
+            "Station": 6,
+            "Name": "PL12A",
+            "Count": 1
+          },
+          {
+            "Station": 7,
+            "Name": "PL12A",
+            "Count": 1
+          },
+          {
+            "Station": 8,
+            "Name": "PL12A",
+            "Count": 1
+          }
+          
+        ]
+      }
+    ]
+  }

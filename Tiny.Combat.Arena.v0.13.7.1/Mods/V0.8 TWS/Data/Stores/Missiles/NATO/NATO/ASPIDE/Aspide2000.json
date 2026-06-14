@@ -1,0 +1,61 @@
+{
+    "Name": "Aspide2000",
+    "DisplayName": "Aspide 2000",
+    "Description": "Italian Aspide SAM variant with a much larger motor.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aspide/aspide2000.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 245.4,
+    "Length": 3.6,
+    "Diameter": 0.254,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.0,
+      "Delay": 0.0,
+      "Thrust": 36.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 16.5,
+      "Delay": 4.0,
+      "Thrust": 8.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 45.0,
+    "LoftMinTTI": 15.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 35,
+    "MaxRange": 100000,
+    "EffectiveRange": 80000,
+    "SeekerDelay": 0.70,
+    "SeekerFOV": 110,
+    "MaxTurnRate": 60,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 210,
+    "CountermeasureRate": 0.36
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 130
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

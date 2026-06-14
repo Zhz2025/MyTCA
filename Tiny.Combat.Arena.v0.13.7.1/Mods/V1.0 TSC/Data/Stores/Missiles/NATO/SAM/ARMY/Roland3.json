@@ -1,0 +1,83 @@
+{
+    "Name": "Roland3",
+    "DisplayName": "Roland 3 SAM",
+    "Description": "CW SARH surface-to-air missile. Better motor and guidance unit.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/rolandmissile.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 74.6,
+    "Length": 2.40,
+    "Diameter": 0.165,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.0,
+      "Delay": 0.0,
+      "Thrust": 0.0,
+      "Discard": "Tube",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/LargeSmokeless"
+    },
+    {
+      "Duration": 2.3,
+      "Delay": 0.01,
+      "Thrust": 19.872,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 0.0,
+      "Delay": 0.05,
+      "Thrust": 0.0,
+      "Discard": "Cap",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 10.6,
+      "Delay": 1.6,
+      "Thrust": 2.75,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 5.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 21,
+    "MaxRange": 8750,
+    "EffectiveRange": 14500,
+    "SeekerDelay": 0.4,
+    "SeekerFOV": 40,
+    "MaxTurnRate": 30,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 0.65
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 10.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 185,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 8.0,
+    "SelfDestruct": 30
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionGroundMedium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.3,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

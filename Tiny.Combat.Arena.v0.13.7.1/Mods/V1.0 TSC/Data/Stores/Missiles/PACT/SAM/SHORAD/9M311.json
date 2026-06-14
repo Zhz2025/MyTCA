@@ -1,0 +1,78 @@
+{
+    "Name": "9M311",
+    "DisplayName": "SA-19 Grison 9M311",
+    "Description": "Command guided surface-to-air missile.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/9m311.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 42.3,
+    "Length": 2.6,
+    "Diameter": 0.152,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.6,
+      "Delay": 0.01,
+      "Thrust": 13.5,
+      "Discard": "Booster",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 0.0,
+      "Delay": 0.05,
+      "Thrust": 0.0,
+      "Discard": "Cap",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 12.6,
+      "Delay": 1.6,
+      "Thrust": 2.32,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+  ],
+  "Guidance": {
+    "GuideType": "Command",
+    "Navigation": "Loft",
+    "Prediction": 0.7,
+    "Proportionality": 250,
+    "LoftAngleMax": 5.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 32,
+    "MaxRange": 8125,
+    "EffectiveRange": 14500,
+    "SeekerDelay": 0.4,
+    "SeekerFOV": 180,
+    "MaxTurnRate": 50,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 0.0
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 10.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 185,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0,
+    "SelfDestruct": 15
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionGroundMedium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.3,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Name": "MW1",
+  "DisplayName": "MW-1 KB 44", 
+  "Description": "Anti-tank cluster bomb",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Missiles/SA9/9M31",
+  "DotColors": [ 39, 60, 34 ],
+  "Mass": 38.08,
+  "Length": 5.3,
+  "Diameter": 1.333,
+  "Drag": 0.1,
+
+  "Warhead": {
+    "ArmTime": 0.2,
+    "BlastRadius": 25.0,
+    "ImpactDamage": 50,
+    "ImpactPenetration": 6,
+    "SplashDamage": 45,
+    "SplashPenetration": 3,
+    "Force": 59.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 300000.0,
+    "IsClusterMunition": true,
+    "BombletCount": 112,
+    "BombletSpread": 10.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ClusterAirBurst",
+    "Ground": "Effects/Explosion/ClusterGroundBurst",
+    "Water": "Effects/Impacts/WaterImpactSpike",
+    "CraterSize": "Small"
+  }
+}

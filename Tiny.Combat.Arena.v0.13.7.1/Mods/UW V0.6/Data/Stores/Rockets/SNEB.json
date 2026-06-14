@@ -1,0 +1,57 @@
+{
+    "Name": "SNEB",
+    "DisplayName": "68mm SNEB Type-23",
+    "Description": "French 68mm anti-armour/personnel HEAT rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/sneb.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 5.0,
+    "Length": 1.4,
+    "Diameter": 0.068,
+    "Drag": 0.001,
+    
+  "MotorStages": [
+    {
+      "Duration": 3.5,
+      "Delay": 0.0,
+      "Thrust": 1.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+
+  "Guidance": {
+      "GuideType": "None",
+      "MaxG": 0,
+      "MaxRange": 0,
+      "EffectiveRange": 0,
+      "SeekerDelay": 0.0,
+      "SeekerFOV": 0,
+      "MaxTurnRate": 0,
+      "SpeedMinimum": 10
+    },
+
+  "Warhead": {
+    "ArmTime": 0.5,
+    "BlastRadius": 1.0,
+    "ImpactDamage": 70,
+    "ImpactPenetration": 16,
+    "SplashPenetration": 1,
+    "SplashDamage": 20,
+    "Force": 6786,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionGroundSmall",
+    "CraterSize": "Small"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.1,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

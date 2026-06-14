@@ -1,0 +1,57 @@
+{
+    "Name": "Skyflash6000",
+    "DisplayName": "Skyflash 6000 Super TEMP", //implying the existence of a super tornado?//
+    "Description": "British Skyflash variant with boost-sustain motor.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/bae/skyflash6000.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 208.2,
+    "Length": 3.6,
+    "Diameter": 0.200,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 3.25,
+      "Delay": 0.0,
+      "Thrust": 34.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 4.2,
+      "Delay": 3.25,
+      "Thrust": 11.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 25,
+    "MaxRange": 75000,
+    "EffectiveRange": 53000,
+    "SeekerDelay": 0.70,
+    "SeekerFOV": 92,
+    "MaxTurnRate": 44,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 210,
+    "CountermeasureRate": 0.45
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 105
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

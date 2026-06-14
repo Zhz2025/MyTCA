@@ -1,0 +1,61 @@
+{
+    "Name": "AIM160alt",
+    "DisplayName": "AIM-160 Peregrine",
+    "Description": "Deathstick Lite.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim120/alt/aim260b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 79.5,
+    "Length": 1.90,
+    "Diameter": 0.254,
+    "Drag": 0.015,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.5,
+      "Delay": 0.3,
+      "Thrust": 0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 4.0,
+      "Delay": 0.5,
+      "Thrust": 50.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20.0,
+    "LoftMinTTI": 20.0,
+    "LoftMaxTTI": 30.0,
+    "MaxG": 50,
+    "MaxRange": 75000,
+    "EffectiveRange": 4475000,
+    "SeekerDelay": 0.9,
+    "SeekerFOV": 361,
+    "MaxTurnRate": 150,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 0.27
+  },
+  "Warhead": {
+    "ArmTime": 1,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 140,
+    "SplashDamage": 215,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 8.5,
+    "SelfDestruct": 120
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

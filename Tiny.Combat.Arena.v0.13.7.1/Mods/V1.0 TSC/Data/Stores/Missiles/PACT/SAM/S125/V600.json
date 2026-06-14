@@ -1,0 +1,79 @@
+{
+  "Name": "V600",
+  "DisplayName": "V600 SA-3A",
+  "Description": "Tactical anti-aircraft missile system targeting low-altitude aircraft.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/v600.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 234, 234, 234 ],
+  "Mass": 916.1,
+  "Length": 6.8,
+  "Diameter": 0.752,
+  "Drag": 0.11,
+
+  "MotorStages": [
+    {
+      "Duration": 2.6,
+      "Delay": 0.0,
+      "Thrust": 87.2,
+      "Discard": "Booster",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 0.0,
+      "Delay": 3.0,
+      "Thrust": 0.0,
+      "Discard": "Skirt",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 11.1,
+      "Delay": 2.8,
+      "Thrust": 18.5,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance":
+  {
+    "GuideType": "Command",
+    "Navigation": "Loft",
+    "LoftAngleMax": 8.5,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Prediction": 0.5,
+    "Responsiveness": 0.8,
+    "MaxG": 10,
+    "MaxRange": 25000,
+    "EffectiveRange": 16000,
+    "SeekerFOV": 95,
+    "SeekerDelay": 3.0,
+    "MaxTurnRate": 7,
+    "SpeedOptimal": 800,
+    "SpeedMinimum": 300,
+    "CountermeasureRate": 1.1
+  },
+  "Warhead": {
+    "ArmTime": 4.5,
+    "BlastRadius": 38.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 190,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5,
+    "SelfDestruct": 26
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.0,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "Name": "caboosesweapons",
+    "DisplayName": "Caboose's Weapons",
+    "Description:": "Adds weapons for my mods that need them.",
+    "Assets": ["caboosesweaponsassets"]
+  }

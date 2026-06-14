@@ -1,0 +1,61 @@
+{
+    "Name": "AGM119B",
+    "DisplayName": "AGM-119B Penguin Mk2",
+    "Description": "IR guided air to ground guided missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/agm119/agm-119.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 385.2,
+    "Length": 3.0,
+    "Diameter": 0.28,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.5,
+      "Delay": 0.8,
+      "Thrust": 35.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 24.5,
+      "Delay": 2.3,
+      "Thrust": 1.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 0.1,
+    "LoftMinTTI": 0.001,
+    "LoftMaxTTI": 0.01,
+    "MaxG": 12,
+    "MaxRange": 38000.0,
+    "EffectiveRange": 5500,
+    "SeekerDelay": 2.0,
+    "SeekerFOV": 70,
+    "MaxTurnRate": 16,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 3.0,
+    "BlastRadius": 70.0,
+    "ImpactDamage": 750,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 2,
+    "SplashDamage": 240,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 360
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

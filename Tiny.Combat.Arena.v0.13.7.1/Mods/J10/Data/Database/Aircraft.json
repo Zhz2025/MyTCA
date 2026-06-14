@@ -1,0 +1,22 @@
+[
+ 
+  {
+    "Name": "J10A",
+    "DisplayName": "J-10A 猛龙",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The J-10 Vigorous Dragon (NATO reporting name: \"Firebird\") is a single-engine delta-wing air defense fighter with an emphasis on speed, agility, and short-medium range engagements. Although the radar is mechanically scanned and of poorer range to its more modern counterparts, the fierce and generous mix of PL-11, PL-12, and PL-8 missiles makes up for this in BVR/WVR combat. The A variant includes a modernized fire control suite and the ability to use the PL-12 ARH BVRAAM.",
+    "Tactics": "Highly agile, carries a very significant medium-range arsenal for its small size, while keeping adequate short-range weaponry for dogfights."
+  },
+
+  {
+    "Name": "J10C",
+    "DisplayName": "J-10C 猛龙",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The J-10 Vigorous Dragon (NATO reporting name: \"Firebird\") is a single-engine delta-wing air defense fighter with an emphasis on speed, agility, and short-medium range engagements. Although the radar is mechanically scanned and of poorer range to its more modern counterparts, the fierce and generous mix of PL-11, PL-12, and PL-8 missiles makes up for this in BVR/WVR combat. The A variant includes a modernized fire control suite and the ability to use the PL-12 ARH BVRAAM.",
+    "Tactics": "Highly agile, carries a very significant medium-range arsenal for its small size, while keeping adequate short-range weaponry for dogfights."
+  }
+]

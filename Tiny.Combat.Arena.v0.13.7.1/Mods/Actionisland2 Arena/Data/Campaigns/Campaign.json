@@ -1,0 +1,10 @@
+{
+  "Name": "Actionisland2",
+  "DisplayName": "Arena(mod)",
+  "Missions": [
+    {
+      "Name": "Arena Mod",
+      "Arena": "Arenamod12"
+    },
+  ]
+}

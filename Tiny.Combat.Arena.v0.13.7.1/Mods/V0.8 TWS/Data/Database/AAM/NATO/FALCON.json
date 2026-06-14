@@ -1,0 +1,110 @@
+[
+  {
+    "Name": "AIM4A",
+    "DisplayName": "AIM-4A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "Early radar guided short-range AAM with limited capabilities.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nDue to its short burning motor and short range seeker, the \"A\" is very difficult to use outside of a specific engagement envelope, but otherwise has good agility."
+  },
+  {
+    "Name": "AIM4B",
+    "DisplayName": "AIM-4B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "Early IR guided short-range AAM with limited capabilities.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nFalcon missiles trade flexible engagement envelopes and proximity fuzes for agility and seeker performance.\n\nDue to its short burning motor and short range seeker, the \"B\" is very difficult to use outside of a specific engagement envelope, but otherwise has good agility.\n\nThe \"B\" model improves on the \"A\" model by replacing the radar seeker with an IR seeker, allowing for fire-and-forget shots, but sacrifices range to do this."
+  },
+  {
+    "Name": "AIM4C",
+    "DisplayName": "AIM-4C",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "Early IR guided short-range AAM with limited capabilities.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nFalcon missiles trade flexible engagement envelopes and proximity fuzes for agility and seeker performance.\n\nDue to its short burning motor and short range seeker, the \"C\" is somewhat difficult to use outside of a specific engagement envelope, but otherwise has good agility.\n\nThe \"C\" model improves on the \"B\" model with further improvements to the seeker."
+  },
+  {
+    "Name": "AIM4D",
+    "DisplayName": "AIM-4D",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "Early IR guided short-range AAM with limited capabilities.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nFalcon missiles trade flexible engagement envelopes and proximity fuzes for agility and seeker performance.\n\nThe \"D\" model improves on the \"C\" model with much better seeker range, a snazzy environmental sleeve on the front, and better resistance to countermeasures."
+  },
+  {
+    "Name": "AIM4E",
+    "DisplayName": "AIM-4E",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "Radar guided medium-short-range AAM with limited capabilities.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nFalcon missiles trade flexible engagement envelopes and proximity fuzes for agility and seeker performance.\n\nThe \"E\" model is an iteration of the \"D\" model, with an improved SARH seeker head, and a boost-sustain motor for longer ranged engagements."
+  },
+  {
+    "Name": "AIM4F",
+    "DisplayName": "AIM-4F",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "Radar guided medium-range AAM with good capabilities.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nFalcon missiles trade flexible engagement envelopes and proximity fuzes for agility and seeker performance.\n\nThe \"F\" model has a completely new airframe to the other models, and has good range and good agility. Considered a Super Falcon."
+  },
+  {
+    "Name": "AIM4G",
+    "DisplayName": "AIM-4G",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "IR guided short-medium-range AAM with good capabilities.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe \"G\" model has a decent all-aspect IR seeker, while maintaining good range and good agility. Considered a Super Falcon."
+  },
+  {
+    "Name": "AIM4H",
+    "DisplayName": "AIM-4H",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "IR guided dogfight AAM with advanced capabilities.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe \"H\" model is an iteration of the \"D\" variant, with a proximity fuze and vastly superior maneuverability, it poses itself as a true dogfight missile compared to Sidewinders."
+  },
+  {
+    "Name": "AIM82B",
+    "DisplayName": "AIM-82B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "IR guided dogfight AAM with advanced capabilities.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe AIM-82 is visually identical to the AIM-4H, but possesses an even more advanced high-gimbal seeker for very flexible shots.\n\nNOTE: The AIM-82 was a \"real missile\" in the sense that it was a name for a very specific capability that US engineers saw as important to future air to air missiles. It never was intended to progress outside of a purely theoretical status, although a mockup for a similar missile was labeled \"AIM-82\" for an F-15 showcase."
+  },
+  {
+    "Name": "AIM26B",
+    "DisplayName": "AIM-26B",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.2,
+    "Description": "Radar guided medium-range AAM with good capabilities.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"B\" model trades the nuclear warhead for a conventional one, but keeps the significant performance leap over ealier radar-guided Falcons. Not a Super Falcon, for some reason."
+  },
+  {
+    "Name": "Rb27",
+    "DisplayName": "Robot Rb27",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "Swedish license-produced AIM-26B with minor domestic modifications.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss."
+  },
+  {
+    "Name": "Rb28",
+    "DisplayName": "Robot Rb28",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.3,
+    "Description": "Swedish license-produced AIM-4C with minor domestic modifications. Comparable to an enhanced AIM-4D.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "Name": "FAB250_62",
+  "DisplayName": "FAB-250 M62",
+  "Description": "Low drag 250kg unguided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/fab/fab250_62.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 245.0,
+  "Length": 1.92,
+  "Diameter": 0.31,
+  "Drag": 0.02,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 250,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall",
+    "CraterSize": "Medium"
+  }
+}

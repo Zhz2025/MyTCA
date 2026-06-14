@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "AIM54A",
+    "DisplayName": "AIM-54A Mk47",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced active-radar-homing AAM launched from anything that possesses an AWG-9 radar.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe AIM-54 Phoenix is a long-range AAM that combines an ARH seeker and a high speed airframe, with a large warhead to boot. Surprisingly agile in a close-quarters fight.\n\nMk47 motor has less outright acceleration but better terminal performance."
+  },
+  {
+    "Name": "AIM54B",
+    "DisplayName": "AIM-54A Mk60",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced active-radar-homing AAM launched from anything that possesses an AWG-9 radar.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe AIM-54 Phoenix is a long-range AAM that combines an ARH seeker and a high speed airframe, with a large warhead to boot. Surprisingly agile in a close-quarters fight.\n\nMk60 motor has better outright acceleration but worse terminal performance. Later model has better tuned autopilot."
+  },
+  {
+    "Name": "AIM54C",
+    "DisplayName": "AIM-54C",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Advanced active-radar-homing AAM launched from anything that possesses an AWG-9 radar.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe AIM-54 Phoenix is a long-range AAM that combines an ARH seeker and a high speed airframe, with a large warhead to boot. Surprisingly agile in a close-quarters fight.\n\nImproved Mk60 motor has excellent boost phase acceleration while retaining good terminal performance. Later model has better tuned autopilot and good countermeasure resistance."
+  },
+  {
+    "Name": "AIM23C",
+    "DisplayName": "AIM-23C I-HAWK",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing long-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe AIM-23C is a retrofitted MIM-23C I-HAWK surface to air missile that has compatibility with AWG-9. Good range and countermeasure resistance, but is semi-active radar homing unlike the phoenix."
+  },
+  {
+    "Name": "AIM174B",
+    "DisplayName": "AIM-174B ERAM",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Active radar-homing ultra-long-range AAM.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe AIM-174B, derived from the navy RIM-174B SM-6, is a super-heavy air to air/air to surface missile with enormous range, exceeding two hundred nautical miles. With good agility, no limitations on seeker range, and no restrictions on maximum range other than its own kinematic ability, you can more or less engage targets whenever you see them without any worries of not being able to kill them."
+  },
+]

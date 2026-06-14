@@ -1,0 +1,45 @@
+{
+  "Name": "GBU11",
+  "DisplayName": "GBU-11B",
+  "Description": "Low drag 3000lb laser-guided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/m118/gbu-11.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 1425.7,
+  "Length": 4.71,
+  "Diameter": 0.616,
+  "Drag": 0.04,
+
+  "Guidance": {
+    "GuideType": "Laser",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.5,
+    "MaxG": 10,
+    "MaxRange": 14040,
+    "EffectiveRange": 9625,
+    "SeekerDelay": 1.5,
+    "MaxTurnRate": 4,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 3.0,
+    "BlastRadius": 240.0,
+    "ImpactDamage": 4000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 1200,
+    "Force": 24000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterLarge",
+    "CraterSize": "Huge"
+  }
+}

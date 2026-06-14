@@ -1,0 +1,64 @@
+{
+    "Name": "RIM8F",
+    "DisplayName": "RIM-8F Talos", //CW Unified Talos//
+    "Description": "Extremely large and extremely long ranged naval SAM.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/rim8e.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 3500.0,
+    "Length": 9.5,
+    "Diameter": 0.7,
+    "Drag": 0.10,
+	
+  "MotorStages": [
+    {
+      "Duration": 5.4,
+      "Delay": 0.0,
+      "Thrust": 512.1, //Hercules Mk11 Mod 2//
+      "Discard": "Booster",
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 180.0,
+      "Delay": 5.6,
+      "Thrust": 25.0, //Bendix Ramjet Sustainer(??)//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 24.0,
+    "LoftMinTTI": 9.0,
+    "LoftMaxTTI": 18.0,
+    "Proportionality": 50,
+    "Responsiveness": 0.75,
+    "MaxG": 16,
+    "MaxRange": 190000,
+    "EffectiveRange": 800000,
+    "SeekerDelay": 10.0,
+    "SeekerFOV": 180,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 350,
+    "CountermeasureResistance": 0.45
+  },
+  "Warhead": {
+    "ArmTime": 6.0,
+    "BlastRadius": 80,
+    "ImpactDamage": 0,
+    "SplashDamage": 300,
+    "Force": 5000.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 25,
+    "SelfDestruct": 300
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  }
+}

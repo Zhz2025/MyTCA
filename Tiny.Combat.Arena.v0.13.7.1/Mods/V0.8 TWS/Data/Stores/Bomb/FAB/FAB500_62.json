@@ -1,0 +1,30 @@
+{
+  "Name": "FAB500_62",
+  "DisplayName": "FAB-500 M62",
+  "Description": "Low drag 500kg unguided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/fab/fab500_62.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 505.0,
+  "Length": 2.43,
+  "Diameter": 0.40,
+  "Drag": 0.02,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 500,
+    "Force": 8000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Large"
+  }
+}

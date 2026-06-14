@@ -1,0 +1,394 @@
+{
+  "Name": "MiG-29SMT",
+  "AmmoBelts": [
+    {
+      "Name": "Mixed Tracer",
+      "Ammo": ["30mm CWP AP-T", "30mm CWP HE-T"]
+    },
+    {
+      "Name": "Mixed Stealth",
+      "Ammo": ["30mm CWP AP", "30mm CWP HE"]
+    },
+    {
+      "Name": "Armor Piercing Tracer",
+      "Ammo" : ["30mm CWP AP-T"]
+    },
+    {
+      "Name": "High Explosive Tracer",
+      "Ammo": ["30mm CWP HE-T"]
+    },
+    {
+      "Name": "Stealth Armor Piercing",
+      "Ammo" : ["30mm CWP AP"]
+    },
+    {
+      "Name": "Stealth High Explosive",
+      "Ammo": ["30mm CWP HE"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "FAB250_62",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "2": "assets/mod/sharedassets/2x launcher fab250.fbx",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+    {
+      "Store": "R60",
+      "MaxCountPerStation": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R60Launcher",
+        "2": "Launchers/R60Launcher2"
+      }
+    },
+    {
+      "Store": "R24R",
+      "MaxCountPerStation": {
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "R24T",
+      "MaxCountPerStation": {
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "X29T",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "2": "assets/mod/sharedassets/2x launcherru.fbx",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+    {
+      "Store": "FAB500_62",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "2": "assets/mod/sharedassets/2x launcher fab500.fbx",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    },
+    {
+      "Store": "S8KOM",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "20": "assets/mod/sharedassets/b-8m1.fbx",
+        "40": "assets/mod/sharedassets/b-8m1x2.fbx"
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.6,
+      "Stores": []
+    },
+    {
+      "Name": "Fueltank",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": 7, 
+          "Name": "PTB1500VVS",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.65,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 6, 
+          "Name": "R73A",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "227ET*2 27ER*2 73A*2",
+      "NormalizedFuel": 0.65,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R27ET",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 5, 
+          "Name": "R27ET",
+          "Count": 1
+        },
+        {
+          "Station": 6, 
+          "Name": "R73A",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.35,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 5, 
+          "Name": "R27ER",
+          "Count": 1
+        },
+        {
+          "Station": 6, 
+          "Name": "R73A",
+          "Count": 1
+        },
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 0.25,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "FAB250_62",
+          "Count": 2
+        },
+        {
+          "Station": 3,
+          "Name": "FAB500_62",
+          "Count": 2
+        },
+        {
+          "Station": 4,
+          "Name": "FAB500_62",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "FAB250_62",
+          "Count": 2
+        },
+        {
+          "Station": 6,
+          "Name": "R73A",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Strike II",
+      "NormalizedFuel": 0.65,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "S8KOM",
+          "Count": 20
+        },
+        {
+          "Station": 3,
+          "Name": "X29T",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "X29T",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "S8KOM",
+          "Count": 20
+        },
+        {
+          "Station": 6,
+          "Name": "R73A",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Guided Strike",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "KAB500Kr",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "X29T",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "X29T",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "KAB500Kr",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "R73A",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Incendiary Strike",
+      "NormalizedFuel": 0.65,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "ZB-500Sh",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "ZB-500Sh",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "ZB-500Sh",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "ZB-500Sh",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "R73A",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Rocket galore",
+      "NormalizedFuel": 0.65,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R73A",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "S8KO",
+          "Count": 20
+        },
+        {
+          "Station": 3,
+          "Name": "S8KO",
+          "Count": 20
+        },
+        {
+          "Station": 4,
+          "Name": "S8KO",
+          "Count": 20
+        },
+        {
+          "Station": 5,
+          "Name": "S8KO",
+          "Count": 20
+        },
+        {
+          "Station": 6,
+          "Name": "R73A",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

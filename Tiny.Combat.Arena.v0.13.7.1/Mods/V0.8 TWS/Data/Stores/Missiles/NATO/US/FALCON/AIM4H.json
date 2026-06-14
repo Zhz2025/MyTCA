@@ -1,0 +1,58 @@
+{
+    "Name": "AIM4H",
+    "DisplayName": "AIM-4H",
+    "Description": "All aspect, proximity fuzed, highly maneuverable lightweight AAM.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim4/aim4h.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 60.1,
+    "Length": 2.18,
+    "Diameter": 0.163,
+    "Drag": 0.029,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.61,
+      "Delay": 0.0,
+      "Thrust": 20.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 2.95,
+      "Delay": 0.5,
+      "Thrust": 3.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 31,
+    "MaxRange": 15000,
+    "EffectiveRange": 4170,
+    "SeekerDelay": 0.61,
+    "SeekerFOV": 96,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 1.4
+  },
+  "Warhead": {
+    "ArmTime": 1.4,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 40,
+    "SplashDamage": 110,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0,
+    "SelfDestruct": 17
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

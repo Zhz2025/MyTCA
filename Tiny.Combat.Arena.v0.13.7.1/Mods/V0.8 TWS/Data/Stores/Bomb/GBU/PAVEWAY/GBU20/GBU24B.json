@@ -1,0 +1,51 @@
+{
+  "Name": "GBU24B",
+  "DisplayName": "GBU-24B Paveway III",
+  "Description": "Low drag 2000lb laser-guided bunker-buster bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/gbu20/gbu-24bb.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 1052.8,
+  "Length": 4.32,
+  "Diameter": 0.368,
+  "Drag": 0.01,
+
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.5,
+    "MaxG": 10,
+    "MaxRange": 120400,
+    "EffectiveRange": 37500,
+    "SeekerDelay": 2.5,
+    "MaxTurnRate": 23,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 4000,
+	"ImpactPenetration": 50,
+	"SplashPenetration": 6,
+    "SplashDamage": 500,
+    "Force": 12000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 36000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Huge"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.6,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

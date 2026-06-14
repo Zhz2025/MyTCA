@@ -1,0 +1,60 @@
+{
+    "Name": "AGM78A",
+    "DisplayName": "AGM-78A Standard ARM",
+    "Description": "Heavy long-ranged anti-radar missile.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/agm78/agm78.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 234, 234, 234 ],
+    "Mass": 571.5,
+    "Length": 4.57,
+    "Diameter": 0.343,
+    "Drag": 0.05,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.0,
+      "Delay": 0.0,
+      "Thrust": 75.6, //Aerojet Mk27 Dual-Thrust motor//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 10.0,
+      "Delay": 4.0,
+      "Thrust": 22.6, //Aerojet Mk27 Dual-Thrust motor//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 15.0,
+    "LoftMinTTI": 8.0,
+    "LoftMaxTTI": 16.0,
+    "MaxG": 18,
+    "MaxRange": 130000,
+    "EffectiveRange": 5,
+    "SeekerDelay": 1.0,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 3.0,
+    "BlastRadius": 35,
+    "ImpactDamage": 200,
+    "SplashDamage": 180,
+    "Force": 5000.0,
+    "Fuze": "Impact",
+    "ProximityDistance": 25,
+    "SelfDestruct": 360
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionGroundMedium"
+  }
+}

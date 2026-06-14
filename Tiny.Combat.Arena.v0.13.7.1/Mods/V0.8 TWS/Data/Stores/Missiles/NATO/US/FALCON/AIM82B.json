@@ -1,0 +1,58 @@
+{
+    "Name": "AIM82B",
+    "DisplayName": "AIM-82B", //literally just a theoretical weapon devised to write a paper about, so its a high off-bore AIM-4H with a better seeker//
+    "Description": "All aspect, proximity fuzed, highly maneuverable lightweight AAM.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim4/aim4h.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 63.1,
+    "Length": 2.18,
+    "Diameter": 0.163,
+    "Drag": 0.029,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.61,
+      "Delay": 0.0,
+      "Thrust": 20.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 2.95,
+      "Delay": 0.5,
+      "Thrust": 3.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "MaxG": 44,
+    "MaxRange": 15000,
+    "EffectiveRange": 4870,
+    "SeekerDelay": 0.61,
+    "SeekerFOV": 160,
+    "MaxTurnRate": 35,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 1.3
+  },
+  "Warhead": {
+    "ArmTime": 1.4,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 40,
+    "SplashDamage": 110,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0,
+    "SelfDestruct": 17
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

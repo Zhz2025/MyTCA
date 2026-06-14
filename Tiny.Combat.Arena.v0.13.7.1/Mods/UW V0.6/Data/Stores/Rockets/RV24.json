@@ -1,0 +1,50 @@
+{
+    "Name": "RV24",
+    "DisplayName": "RV-24",
+    "Description": "Soviet 24cm Airburst rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/rv24.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 235,
+    "Length": 2.33,
+    "Diameter": 0.24,
+    "Drag": 0.03,
+
+  "MotorStages": [
+    {
+      "Duration": 1.1,
+      "Delay": 0.0,
+      "Thrust": 46.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "MaxG": 0,
+    "GuideType": "None",
+    "MaxRange": 3000,
+    "SeekerDelay": 0,
+    "SeekerFOV": 0,
+    "MaxTurnRate": 0,
+    "SpeedMinimum": 10
+  },
+  "Warhead": {
+    "ArmTime": 0.5,
+    "BlastRadius": 160.0,
+    "ImpactDamage": 30,
+    "ImpactPenetration": 1,
+    "SplashPenetration": 1,
+    "SplashDamage": 240,
+    "Force": 240.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 30.0,
+    "SelfDestruct": 3000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionGroundMedium",
+    "CraterSize": "Medium"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "Name": "GBU22",
+  "DisplayName": "GBU-22 Paveway III",
+  "Description": "Low drag 500lb laser-guided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/gbu20/gbu-22.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 327.4,
+  "Length": 3.53,
+  "Diameter": 0.280,
+  "Drag": 0.01,
+
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.5,
+    "MaxG": 16,
+    "MaxRange": 120400,
+    "EffectiveRange": 27500,
+    "SeekerDelay": 2.5,
+    "MaxTurnRate": 23,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 250,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 36000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.33,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

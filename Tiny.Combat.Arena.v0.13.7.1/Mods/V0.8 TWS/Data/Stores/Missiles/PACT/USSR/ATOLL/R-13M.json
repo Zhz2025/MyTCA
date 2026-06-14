@@ -1,0 +1,50 @@
+{
+    "Name": "R13M",
+    "DisplayName": "R-13M Advanced Atoll",
+    "Description": "Soviet derivative of reverse-engineered AIM-9G.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/atoll/r13m.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 93.6,
+    "Length": 3.05,
+    "Diameter": 0.127,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.7,
+      "Delay": 0.0,
+      "Thrust": 27.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 17,
+    "MaxRange": 15000,
+    "EffectiveRange": 1925,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 80,
+    "MaxTurnRate": 13,
+    "SpeedOptimal": 450,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 1.9
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 13.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 150,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0,
+    "SelfDestruct": 54
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

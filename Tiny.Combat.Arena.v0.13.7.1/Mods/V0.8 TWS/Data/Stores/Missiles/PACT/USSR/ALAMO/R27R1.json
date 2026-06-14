@@ -1,0 +1,51 @@
+{
+  "Name": "R27R1",
+  "DisplayName": "R-27R1",
+  "Description": "Improved seeker resistance and performance.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/alamo/r27r.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 252.4,
+  "Length": 4.0,
+  "Diameter": 0.23,
+  "Drag": 0.03,
+
+  "MotorStages": [
+    {
+      "Duration": 6.5,
+      "Delay": 0.00,
+      "Thrust": 25.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+	"Proportionality": 50,
+    "MaxG": 30,
+    "MaxRange": 52000,
+    "EffectiveRange": 65800,
+    "SeekerDelay": 0.55,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 300,
+    "CountermeasureRate": 0.65
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 250,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 8.0,
+    "SelfDestruct": 105
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

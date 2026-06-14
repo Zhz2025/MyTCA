@@ -1,0 +1,56 @@
+{
+    "Name": "RP2",
+    "DisplayName": "50.8mm RP-2",
+    "Description": "British 2-inch anti-personnel HEAT Rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/rp2.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 4.5,
+    "Length": 1.2,
+    "Diameter": 0.051,
+    "Drag": 0.01,
+    
+  "MotorStages": [
+    {
+      "Duration": 2.4,
+      "Delay": 0.0,
+      "Thrust": 3.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+
+  "Guidance": {
+      "GuideType": "None",
+      "MaxG": 55,
+      "MaxRange": 1600,
+      "SeekerDelay": 0.0,
+      "SeekerFOV": 0,
+      "MaxTurnRate": 0,
+      "SpeedMinimum": 10
+    },
+
+  "Warhead": {
+    "ArmTime": 0.5,
+    "BlastRadius": 3.0,
+    "ImpactDamage": 51,
+    "ImpactPenetration": 1,
+    "SplashPenetration": 0,
+    "SplashDamage": 30,
+    "Force": 5.4,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionGroundSmall",
+    "CraterSize": "Small"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.1,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

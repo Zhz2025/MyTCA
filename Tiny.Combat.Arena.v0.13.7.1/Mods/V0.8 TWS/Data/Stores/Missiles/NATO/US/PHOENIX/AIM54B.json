@@ -1,0 +1,62 @@
+{
+    "Name": "AIM54B", //54A with low-vis and Mk60 motor//
+    "DisplayName": "AIM-54A Mk60",
+    "Description": "Radar guided long range air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim54/aim54b/aim54b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 451.0,
+    "Length": 3.9,
+    "Diameter": 0.380,
+    "Drag": 0.065,
+	
+  "MotorStages": [
+    {
+      "Duration": 3,
+      "Delay": 0.5,
+      "Thrust": 48,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 17,
+      "Delay": 3.5,
+      "Thrust": 27.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 27.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Proportionality": 50,
+    "MaxG": 25,
+    "Responsiveness": 0.8,
+    "MaxRange": 180000,
+    "EffectiveRange": 150000,
+    "SeekerDelay": 1.6,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 250,
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 60.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 160
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  }
+}

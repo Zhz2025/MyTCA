@@ -1,0 +1,37 @@
+[
+  {
+    "Name": "PTB760",
+    "DisplayName": "PTB-760",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "200 gallon external fuel tank. Extends range at the cost of increased drag and weight."
+  },
+  {
+    "Name": "PTB800",
+    "DisplayName": "PTB-800",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "211 gallon external fuel tank. Extends range at the cost of increased drag and weight."
+  },
+  {
+    "Name": "PTB1150",
+    "DisplayName": "PTB-1150",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "303 gallon external fuel tank. Extends range at the cost of increased drag and weight."
+  },
+  {
+    "Name": "PTB1500",
+    "DisplayName": "PTB-1500",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "396 gallon external fuel tank. Extends range at the cost of increased drag and weight."
+  },
+  {
+    "Name": "PTB3000",
+    "DisplayName": "PTB-3000",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "792 gallon external fuel tank. Extends range at the cost of increased drag and weight."
+  }
+]

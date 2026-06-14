@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "AIM2000",
+    "DisplayName": "IRIS-T",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "German/Italian short-range IR AAM with CCD IIR seeker and thrust vectoring. Extraordinarily high maneuvering abilities and good range.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\n"
+  },
+  {
+    "Name": "MAA1",
+    "DisplayName": "MAA-1 Piranha",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Brazilian IR AAM with short range, but very high agility for the time.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\n"
+  },
+  {
+    "Name": "MAA1A",
+    "DisplayName": "MAA-1A Piranha",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Brazilian IR AAM with short range, but very high agility for the time.\nAdded countermeasure rejection abilities and improved agility make this a lethal weapon in an aerial knife fight.",
+    "Tactics": "High performance IR AAMs have advanced capabilities to where countermeasures and maneuvers are ineffective at short range. Gain distance to prevent being shot down by one of these.\n\n"
+  }
+]

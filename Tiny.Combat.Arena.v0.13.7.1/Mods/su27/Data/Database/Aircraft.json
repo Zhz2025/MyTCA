@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Su27",
+    "DisplayName": "Su-27",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "A twin engine \"supermaneuverable\" multirole fighter designed in response to US fourth-generation fighters. Special \"SK\" and \"UBK\" export variants were also developed and exported to soviet allies.\n\nEquipped with the a pulse doppler radar and IRST system, it is able to make full use of the R-27 ER and ET missiles with impressive range.",
+    "Tactics": "The Su-27 has an excellent turn rate and overall remarkable agility for its size (at lower altitudes), making it an excellent dogfighter. It's primary role as a long range interceptor gives it good range and BVR capabilities, though it's size and heft means it can still be outperformed by many lighter fighters. It's stealth capabilities are also quite good thanks to the IRST and R-27ET combo."
+  }
+]

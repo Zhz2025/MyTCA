@@ -1,0 +1,146 @@
+[
+  {
+    "Name": "AIM7C",
+    "DisplayName": "AIM-7C",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing short-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nDue to its short burning motor and short range seeker, the \"C\" is very difficult to use beyond visual ranges, and due to the guidance delay it proves difficult to use in a dogfight as well."
+  },
+  {
+    "Name": "AIM7D",
+    "DisplayName": "AIM-7D",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing short-medium-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe airframe has had significant improvements from the \"C\" model, including a novel liquid-fuel motor. Due to its short burning motor, the \"D\" is difficult to use beyond visual ranges, and due to the guidance delay it remains difficult to use in a dogfight as well."
+  },
+  {
+    "Name": "AIM7E",
+    "DisplayName": "AIM-7E",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"E\" variant is another big step up from its earlier counterparts, by having a powerful yet short burning solid rocket motor, and a new evolution in radar technologies allows for engagement at even longer ranges than before. Due to the guidance delay it proves difficult to use in a dogfight as well."
+  },
+  {
+    "Name": "AIM7E2",
+    "DisplayName": "AIM-7E-2",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"E-2\" variant is an iterative improvement unlike its previous incarnations, and improves only the guidance delay and some other minor improvements to the electronics. Because of this, the \"E-2\" is defined as a \"Dogfight\" model."
+  },
+  {
+    "Name": "AIM7E4",
+    "DisplayName": "AIM-7E-4",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"E-4\" model is a Sparrow improvement to take advantage of the powerful radar set of the F-14's AWG-9. It should be noted that while technical compatibility exists between this missile and other platforms, only the AWG-9 can make use of this model's guidance improvements."
+  },
+  {
+    "Name": "AIM7E6",
+    "DisplayName": "AIM-7E-6",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"E-6\" is the ultimate E variant and therefore the final short-burning Sparrow, designed for widespread use in emerging 4th generation fighter aircraft."
+  },
+  {
+    "Name": "AIM7F",
+    "DisplayName": "AIM-7F",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-range AAM. Dramatically more performance than its predecessors.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"F\" variant is another evolutionary leap from its earlier counterparts, with a new boost-sustain motor for effective long range engagements, while keeping good agility in a close quarters battle. The seeker leaves some to be desired in countermeasure resistance and effectiveness against smaller targets, however."
+  },
+  {
+    "Name": "AIM7M",
+    "DisplayName": "AIM-7M",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"M\" variant is an iteration of the \"F\" model, with a mildly improved airframe, but includes a completely new inverse-monopulse seeker to improve countermeasure resistance and low RCS target tracking at range."
+  },
+  {
+    "Name": "AIM7MH",
+    "DisplayName": "AIM-7MH",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-long-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"MH\" variant is an iteration of the \"F\" model, and includes support of modern digital fire control libraries, and a new lofting guidance algorithm for significantly increased kinematic potential."
+  },
+  {
+    "Name": "AIM7P",
+    "DisplayName": "AIM-7P",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-long-range AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"P\" is the last widespread service iteration of the Sparrow, and includes support of modern digital fire control libraries, and a new lofting guidance algorithm for significantly increased kinematic potential."
+  },
+  {
+    "Name": "AIM7R",
+    "DisplayName": "AIM-7R",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Semi-active radar-homing medium-long-range AAM. Target validation IR seeker included.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"R\" is a development of the \"P\", but with an infrared validation imager to distinguish countermeasures from a target. In a pinch, it can be used as a backup seeker in case your radar fails. Used in very limited adoption at the end if 1991."
+  },
+  {
+    "Name": "AIM7Q",
+    "DisplayName": "AIM-7Q",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Experimental hybrid IR and SARH seeker technology on a modern clipped fin tail control platform.",
+    "Tactics": "Utilizing a modern CCD IR seeker, this missile is a Sparrow in name only, and has performance comparable of modern and next-generation air to air missiles. Fire and forget, alongside very good countermeasure rejection."
+  },
+  {
+    "Name": "Rb71",
+    "DisplayName": "Robot Rb71",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Swedish produced license built Skyflash 3000. Sparrow derived.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nUnlike other Robot license-built missiles, the Rb71 has no documented changes or improvements from the Skyflash 3000, aside from the fire control switchology communication."
+  },
+  {
+    "Name": "Aspide1",
+    "DisplayName": "Aspide Mk.1",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Italian semi-active radar-homing medium-range AAM. Sparrow derived.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"Mk.1\" is an Italian-made improvement to the US AIM-7E-2, with an inverse monopulse seeker and a better motor."
+  },
+  {
+    "Name": "Aspide1A",
+    "DisplayName": "Aspide Mk.1A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Italian semi-active radar-homing medium-range SAM. Sparrow derived.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"Mk.1A\" is a dedicated anti-aircraft missile that includes a completely rebuilt electronics section from the Sparrow, and a clipped fin arrangement to fit inside of surface launchers. Retains aircraft compatibility."
+  },
+  {
+    "Name": "Aspide2",
+    "DisplayName": "Aspide Mk.2 IDRA",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Italian active radar-homing medium-range AAM. Sparrow derived.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe \"Mk.2\" is a prototype Aspide upgrade that includes an active radar seeker. Includes lofting guidance. Retains aircraft compatibility."
+  },
+  {
+    "Name": "Aspide2A",
+    "DisplayName": "Aspide Mk.2A IDRA",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Italian active radar-homing long-range SAM. Probably Sparrow derived.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe \"Mk.2A\" is an experimental model that places a second Aspide motor behind the normal one, turning a medium-weight anti-aircraft missile into a heavy long-range monster. Believe it or not, it retains aircraft compatibility, hough i fail to imagine what aircraft the Italian air forces have that would carry something like this..."
+  },
+  {
+    "Name": "Aspide2000",
+    "DisplayName": "Aspide 2000",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Italian semi-active radar-homing long-range SAM. Probably, maybe, hypothetically Sparrow derived. I think. No promises.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe \"2000\" version is a SAM with a larger diameter motor for extended range, alongside a sustainer motor. No ARH seeker but the SARH seeker has been upgraded with digital software and clutter rejection. Very modern SARH missile."
+  }
+]

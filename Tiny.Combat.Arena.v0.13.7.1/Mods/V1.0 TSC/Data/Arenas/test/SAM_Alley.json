@@ -1,0 +1,157 @@
+{
+  "Name": "SAM_Alley",
+  "Map": "ActionIsland2",
+  "Description": "Demonstration mission to showcase new TSC vehicles and for practicing countering AA.\n\nTry keeping low and using standoff weapons to take care of these SAMs, and remember to be wary of the enemy aircraft!",
+  "Thumbnail": "MapThumbnails/C01/T01",
+  "StartTimeHours": 11.0,
+  "TimePasses": true,
+
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": ["USA"],
+  "CoalitionsRed": ["USSR"],
+
+  "InitialCamPosition": [-4481, 10, -805],
+
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "Clean",
+  "PilotsAvailable": 8,
+
+  "Objectives": [
+    {"Name": "DisableShou", "DisplayName": "Disable Shou Airbase", "Unit": "_Player", "Goal": "Disable", "Target": "Toramaru", "StarsAwarded": 2, "IsPrimary": true},
+    {"Name": "CaptureShou", "DisplayName": "Capture Shou Airbase", "Unit": "_Player", "Goal": "Capture", "Target": "Toramaru", "StarsAwarded": 1, "IsPrimary": true},
+  ],
+
+  "UseTickets": true,
+  "TicketsBlue": 30000,
+  "TicketsRed": 30000,
+
+  "Homebase": "Byakuren",
+  "StrategicTargets": [
+    {
+      "MapName": "Nazrin",
+      "DisplayName": "Nazrin Army Airfield",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 500,
+      "MaxSupply": 500,
+      "Airfield": {
+        "DefensiveFlights": [
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 4, "Loadout": "Dogfight", "Skill": "Average", "Mission": "CombatAirPatrol"},
+          {"Faction": "USA", "Aircraft": "F4E", "Count": 4, "Loadout": "Air Superiority", "Skill": "Veteran", "Mission": "CombatAirPatrol"}
+        ]
+      },
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "M48Chap", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 3, "BuildTime": 20, "Cost": 20},
+        {"Name": "", "Faction": "USA", "VehicleType": "M163", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 3, "BuildTime": 15, "Cost": 10},
+        {"Name": "", "Faction": "USA", "VehicleType": "M247", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 1, "BuildTime": 35, "Cost": 30},
+        {"Name": "", "Faction": "USA", "VehicleType": "M2", "Mission": "Defend", "GroupSize": 4, "GroupCount": 2, "BuildTime": 23, "Cost": 10},
+        {"Name": "", "Faction": "USA", "VehicleType": "M1IP", "Mission": "Defend", "GroupSize": 4, "GroupCount": 3, "BuildTime": 27, "Cost": 10},
+        {"Name": "", "Faction": "USA", "VehicleType": "M1A1", "Mission": "Attack", "GroupSize": 4, "GroupCount": 4, "BuildTime": 80, "Cost": 15},
+        {"Name": "", "Faction": "USA", "VehicleType": "M247", "Mission": "Attack", "GroupSize": 1, "GroupCount": 2, "BuildTime": 86, "Cost": 10},
+        {"Name": "", "Faction": "USA", "VehicleType": "M2", "Mission": "Capture", "GroupSize": 3, "GroupCount": 2, "BuildTime": 82, "Cost": 10},
+        {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Capture", "GroupSize": 4, "GroupCount": 3, "BuildTime": 85, "Cost": 10}
+      ],
+      "Links": [
+        "Byakuren",
+        "Toramaru",
+        "Nazrin"
+      ]
+    },
+    {
+      "MapName": "Byakuren",
+      "DisplayName": "Sand Island Airfield",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 100,
+      "MaxSupply": 100,
+      "Groups": [
+      ],
+      "Airfield": {
+        "MapName": "SandIslandBase",
+        "DefensiveFlights": [
+          {"Faction": "USA", "Aircraft": "F4E", "Count": 4, "Loadout": "Air Superiority", "Skill": "Veteran", "Mission": "CombatAirPatrol"},
+          {"Faction": "USA", "Aircraft": "AV8B", "Count": 4, "Loadout": "Strike", "Skill": "Average", "Mission": "CombatAirPatrol"}
+        ]
+      },
+      "Links": [
+        "Nazrin"
+      ]
+    },
+    {
+      "MapName": "Ichirin",
+      "DisplayName": "Ichirin Army Garrison",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 600,
+      "MaxSupply": 600,
+      "IsInvincible": false,
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "Mk4A", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 1, "BuildTime": 20, "Cost": 15},
+        {"Name": "", "Faction": "USA", "VehicleType": "M247", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 3, "BuildTime": 15, "Cost": 10},
+        {"Name": "", "Faction": "USA", "VehicleType": "M727", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 1, "BuildTime": 30, "Cost": 30},
+        {"Name": "", "Faction": "USA", "VehicleType": "M60A3", "Mission": "Defend", "GroupSize": 4, "GroupCount": 3, "BuildTime": 23, "Cost": 10},
+        {"Name": "", "Faction": "USA", "VehicleType": "M60A3", "Mission": "Defend", "GroupSize": 4, "GroupCount": 5, "BuildTime": 300, "Cost": 10},
+        {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Defend", "GroupSize": 4, "GroupCount": 5, "BuildTime": 310, "Cost": 10},
+        {"Name": "", "Faction": "USA", "VehicleType": "M150", "Mission": "Defend", "GroupSize": 1, "GroupCount": 3, "BuildTime": 310, "Cost": 10}
+      ],
+      "Airfield": { },
+      "Links": [
+        "Toramaru",
+        "Nazrin"
+      ]
+    },
+    {
+      "MapName": "Toramaru",
+      "DisplayName": "Shou Airbase",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 900,
+      "MaxSupply": 900,
+      "Groups": [
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-2E", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 1, "BuildTime": 30, "Cost": 30},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-5B1", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 1, "BuildTime": 50, "Cost": 30},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-8B", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 2, "BuildTime": 30, "Cost": 20},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-6A", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 3, "BuildTime": 20, "Cost": 20},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ShilkaM3", "Mission": "DefendAA", "GroupSize": 1, "GroupCount": 6, "BuildTime": 15, "Cost": 20},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ZSU57", "Mission": "DefendAA", "GroupSize": 3, "GroupCount": 2, "BuildTime": 10, "Cost": 20},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T72AV", "Mission": "Defend", "GroupSize": 6, "GroupCount": 3, "BuildTime": 15, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BTR70_SA14", "Mission": "Attack", "GroupSize": 2, "GroupCount": 1, "BuildTime": 25, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BMP2", "Mission": "Attack", "GroupSize": 4, "GroupCount": 3, "BuildTime": 20, "Cost": 15},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T64B", "Mission": "Attack", "GroupSize": 6, "GroupCount": 3, "BuildTime": 10, "Cost": 15},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BMP2", "Mission": "Capture", "GroupSize": 6, "GroupCount": 3, "BuildTime": 14, "Cost": 15},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BMP1P", "Mission": "Defend", "GroupSize": 6, "GroupCount": 3, "BuildTime": 12, "Cost": 15},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BTR70_SA14", "Mission": "Attack", "GroupSize": 2, "GroupCount": 1, "BuildTime": 25, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ShilkaM3", "Mission": "Attack", "GroupSize": 1, "GroupCount": 6, "BuildTime": 23, "Cost": 20},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ZSU57", "Mission": "Attack", "GroupSize": 3, "GroupCount": 2, "BuildTime": 30, "Cost": 20},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BTR70_SA14", "Mission": "Attack", "GroupSize": 2, "GroupCount": 1, "BuildTime": 25, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA9", "Mission": "Attack", "GroupSize": 1, "GroupCount": 2, "BuildTime": 28, "Cost": 10},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BDRM2", "Mission": "Attack", "GroupSize": 4, "GroupCount": 3, "BuildTime": 10, "Cost": 5},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T64A", "Mission": "Attack", "GroupSize": 4, "GroupCount": 3, "BuildTime": 320, "Cost": 15},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T72A", "Mission": "Attack", "GroupSize": 6, "GroupCount": 3, "BuildTime": 310, "Cost": 15},
+        {"Name": "", "Faction": "USSR", "VehicleType": "SA-19", "Mission": "Attack", "GroupSize": 1, "GroupCount": 2, "BuildTime": 312, "Cost": 15},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BMP1", "Mission": "Capture", "GroupSize": 6, "GroupCount": 3, "BuildTime": 312, "Cost": 15},
+        {"Name": "", "Faction": "USSR", "VehicleType": "BDRM2", "Mission": "Attack", "GroupSize": 2, "GroupCount": 3, "BuildTime": 290, "Cost": 15},
+      ],
+      "Airfield": {
+        "MapName": "ToramaruAirfield",
+        "DefensiveFlights": [
+          {"Faction": "USSR", "Aircraft": "Mig23MLA", "Count": 4, "Loadout": "Air Superiority", "Skill": "Rookie"},
+          {"Faction": "USSR", "Aircraft": "Mig23MLA", "Count": 4, "Loadout": "Air Superiority", "Skill": "Rookie"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 4, "Loadout": "Air Superiority", "Skill": "Average"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 4, "Loadout": "Strike", "Skill": "Average"}
+        ]
+      },
+      "Links": [
+        "Nazrin",
+        "Ichirin"
+      ]
+    }
+  ]
+}

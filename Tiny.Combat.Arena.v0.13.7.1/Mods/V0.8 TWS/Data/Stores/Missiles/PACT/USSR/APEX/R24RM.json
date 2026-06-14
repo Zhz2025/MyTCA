@@ -1,0 +1,55 @@
+{
+    "Name": "R24RM",
+    "DisplayName": "R-24RM",
+    "Description": "Radar guided air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/apex/r24r.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 235 ],
+    "Mass": 244.5,
+    "Length": 4.48,
+    "Diameter": 0.223,
+    "Drag": 0.04,
+	
+  "MotorStages": [
+    {
+      "Duration": 6.5,
+      "Delay": 0.0,
+      "Thrust": 35.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+	"Proportionality": 50,
+    "Navigation": "Loft",
+    "LoftAngleMax": 1.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 5.0001,
+    "MaxG": 24,
+    "MaxRange": 54250,
+    "EffectiveRange": 43250,
+    "SeekerDelay": 1.2,
+    "SeekerFOV": 108,
+    "MaxTurnRate": 35,
+    "SpeedOptimal": 400,
+    "SpeedMinimum": 150,
+    "CountermeasureRate": 0.67
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 265,
+    "Force": 4500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 10,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

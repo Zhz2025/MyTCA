@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "FAB120_100",
+    "DisplayName": "OFAB-100-120",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "100 Kilogram general purpose medium-drag bomb. Short length facilitates more stowage internally and externally.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "FAB500_54",
+    "DisplayName": "FAB-500 M54",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "500 kilogram general purpose medium-drag bomb. Short length facilitates more stowage internally and externally.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "FAB250_62",
+    "DisplayName": "FAB-250 M62",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "250 kilogram general purpose low-drag bomb.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "FAB500_62",
+    "DisplayName": "FAB-500 M62",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "500 kilogram general purpose low-drag bomb.",
+    "Tactics": "Unguided bombs are well suited to taking out structures due their high impact damage."
+  },
+  {
+    "Name": "KAB500L",
+    "DisplayName": "KAB-500L",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "500 kilogram laser-guided bomb.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy."
+  },
+  {
+    "Name": "KAB500Kr",
+    "DisplayName": "KAB-500Kr",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "500 kilogram EO-guided bomb.",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "AIM260Aalt",
+    "DisplayName": "AIM-260A JATM",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": 0.45,
+    "Description": "AMRAAM size ARH AAM to have vastly improved performance over the AMRAAM in the same form factor.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time."
+  },
+  {
+    "Name": "AIM160alt",
+    "DisplayName": "AIM-160 Peregrine",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": 0.4,
+    "Description": "Lightweight compact ARH AAM to have similar performance to an early AMRAAM in half the form factor.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time."
+  }
+]

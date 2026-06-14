@@ -1,0 +1,117 @@
+{
+  "Name": "Su-47",
+  "AmmoBelts": [
+    {
+      "Name": "Mixed Tracer",
+      "Ammo": ["30mm CWP AP-T", "30mm CWP HE-T"]
+    },
+    {
+      "Name": "Mixed Stealth",
+      "Ammo": ["30mm CWP AP", "30mm CWP HE"]
+    },
+    {
+      "Name": "Armor Piercing Tracer",
+      "Ammo" : ["30mm CWP AP-T"]
+    },
+    {
+      "Name": "High Explosive Tracer",
+      "Ammo": ["30mm CWP HE-T"]
+    },
+    {
+      "Name": "Stealth Armor Piercing",
+      "Ammo" : ["30mm CWP AP"]
+    },
+    {
+      "Name": "Stealth High Explosive",
+      "Ammo": ["30mm CWP HE"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "R73A",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4"
+      }
+    },
+    {
+      "Store": "R74M2",
+      "MaxCountPerStation": {
+        "1": 3,
+        "6": 3
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R60Launcher",
+        "6": "Launchers/R60Launcher2"
+      }
+    },
+    {
+      "Store": "R77",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4"
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.8,
+      "Stores": []
+    },
+    {
+      "Name": "Dog fight",
+      "NormalizedFuel": 0.65,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R74M2",
+          "Count": 2
+        },
+        {
+          "Station": 2, 
+          "Name": "R77",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R77",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "R74M2",
+          "Count": 2
+        }
+      ]
+    },
+    {
+      "Name": "Full Radar Missiles",
+      "NormalizedFuel": 0.65,
+      "Stores": [
+        {
+          "Station": 1, 
+          "Name": "R77",
+          "Count": 1
+        },
+        {
+          "Station": 2, 
+          "Name": "R77",
+          "Count": 1
+        },
+        {
+          "Station": 3, 
+          "Name": "R77",
+          "Count": 1
+        },
+        {
+          "Station": 4, 
+          "Name": "R77",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

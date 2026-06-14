@@ -1,0 +1,140 @@
+{
+  "Name": "T62Mod62",//actually the Obr.1974 variant lol//
+  "ModelPath": "assets/tsc/vehicles/pact/t62.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 330,
+  "Armor": 9,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "Armor",
+  "IsStatic": false,
+  "IsImportant": false,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radiation": 0,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 2.6,
+    "Width": 3.31,
+    "Length": 6.33
+  },
+  "Movement": {
+    "MaxSpeed": 14,
+    "Acceleration": 7,
+    "TurnRate": 60
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Weapon": "U5TS",
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "turret",
+        "TurretElevation": "gun",
+        "Barrels": [
+          {"Barrel": "barrel", "FirePoint": "fire"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 30,
+        "Elevation": 30,
+        "Depression": 5,
+        "TraverseSpeed": 30,
+        "IsTraverseLimited": false,
+        "LeftLimit": 120,
+        "RightLimit": 120
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 3,
+        "MaxRange": 2800,
+        "PriorityType": "Armor",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 4
+      },
+      "Error": {
+        "Leading": 0
+      },
+      "Recoil": {
+        "Distance": 0.25,
+        "Recovery": 1
+      }
+    },
+    {
+      "Weapon": "KPVT",
+      "Model": {
+        "TurretParent": "turret",
+        "TurretAzimuth": "MGturret",
+        "TurretElevation": "KPVT",
+        "Barrels": [
+          {"Barrel": "KPVT", "FirePoint": "fireMG"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 90,
+        "Elevation": 60,
+        "Depression": 10,
+        "TraverseSpeed": 90,
+        "IsTraverseLimited": false,
+        "LeftLimit": 120,
+        "RightLimit": 120
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 3,
+        "MaxRange": 1700,
+        "PriorityType": "Vehicle",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 2,
+        "BurstLength": 8,
+        "BurstDelay": 2.5
+      },
+      "Error": {
+        "Leading": 50,
+        "EffectiveRange": 150,
+        "FalloffRange": 450,
+        "FalloffError": 50,
+        "OffsetSpeed": 0.3
+      },
+      "Recoil": { }
+    }
+  ]
+}

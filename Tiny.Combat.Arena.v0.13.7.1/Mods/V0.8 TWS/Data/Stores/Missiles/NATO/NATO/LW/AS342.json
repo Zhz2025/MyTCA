@@ -1,0 +1,61 @@
+{
+    "Name": "AS342",
+    "DisplayName": "AS.34 Kormoran 2",
+    "Description": "Radar guided medium range air to ship missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/as34/as34b.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 645.0,
+    "Length": 4.5,
+    "Diameter": 0.344,
+    "Drag": 0.05,
+	
+  "MotorStages": [
+    {
+      "Duration": 1,
+      "Delay": 0.0,
+      "Thrust": 168.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 105,
+      "Delay": 0.0,
+      "Thrust": 2.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 8.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 10.0,
+    "MaxG": 9,
+    "MaxRange": 58000,
+    "EffectiveRange": 47500,
+    "SeekerDelay": 2.0,
+    "SeekerFOV": 45,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+  },
+  "Warhead": {
+    "ArmTime": 5.0,
+    "BlastRadius": 60.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 25,
+	"SplashPenetration": 6,
+    "SplashDamage": 130,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 160
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  }
+}

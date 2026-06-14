@@ -1,0 +1,50 @@
+{
+    "Name": "Rb27",
+    "DisplayName": "Rb 27",
+    "Description": "Medium range SARH guided missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim4/rb27.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 94.5,
+    "Length": 2.14,
+    "Diameter": 0.279,
+    "Drag": 0.035,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.61,
+      "Delay": 0.0,
+      "Thrust": 25.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 28,
+    "MaxRange": 25600,
+    "EffectiveRange": 16500,
+    "SeekerDelay": 0.61,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 16,
+    "SpeedOptimal": 400,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 0.75
+  },
+  "Warhead": {
+    "ArmTime": 1.5,
+    "BlastRadius": 45.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 190,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 15.0,
+    "SelfDestruct": 20
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

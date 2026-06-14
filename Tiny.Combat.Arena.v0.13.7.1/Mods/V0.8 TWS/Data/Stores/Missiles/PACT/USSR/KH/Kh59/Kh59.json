@@ -1,0 +1,76 @@
+{
+  "Name": "X59",
+  "DisplayName": "Kh-59",
+  "Description": "Large standoff rocket-powered cruise missile.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/kh/kh59.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 235, 235, 231 ],
+  "Mass": 790.6,
+  "Length": 5.3,
+  "Diameter": 0.4,
+  "Drag": 0.07,
+
+  "MotorStages": [
+    {
+      "Duration": 2.5,
+      "Delay": 0.00,
+      "Thrust": 40.0,
+      "Discard": "Booster",
+      "FXParent": "Motor3",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 165,
+      "Delay": 2.50,
+      "Thrust": 1.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 165,
+      "Delay": 2.50,
+      "Thrust": 1.0,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 3.0,
+    "LoftMinTTI": 1.0,
+    "LoftMaxTTI": 1.01,
+    "MaxG": 8,
+    "MaxRange": 70000,
+    "EffectiveRange": 68500,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 5.0
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 55.0,
+    "ImpactDamage": 970,
+    "ImpactPenetration": 36,
+    "SplashDamage": 260,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 300
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 1,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

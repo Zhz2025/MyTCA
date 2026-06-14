@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Mig31",
+    "DisplayName": "Mig-31",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "Sadly this is currently more of a plane for target practice than anything in its current state, sorry for those that got excited to fly it.",
+    "Tactics": "It works just not as well as the others."
+  }
+]

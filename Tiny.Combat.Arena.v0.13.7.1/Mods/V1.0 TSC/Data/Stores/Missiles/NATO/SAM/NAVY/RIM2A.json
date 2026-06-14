@@ -1,0 +1,64 @@
+{
+    "Name": "RIM2A",
+    "DisplayName": "RIM-2A Terrier",
+    "Description": "Large, but advanced naval SAM to be used with USN missile cruisers.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/rim2a.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 1380.0,
+    "Length": 8.0,
+    "Diameter": 0.35,
+    "Drag": 0.12,
+	
+  "MotorStages": [
+    {
+      "Duration": 5.1,
+      "Delay": 0.0,
+      "Thrust": 198.5, //Hercules Mk1 is literally just a black powder canister lol//
+      "Discard": "Booster",
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 7.5,
+      "Delay": 6.2,
+      "Thrust": 35.1, //upper stage (unnamed motor...?) has a weird delay from early stage sep issues in development//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 1.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Prediction": 0.2,
+    "Responsiveness": 0.7,
+    "MaxG": 16,
+    "MaxRange": 19000,
+    "EffectiveRange": 30000,
+    "SeekerDelay": 1.0,
+    "SeekerFOV": 75,
+    "MaxTurnRate": 8,
+    "SpeedOptimal": 800,
+    "SpeedMinimum": 400,
+    "CountermeasureResistance": 1.2
+  },
+  "Warhead": {
+    "ArmTime": 5.2,
+    "BlastRadius": 75,
+    "ImpactDamage": 0,
+    "SplashDamage": 280,
+    "Force": 5000.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 25,
+    "SelfDestruct": 30
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "Name": "KAB500L",
+  "DisplayName": "KAB-500L",
+  "Description": "Low drag 500kg laser-guided explosive bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/bombs/fab/kab500l.fbx",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 524.2,
+  "Length": 3.05,
+  "Diameter": 0.40,
+  "Drag": 0.02,
+
+  "Guidance": {
+    "GuideType": "Laser",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20,
+    "LoftMinTTI": 7.5,
+    "LoftMaxTTI": 15.0,
+    "Prediction": 0.8,
+    "MaxG": 6,
+    "MaxRange": 50000,
+    "EffectiveRange": 14500,
+    "SeekerDelay": 2.5,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 7,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100,
+    "CountermeasureRate": 5.0
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 100.0,
+    "ImpactDamage": 1000,
+	"ImpactPenetration": 80,
+	"SplashPenetration": 6,
+    "SplashDamage": 500,
+    "Force": 8000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 60,
+    "SelfDestruct": 6000
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+    "CraterSize": "Large"
+  }
+}

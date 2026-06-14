@@ -1,0 +1,58 @@
+{
+  "Name": "R27ET",
+  "DisplayName": "R-27ET",
+  "Description": "Highly maneuverable IR guided air to air missile designed for dogfighting",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/alamo/r27et.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 343.6,
+  "Length": 4.5,
+  "Diameter": 0.26,
+  "Drag": 0.041,
+
+  "MotorStages": [
+    {
+      "Duration": 2.5,
+      "Delay": 0.00,
+      "Thrust": 56.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 5.5,
+      "Delay": 2.50,
+      "Thrust": 34.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 35,
+    "Responsiveness": 0.7, //It's a lighter telephone pole.//
+    "MaxRange": 72000,
+    "EffectiveRange": 14350, //UNCHANGED FROM R-27T AS THERE LIES NO EVIDENCE THAT THE UPGRADED SEEKER IS IN USE WITH RUSSIAN AIR FORCES//
+    "SeekerDelay": 0.85,
+    "SeekerFOV": 90,
+    "MaxTurnRate": 60,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 300,
+    "CountermeasureRate": 0.9
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 250,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 8.0,
+    "SelfDestruct": 105
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

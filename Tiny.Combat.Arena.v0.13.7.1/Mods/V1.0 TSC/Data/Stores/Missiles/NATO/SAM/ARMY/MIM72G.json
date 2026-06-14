@@ -1,0 +1,62 @@
+{
+  "Name": "MIM72G",
+  "DisplayName": "MIM-72G",
+  "Description": "IR guided air to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/mim72g.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchMedium",
+  "DotColors": [ 120, 132, 140 ],
+  "Mass": 89.4,
+  "Length": 2.85,
+  "Diameter": 0.127,
+  "Drag": 0.03,
+
+  "MotorStages": [
+    {
+      "Duration": 5.8,
+      "Delay": 0.0,
+      "Thrust": 12.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 0.6,
+      "Delay": 0.0,
+      "Thrust": 0.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Navigation": "Loft",
+    "LoftAngleMax": 18.0,
+    "LoftMinTTI": 50.0,
+    "LoftMaxTTI": 50.001,
+    "Proportionality": 50,
+    "MaxG": 26,
+    "MaxRange": 14000,
+    "EffectiveRange": 8350,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 80,
+    "MaxTurnRate": 30,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 0.6
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 11.75,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

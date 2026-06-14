@@ -1,0 +1,164 @@
+[
+  {
+    "Name": "M2",
+    "Bullet": "12.7 M2",
+    "MuzzleFlash": "Effects/MuzzleFlash/MGMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.1,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 900,
+      "Deviation": 0.15,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/M2",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.0,
+      "IsContinuous": true,
+      "MinRange": 5,
+      "MaxRange": 25
+    }
+  },
+  {
+    "Name": "M240",
+    "Bullet": "7.62 M80",
+    "MuzzleFlash": "Effects/MuzzleFlash/MGMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.07,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 850,
+      "Deviation": 0.15,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/M2",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.0,
+      "IsContinuous": true,
+      "MinRange": 1,
+      "MaxRange": 5
+    }
+  },
+  {
+    "Name": "M242",
+    "Bullet": "25mm M791",
+    "MuzzleFlash": "Effects/MuzzleFlash/ShilkaMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 900,
+    "Gun":
+    {
+      "FireDelay": 0.3,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1345,
+      "Deviation": 0.08,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/KPVT",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.0,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 35
+    }
+  },
+  {
+    "Name": "M242_ADATS",
+    "Bullet": "25mm M791",
+    "MuzzleFlash": "Effects/MuzzleFlash/ShilkaMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 900,
+    "Gun":
+    {
+      "FireDelay": 0.12,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1345,
+      "Deviation": 0.08,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/KPVT",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.0,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 35
+    }
+  },
+  {
+    "Name": "KPVT",
+    "Bullet": "14.5 KPVT",
+    "MuzzleFlash": "Effects/MuzzleFlash/MGMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.10,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1005,
+      "Deviation": 0.15,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/KPVT",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.0,
+      "IsContinuous": true,
+      "MinRange": 5,
+      "MaxRange": 25
+    }
+  },
+  {
+    "Name": "2A42",
+    "Bullet": "30mm 3UBR6",
+    "MuzzleFlash": "Effects/MuzzleFlash/ShilkaMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 900,
+    "Gun":
+    {
+      "FireDelay": 0.109,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 970,
+      "Deviation": 0.10,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/KPVT",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.1,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 35
+    }
+  }
+]

@@ -1,0 +1,54 @@
+{
+    "Name": "Aspide2",
+    "DisplayName": "Aspide Mk.2",
+    "Description": "Italian Aspide variant with further enhanced performance and an active radar seeker.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aspide/aspide2.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 201.4,
+    "Length": 3.6,
+    "Diameter": 0.200,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 5.1,
+      "Delay": 0.0,
+      "Thrust": 30.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 25.0,
+    "LoftMinTTI": 15.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 40,
+    "MaxRange": 100000,
+    "EffectiveRange": 140000,
+    "SeekerDelay": 0.70,
+    "SeekerFOV": 110,
+    "MaxTurnRate": 60,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 210,
+    "CountermeasureRate": 0.38
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 130
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

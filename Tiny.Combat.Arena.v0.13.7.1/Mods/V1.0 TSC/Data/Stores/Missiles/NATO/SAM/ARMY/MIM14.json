@@ -1,0 +1,86 @@
+{
+  "Name": "MIM14",
+  "DisplayName": "MIM-14 Nike Hercules",
+  "Description": "Very large SAM system to down high-flying aircraft and missiles.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/mim14.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 234, 234, 234 ],
+  "Mass": 4850.0,
+  "Length": 11.9,
+  "Diameter": 0.8,
+  "Drag": 0.1,
+
+  "MotorStages": [
+    {
+      "Duration": 3.4,
+      "Delay": 0.0,
+      "Thrust": 193.01,
+      "Discard": "Booster",
+      "FXParent": "MotorB1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 3.4,
+      "Delay": 0.0,
+      "Thrust": 193.01,
+      "FXParent": "MotorB2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 3.4,
+      "Delay": 0.0,
+      "Thrust": 193.01,
+      "FXParent": "MotorB3",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 3.4,
+      "Delay": 0.0,
+      "Thrust": 193.01,
+      "FXParent": "MotorB4",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 29.1,
+      "Delay": 3.4,
+      "Thrust": 60.0,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance":
+  {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 18.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Prediction": 0.7,
+    "Responsiveness": 0.5,
+    "MaxG": 12,
+    "MaxRange": 180000,
+    "EffectiveRange": 180000,
+    "SeekerFOV": 190,
+    "SeekerDelay": 0.0,
+    "MaxTurnRate": 16,
+    "SpeedOptimal": 1200,
+    "SpeedMinimum": 300,
+    "CountermeasureRate": 0.9
+  },
+  "Warhead": {
+    "ArmTime": 5.0,
+    "BlastRadius": 250,
+    "ImpactDamage": 500,
+    "SplashDamage": 350,
+    "Force": 5000.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 15,
+    "SelfDestruct": 720
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

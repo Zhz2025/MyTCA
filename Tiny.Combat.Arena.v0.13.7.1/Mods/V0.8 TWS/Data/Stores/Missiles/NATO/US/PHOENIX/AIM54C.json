@@ -1,0 +1,63 @@
+{
+    "Name": "AIM54C", //with smokeless improved Mk60 from 1995//
+    "DisplayName": "AIM-54C ECCM/Sealed",
+    "Description": "Radar guided long range air to air missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim54/aim54c/aim54c.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 461.0,
+    "Length": 4.0,
+    "Diameter": 0.380,
+    "Drag": 0.07,
+	
+  "MotorStages": [
+    {
+      "Duration": 4,
+      "Delay": 0.5,
+      "Thrust": 44.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 20,
+      "Delay": 4.5,
+      "Thrust": 23.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 30.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Proportionality": 50,
+    "MaxG": 25,
+    "Responsiveness": 0.8, //Less of a telephone pole.//
+    "MaxRange": 250000,
+    "EffectiveRange": 250000,
+    "SeekerDelay": 1.6,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 250,
+    "CountermeasureRate": 0.55
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 60.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 240
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  }
+}

@@ -1,0 +1,63 @@
+{
+    "Name": "9M14",
+    "DisplayName": "AT-3 Sagger (Malyutka)",
+    "Description": "MCLOS ATGM that you can lob further than the motor can if you throw hard enough.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/9m14.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 11.1,
+    "Length": 0.86,
+    "Diameter": 0.125,
+    "Drag": 0.01,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.0,
+      "Delay": 0.0,
+      "Thrust": 1.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 27.0,
+      "Delay": 0.0,
+      "Thrust": 0.04,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Laser",
+    "Navigation": "Loft",
+    "LoftAngleMax": 1.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 20.0,
+    "Proportionality": 500,
+    "Prediction": 0.5,
+    "MaxG": 3,
+    "MaxRange": 3000,
+    "EffectiveRange": 9000,
+    "SeekerDelay": 1.25,
+    "SeekerFOV": 10,
+    "MaxTurnRate": 5,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 0.0
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 5.0,
+    "ImpactDamage": 200,
+    "ImpactPenetration": 12,
+    "SplashDamage": 75,
+    "SplashPenetration": 40,
+    "Force": 1500.0,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

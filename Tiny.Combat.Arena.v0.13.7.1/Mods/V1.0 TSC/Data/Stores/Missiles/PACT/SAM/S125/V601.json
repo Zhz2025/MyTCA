@@ -1,0 +1,79 @@
+{
+  "Name": "V601",
+  "DisplayName": "V601 SA-3B",
+  "Description": "Tactical anti-aircraft missile system targeting low-altitude aircraft.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/v601.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 234, 234, 234 ],
+  "Mass": 955.1,
+  "Length": 6.8,
+  "Diameter": 0.752,
+  "Drag": 0.10,
+
+  "MotorStages": [
+    {
+      "Duration": 4.1,
+      "Delay": 0.0,
+      "Thrust": 135.6,
+      "Discard": "Booster",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 0.0,
+      "Delay": 4.5,
+      "Thrust": 0.0,
+      "Discard": "Skirt",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 20.1,
+      "Delay": 4.3,
+      "Thrust": 12.5,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance":
+  {
+    "GuideType": "Command",
+    "Navigation": "Loft",
+    "LoftAngleMax": 8.5,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Prediction": 0.5,
+    "Responsiveness": 0.9,
+    "MaxG": 14,
+    "MaxRange": 31000,
+    "EffectiveRange": 18000,
+    "SeekerFOV": 95,
+    "SeekerDelay": 4.1,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 800,
+    "SpeedMinimum": 300,
+    "CountermeasureRate": 0.9
+  },
+  "Warhead": {
+    "ArmTime": 4.5,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 220,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 20,
+    "SelfDestruct": 49
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.0,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

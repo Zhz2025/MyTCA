@@ -1,0 +1,62 @@
+{
+    "Name": "MIM46A",
+    "DisplayName": "MIM-46A Mauler",
+    "Description": "High-speed semi-active radar SAM.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/mim46.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 54.2,
+    "Length": 2.12,
+    "Diameter": 0.140,
+    "Drag": 0.015,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.6,
+      "Delay": 0.00,
+      "Thrust": 37.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 0.0,
+      "Delay": 0.05,
+      "Thrust": 0.0,
+      "Discard": "Cap",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 10.0,
+    "LoftMinTTI": 2.5,
+    "LoftMaxTTI": 15.0,
+    "MaxG": 31,
+    "MaxRange": 11250,
+    "EffectiveRange": 14000,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 300,
+    "CountermeasureRate": 0.6
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 10.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

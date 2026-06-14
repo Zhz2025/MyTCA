@@ -1,0 +1,250 @@
+[
+  {
+    "Name": "20mm M168",
+    "BulletType": "AntiAir",
+
+    "TracerColor": [230, 90, 40],
+    "TracerSize": 0.07,
+    "TracerLength": 1,
+
+    "TimeToLive": 5.5,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 2.5,
+
+    "ImpactDamage": 2,
+    "ImpactPenetration": 1,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 14,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  },
+  {
+    "Name": "20mm M58 API",
+    "BulletType": "Aicraft",
+
+    "TracerColor": [165, 40, 25],
+    "TracerSize": 0.07,
+    "TracerLength": 1,
+
+    "TimeToLive": 5.5,
+    "Gravity": 1,
+    "IsThick": false,
+    "BulletDiameter": 2.5,
+
+    "ImpactDamage": 40,
+    "ImpactPenetration": 1,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 5.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 8,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC_AP",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC_AP",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC_AP"
+  },
+  {
+    "Name": "40mm M766",
+    "BulletType": "AntiAir",
+
+    "TracerColor": [230, 90, 40],
+    "TracerSize": 0.2,
+    "TracerLength": 2,
+
+    "TimeToLive": 16,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 10.0,
+
+    "ImpactDamage": 10,
+    "ImpactPenetration": 50,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 50.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 25,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  },
+  {
+    "Name": "76mm Mk56",
+    "BulletType": "AntiAir",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.20,
+    "TracerLength": 2,
+
+    "TimeToLive": 30,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 20.0,
+
+    "ImpactDamage": 250,
+    "ImpactPenetration": 50,
+    "ImpactForce": 500,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 75.0,
+    "SplashPenetration": 2,
+    "SplashDamage": 75,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "ExplosionFlakCA",
+    "ExplodeFxName": "ExplosionFlakCA",
+    "PenetrateFxName": "PenetrateAC"
+  },
+  {
+    "Name": "23mm AZP23",
+    "BulletType": "AntiAir",
+
+    "TracerColor": [144, 255, 83],
+    "TracerSize": 0.15,
+    "TracerLength": 2,
+
+    "TimeToLive": 5.5,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 10.0,
+
+    "ImpactDamage": 3,
+    "ImpactPenetration": 1,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 15.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 17,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  },
+  {
+    "Name": "DUMMY",
+    "BulletType": "Aicraft",
+
+    "TracerColor": [0, 0, 0],
+    "TracerSize": 0.10,
+    "TracerLength": 1,
+
+    "TimeToLive": 0.0,
+    "Gravity": 0,
+    "IsThick": false,
+    "BulletDiameter": 1.0,
+
+    "ImpactDamage": 0,
+    "ImpactPenetration": 0,
+    "ImpactForce": 0,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  },
+  {
+    "Name": "30mm 2A38",
+    "BulletType": "AntiAir",
+
+    "TracerColor": [144, 255, 83],
+    "TracerSize": 0.2,
+    "TracerLength": 1,
+
+    "TimeToLive": 5.0,
+    "Gravity": 1,
+    "IsThick": false,
+    "BulletDiameter": 2.5,
+
+    "ImpactDamage": 6,
+    "ImpactPenetration": 1,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 15.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 25,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  },
+  {
+    "Name": "57mm S68",
+    "BulletType": "AntiAir",
+
+    "TracerColor": [144, 255, 83],
+    "TracerSize": 0.2,
+    "TracerLength": 2,
+
+    "TimeToLive": 16,
+    "Gravity": 1,
+    "IsThick": true,
+    "BulletDiameter": 10.0,
+
+    "ImpactDamage": 20,
+    "ImpactPenetration": 50,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 80.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 40,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "ExplosionFlakCA",
+    "ExplodeFxName": "ExplosionFlakCA",
+    "PenetrateFxName": "PenetrateAC"
+  }
+]

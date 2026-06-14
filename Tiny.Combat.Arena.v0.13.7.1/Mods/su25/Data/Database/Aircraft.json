@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Su25",
+    "DisplayName": "Su-25",
+    "Category": "FixedWing",
+    "Filter": "Attacker",
+    "IsFancy": true,
+    "Description": "An armoured ground support craft with a wide range of bombs, rockets, and missiles available. \n\nBeing a naturally frequently flown craft, many Su-25's have even thousands of missions under their belts, with relatively very few losses.",
+    "Tactics": "Being a slow but sturdy hyper-specialized craft, It becomes a sitting duck in an airspace with practically any kind of resistance, be it from the air or ground. Therefor if used incorrectly, taking a few hits is inevitable, but often survivable. The lack of a pressurized cockpit also leaves it with a very low service ceiling, meaning AAA and SAM's can be difficult to avoid."
+  }
+]

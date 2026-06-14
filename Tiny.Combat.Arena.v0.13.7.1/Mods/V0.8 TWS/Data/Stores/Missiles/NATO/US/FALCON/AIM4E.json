@@ -1,0 +1,57 @@
+{
+    "Name": "AIM4E",
+    "DisplayName": "AIM-4E",
+    "Description": "Short range early SARH guided missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim4/aim4e.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 65.7,
+    "Length": 2.19,
+    "Diameter": 0.168,
+    "Drag": 0.027,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.61,
+      "Delay": 0.0,
+      "Thrust": 20.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 2.95,
+      "Delay": 0.5,
+      "Thrust": 3.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Proportionality": 50,
+    "MaxG": 24,
+    "MaxRange": 25600,
+    "EffectiveRange": 9800,
+    "SeekerDelay": 0.61,
+    "SeekerFOV": 96,
+    "MaxTurnRate": 17,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 1.10
+  },
+  "Warhead": {
+    "ArmTime": 1.4,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 90,
+    "Force": 1500.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 20
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

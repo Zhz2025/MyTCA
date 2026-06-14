@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Mig29A",
+    "DisplayName": "Mig-29A",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "An agile twin-engine fighter aircraft, though its low fuel capacity limits its potential.\n\nOriginally intended as a dedicated fighter craft, many have since been refurbished into multirole craft with reasonably effective ground attack capabilities.",
+    "Tactics": "With a comparably low fuel capacity and an armament that favours short range IR missiles, utilizing it's full potential can be difficult and risky."
+  }
+]

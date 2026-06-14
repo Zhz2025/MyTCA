@@ -1,0 +1,126 @@
+[
+  {
+    "Name": "ActionIsland2",
+    "DisplayName": "Sand Island (WIP)",
+    "Description": "<b>WIP ISLAND MAP</b>\nSmall island chain used for training.\n\nSize: 50km x 50km\nAirfields: 2",
+    "SceneName": "ActionIslandWIP",
+    "DefaultAirfield": "NazrinAirfield",
+    "ThumbnailPath": "MapThumbnails/SandIsland",
+    "Length": 50000,
+    "Width": 50000,
+    "IsSelectable": true,
+    "Airfields": [
+      { "Name": "NazrinAirfield", "DisplayName": "Nazrin Army Airfield" },
+      { "Name": "SandIslandBase", "DisplayName": "Sand Island Airbase" },
+      { "Name": "Expeditionary", "DisplayName": "Expeditionary" },
+      { "Name": "ToramaruAirfield", "DisplayName": "Toramaru Airbase" }
+    ],
+    "InstantAction": {
+      "Strike": [
+        {
+          "Name": "Nazrin",
+          "DisplayName": "Army Air Field"
+        }
+      ]
+    },
+    "Factions":{
+      "Blue": ["USA"],
+      "Red": ["USSR"],
+      "Neutral": ["Civilian"]
+    }
+  },
+  {
+    "Name": "ActionIsland",
+    "DisplayName": "Sand Island",
+    "Description": "Small island chain used for training.\n\nSize: 50km x 50km\nAirfields: 2",
+    "SceneName": "ActionIsland",
+    "DefaultAirfield": "SandIslandBase",
+    "ThumbnailPath": "MapThumbnails/SandIsland",
+    "Length": 50000,
+    "Width": 50000,
+    "IsSelectable": true,
+    "Airfields": [
+      { "Name": "SandIslandBase", "DisplayName": "Sand Island Airbase" },
+      { "Name": "Expeditionary", "DisplayName": "Expeditionary" },
+      { "Name": "NazrinAirfield", "DisplayName": "Nazrin Army Airfield" },
+      { "Name": "ToramaruAirfield", "DisplayName": "Toramaru Airbase" }
+    ],
+    "InstantAction": {
+      "Strike": [
+        {
+          "Name": "Nazrin",
+          "DisplayName": "Army Air Field"
+        }
+      ]
+    },
+    "Factions":{
+      "Blue": ["USA"],
+      "Red": ["USSR"],
+      "Neutral": ["Civilian"]
+    }
+  },
+  {
+    "Name": "RiverDemo",
+    "DisplayName": "Western Floodplains",
+    "Description": "Small contested region with a river running through it.\n\nSize: 50km x 50km\nAirfields: 4",
+    "SceneName": "RiverDemo",
+    "DefaultAirfield": "ReimuAirfield",
+    "ThumbnailPath": "MapThumbnails/Bridge",
+    "Length": 50000,
+    "Width": 50000,
+    "IsSelectable": true,
+    "Airfields": [
+      { "Name": "ReimuAirfield", "DisplayName": "Hakurei" },
+      { "Name": "MarisaAirfield", "DisplayName": "Marisa" },
+      { "Name": "YuyukoAirfield", "DisplayName": "Yuyuko" },
+      { "Name": "YukariAirfield", "DisplayName": "Yukari" }
+    ],
+    "InstantAction": {
+      "Strike": [
+        {
+          "Name": "N/A",
+          "DisplayName": "N/A",
+          "AttackSlots": 2,
+          "DefenseSlots": 2
+        }
+      ]
+    },
+    "Factions":{
+      "Blue": ["USA"],
+      "Red": ["USSR"],
+      "Neutral": ["Civilian"]
+    }
+  },
+  {
+    "Name": "Fulda",
+    "DisplayName": "Fulda Gap",
+    "Description": "The border between east and west.\n\nSize: 50km x 50km\nAirfields: 4",
+    "SceneName": "Fulda",
+    "DefaultAirfield": "Haina",
+    "ThumbnailPath": "MapThumbnails/SandIsland",
+    "Length": 50000,
+    "Width": 50000,
+    "IsSelectable": true,
+    "Airfields": [
+      { "Name": "Fulda", "DisplayName": "Fulda Army Airfield" },
+      { "Name": "Haina", "DisplayName": "Haina Airfield" },
+      { "Name": "Rohrensee", "DisplayName": "Rohrensee Base" },
+      { "Name": "Erfurt", "DisplayName": "Erfurt Airport" }
+    ],
+    "InstantAction": {
+      "Strike": [
+        {
+          "Name": "Camp",
+          "DisplayName": "Camp",
+          "AttackSlots": 2,
+          "DefenseSlots": 3
+        }
+      ]
+    },
+    "Factions":{
+      "Blue": ["USA"],
+      "Red": ["USSR"],
+      "Neutral": ["Civilian"]
+    }
+  }
+]

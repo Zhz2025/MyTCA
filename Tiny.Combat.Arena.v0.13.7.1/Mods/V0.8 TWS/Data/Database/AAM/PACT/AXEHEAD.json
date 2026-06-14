@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "R33A",
+    "DisplayName": "R-33A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Very long-range semi active radar homing AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe R-33 series of missiles are incredibly heavy, and incredibly large, and poor agility, but have very high speed and range.\n\n\"A\" variant is the successor to the R-40RD, and maintains a very similar role and doctrine. Poor against tactical maneuvering aircraft."
+  },
+  {
+    "Name": "R33S",
+    "DisplayName": "R-33S",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Very long-range semi active radar homing AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe R-33 series of missiles are incredibly heavy, and incredibly large, and poor agility, but have very high speed and range.\n\n\"S\" variant has maneuvering fins to help deal with the immense weight and poor agility, and an enhanced seeker."
+  },
+  {
+    "Name": "R33SM",
+    "DisplayName": "R-33SM",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Very long-range semi active radar homing AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe R-33 series of missiles are incredibly heavy, and incredibly large, and poor agility, but have very high speed and range.\n\n\"SM\" variant has all of the benefits of the previous variant, but replaces the warhead with a 20 kiloton tactical nuclear device."
+  },
+  {
+    "Name": "R37A",
+    "DisplayName": "R-37A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Ultra long-range active radar homing AAM.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe R-37 series of missiles are incredibly heavy, and incredibly large, and poor agility, but have incredible high speed and range.\n\nR-37A is a rebuild and modernization of old R-33 missiles, with active radar seekers and extreme kinematic performance. Continues the tradition of poor agility."
+  },
+  {
+    "Name": "R37M",
+    "DisplayName": "R-37M",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Ultra long-range active radar homing AAM.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe R-37 series of missiles are incredibly heavy, and incredibly large, and poor agility, but have incredible high speed and range.\n\nR-37M is an upgrade of R-37A with even more range and a better seeker. Still a telephone pole."
+  }
+]

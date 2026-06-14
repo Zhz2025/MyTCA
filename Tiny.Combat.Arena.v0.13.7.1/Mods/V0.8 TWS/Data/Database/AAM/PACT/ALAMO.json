@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "R27R",
+    "DisplayName": "R-27R",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet medium-range semi active radar homing AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe R-27 series of AAMs are medium range high speed AAMs to be carried by 4th generation fighter aircraft. Good speed, but average agility.\n\n\"R\" variant is the radar-guided R-27 variant, and has impressive range against fighter aircraft and bombers alike."
+  },
+  {
+    "Name": "R27T",
+    "DisplayName": "R-27T",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet medium-range infrared homing AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-27 series of AAMs are medium range high speed AAMs to be carried by 4th generation fighter aircraft. Good speed, but average agility.\n\n\"T\" variant is the infrared-guided R-27 variant, and has impressive range against fighter aircraft and bombers alike.\nIR seeker constrains range to less than what the airframe is capable of."
+  },
+  {
+    "Name": "R27ER",
+    "DisplayName": "R-27ER",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet long-range semi active radar homing AAM.",
+    "Tactics": "Semi-Active radar guided missiles must be supported by their launching radars at all times. If something interrupts the radar, or lock is lost for any other reason, the missile is guaranteed to miss.\n\nThe R-27E series of AAMs are long range high speed AAMs to be carried by 4th generation fighter aircraft. Great speed, but average agility.\n\n\"ER\" variant is the radar-guided R-27E variant, and has impressive range against fighter aircraft and bombers alike."
+  },
+  {
+    "Name": "R27ET",
+    "DisplayName": "R-27ET",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Soviet medium-range infrared homing AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-27E series of AAMs are long range high speed AAMs to be carried by 4th generation fighter aircraft. Great speed, but average agility.\n\n\"ET\" variant is the infrared-guided R-27E variant, and has impressive range against fighter aircraft and bombers alike.\nIR seeker constrains range to less than what the airframe is capable of."
+  },
+  {
+    "Name": "R27ET1",
+    "DisplayName": "R-27ET1",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Ukrainian long-range infrared homing AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-27E series of AAMs are long range high speed AAMs to be carried by 4th generation fighter aircraft. Great speed, but average agility.\n\n\"ET1\" variant is a Ukrainian domestic upgrade of the ET variant, with a dramatically improved seeker.\nIR seeker constrains range to less than what the airframe is capable of."
+  },
+  {
+    "Name": "R27EA",
+    "DisplayName": "R-27EA",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Russian long-range active radar homing AAM.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nThe R-27E series of AAMs are long range high speed AAMs to be carried by 4th generation fighter aircraft. Great speed, but average agility.\n\n\"EA\" variant has an active radar seeker to increase effectiveness against fighter targets in beyond visual range engagements."
+  }
+]

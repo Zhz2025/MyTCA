@@ -1,0 +1,38 @@
+[
+  {
+    "Name": "F-22A 4001",
+    "DisplayName": "F-22A Raptor (4001)",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "In 1981, the U.S. Air Force identified a requirement for an Advanced Tactical Fighter (ATF) to replace the F-15 Eagle and F-16 Fighting Falcon. An American single-seat, twin-engine, supersonic all-weather stealth fighter aircraft developed for the United States Air Force (USAF). This was a first F-22 to be released.",
+    "Tactics": "You may fly this plane with reckless abandon."
+  },
+  {
+    "Name": "F-22A",
+    "DisplayName": "F-22A Raptor",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "In 1981, the U.S. Air Force identified a requirement for an Advanced Tactical Fighter (ATF) to replace the F-15 Eagle and F-16 Fighting Falcon. An American single-seat, twin-engine, supersonic all-weather stealth fighter aircraft developed for the United States Air Force (USAF).",
+    "Tactics": "The manual no longer says you may fly this plane with reckless abandon."
+  },
+  {
+    "Name": "F-22ANPC",
+    "DisplayName": "Raptor",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "In 1981, the U.S. Air Force identified a requirement for an Advanced Tactical Fighter (ATF) to replace the F-15 Eagle and F-16 Fighting Falcon. An American single-seat, twin-engine, supersonic all-weather stealth fighter aircraft developed for the United States Air Force (USAF).",
+    "Tactics": "The manual no longer says you may fly this plane with reckless abandon."
+  },
+  {
+    "Name": "F-22A MOR1",
+    "DisplayName": "F-22A Morbius 1",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "In 1981, the U.S. Air Force identified a requirement for an Advanced Tactical Fighter (ATF) to replace the F-15 Eagle and F-16 Fighting Falcon. An American single-seat, twin-engine, supersonic all-weather stealth fighter aircraft developed for the United States Air Force (USAF). Mobius 1 (メビウス１ Mebiusu Wan) was an Independent State Allied Forces Air Force ace pilot and flight leader of the 118th Tactical Fighter Wing 'Mobius.'. He is renowned for his contributions to defeating Erusea during the Continental War and the rebellious Free Erusea forces across post-war Usea. In 2014, Mobius 1 once more fought against a resurgent Free Erusea as part of the IUN's peacekeeping forces. ",
+    "Tactics": "The manual no longer says you may fly this plane with reckless abandon."
+  },
+]

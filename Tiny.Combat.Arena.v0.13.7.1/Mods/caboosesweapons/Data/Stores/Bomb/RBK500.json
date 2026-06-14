@@ -1,0 +1,38 @@
+{
+  "Name": "RBK500",
+  "DisplayName": "RBK-500",
+  "Description": "Anti-tank cluster bomb",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/rbk500.fbx",
+  "DotColors": [ 143, 149, 163 ],
+  "Mass": 504.0,
+  "Length": 2.5,
+  "Diameter": 0.45,
+  "Drag": 0.05,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 30,
+    "SplashDamage": 35,
+    "SplashPenetration": 3,
+    "Force": 3000.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 450.0,
+    "IsClusterMunition": true,
+    "BombletCount": 108,
+    "BombletSpread": 30.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ClusterAirBurst",
+    "Ground": "Effects/Explosion/ClusterGroundBurst",
+    "Water": "Effects/Impacts/WaterImpactSpike",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.5,
+    "Deployed": "Mk20FinsDeployed",
+    "Retracted": "Mk20Fins"
+  }
+}

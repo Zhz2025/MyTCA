@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Mig15bis",
+    "DisplayName": "Mig-15bis",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "One of the first jet fighters to incorperate swept wings and the most produced jet aircraft ever. It was an icon of early cold war air combat and was seen most during the korean war.\n\nNotably nicknamed \"Fagot\" by NATO, the MiG-15 went through many iterations, leading to the \"bis\", a definitive variant with a more powerful engine",
+    "Tactics": "A surprisingly heavy feeling fighter, it becomes an energy fighter needing heavy lead. It's (currently hodgepodged) 37mm and twin 23mm cannon allow it to tear through most craft."
+  }
+]

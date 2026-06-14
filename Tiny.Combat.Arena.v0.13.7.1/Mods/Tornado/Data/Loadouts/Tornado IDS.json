@@ -1,0 +1,687 @@
+{
+  "Name": "Tornado IDS",
+  "AmmoBelts": [
+    {
+      "Name": "Air Targets",
+      "Ammo": ["DM21", "DM21", "DM21", "DM21", "DM21", "DM21", "DM21", "DM21", "DM13", "DM13"]
+    },
+    {
+      "Name": "Ground Targets",
+      "Ammo" : ["DM33", "DM33", "DM33", "DM33", "DM13", "DM13"]
+    },
+    {
+      "Name": "Tracer",
+      "Ammo": ["DM13"]
+    },
+    {
+      "Name": "Stealth",
+      "Ammo": ["DM21"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "AIM9L",
+      "MaxCountPerStation": {
+        "-1": 1,
+        "-5": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R3Launcher"
+      }
+    },
+    {
+      "Store": "AIM9M",
+      "MaxCountPerStation": {
+        "-1": 1,
+        "-5": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R3Launcher"
+      }
+    },
+    {
+      "Store": "MW1",
+      "MaxCountPerStation": {
+        "3": 10
+      },
+      "LauncherModelPaths": {
+        "10": "assets/mod/mw1disp.fbx"
+      }
+    },
+    {
+      "Store": "AS341",
+      "MaxCountPerStation": {
+        "1": 1,
+        "-2": 1,
+        "-4": 1,
+        "5": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R3Launcher"
+      }
+    },
+    {
+      "Store": "AS342",
+      "MaxCountPerStation": {
+        "1": 1,
+        "-2": 1,
+        "-4": 1,
+        "5": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R3Launcher"
+      }
+    },
+    {
+      "Store": "BL755",
+      "MaxCountPerStation": {
+        "1": 2,
+        "2": 2,
+        "-2": 2,
+        "3": 1,
+        "-4": 2,
+        "4": 2,
+        "5": 2
+      },
+      "LauncherModelPaths": {
+        "2": "assets/uw/bombtsc.fbx"
+      }
+    },
+    {
+      "Store": "IBL755",
+      "MaxCountPerStation": {
+        "1": 2,
+        "2": 2,
+        "-2": 2,
+        "3": 1,
+        "-4": 2,
+        "4": 2,
+        "5": 2
+      },
+      "LauncherModelPaths": {
+        "2": "assets/uw/bombtsc.fbx"
+      }
+    },
+    {
+      "Store": "Mk84",
+      "MaxCountPerStation": {
+        "1": 1,
+        "2": 1,
+        "-2": 1,
+        "-4": 1,
+        "4": 1,
+        "5": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "Mk83",
+      "MaxCountPerStation": {
+        "1": 2,
+        "2": 2,
+        "-2": 2,
+        "3": 1,
+        "-4": 2,
+        "4": 2,
+        "5": 2
+      },
+      "LauncherModelPaths": {
+        "2": "assets/uw/bombtsc.fbx"
+      }
+    },
+    {
+      "Store": "Mk83SE",
+      "MaxCountPerStation": {
+        "1": 2,
+        "2": 2,
+        "-2": 2,
+        "3": 1,
+        "-4": 2,
+        "4": 2,
+        "5": 2
+      },
+      "LauncherModelPaths": {
+        "2": "assets/uw/bombtsc.fbx"
+      }
+    },
+    {
+      "Store": "Mk82",
+      "MaxCountPerStation": {
+        "1": 2,
+        "2": 2,
+        "-2": 2,
+        "3": 1,
+        "-4": 2,
+        "4": 2,
+        "5": 2
+      },
+      "LauncherModelPaths": {
+        "2": "assets/uw/bombtsc.fbx"
+      }
+    },
+    {
+      "Store": "Mk82AIR",
+      "MaxCountPerStation": {
+        "1": 2,
+        "2": 2,
+        "-2": 2,
+        "3": 1,
+        "-4": 2,
+        "4": 2,
+        "5": 2
+      },
+      "LauncherModelPaths": {
+        "2": "assets/uw/bombtsc.fbx"
+      }
+    },
+    {
+      "Store": "1500ltrL",
+      "MaxCountPerStation": {
+        "1": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "1500ltrR",
+      "MaxCountPerStation": {
+        "5": 1
+      },
+      "LauncherModelPaths": {}
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 1.0,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.4,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Heavy Strike",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "Mk84",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "Mk84",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "Mk84",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "Mk84",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "Mk83",
+          "Count": 2
+        },
+        {
+          "Station": 2,
+          "Name": "Mk83",
+          "Count": 2
+        },
+        {
+          "Station": -2,
+          "Name": "Mk83",
+          "Count": 2
+        },
+        {
+          "Station": 4,
+          "Name": "Mk83",
+          "Count": 2
+        },
+        {
+          "Station": -4,
+          "Name": "Mk83",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "Mk83",
+          "Count": 2
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Interdiction",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": 2,
+          "Name": "Mk83SE",
+          "Count": 2
+        },
+        {
+          "Station": -2,
+          "Name": "Mk83SE",
+          "Count": 2
+        },
+        {
+          "Station": 4,
+          "Name": "Mk83SE",
+          "Count": 2
+        },
+        {
+          "Station": -4,
+          "Name": "Mk83SE",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Low Alt Interdiction",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": 2,
+          "Name": "Mk82AIR",
+          "Count": 2
+        },
+        {
+          "Station": -2,
+          "Name": "Mk82AIR",
+          "Count": 2
+        },
+        {
+          "Station": 4,
+          "Name": "Mk82AIR",
+          "Count": 2
+        },
+        {
+          "Station": -4,
+          "Name": "Mk82AIR",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Cluster Bombs",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "BL755",
+          "Count": 2
+        },
+        {
+          "Station": 2,
+          "Name": "BL755",
+          "Count": 2
+        },
+        {
+          "Station": -2,
+          "Name": "BL755",
+          "Count": 2
+        },
+        {
+          "Station": 4,
+          "Name": "BL755",
+          "Count": 2
+        },
+        {
+          "Station": -4,
+          "Name": "BL755",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "BL755",
+          "Count": 2
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Low Alt Cluster",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": 2,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": -2,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": 4,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": -4,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "IBL755",
+          "Count": 2
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Runway Attack",
+      "NormalizedFuel": 0.8,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "MW1",
+          "Count": 10
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "LC Guided Strike",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "1500ltrL",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "PaveSpike",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "GBU24",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "1500ltrR",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Guided Strike",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "1500ltrL",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "PaveSpike",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "GBU16",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "GBU16",
+          "Count": 1
+        },
+        {
+          "Station": -4,
+          "Name": "GBU16",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "1500ltrR",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "HC Guided Strike",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "GBU12C",
+          "Count": 1
+        },
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "PaveSpike",
+          "Count": 1
+        },
+        {
+          "Station": -2,
+          "Name": "GBU12C",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "GBU12C",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "GBU12C",
+          "Count": 1
+        },
+        {
+          "Station": -4,
+          "Name": "GBU12C",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "GBU12C",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Anti Ship",
+      "NormalizedFuel": 0.4,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "AS341",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "AS341",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "AS341",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "AS341",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

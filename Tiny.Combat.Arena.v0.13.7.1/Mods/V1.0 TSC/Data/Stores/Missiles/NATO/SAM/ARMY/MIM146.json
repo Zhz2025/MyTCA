@@ -1,0 +1,77 @@
+{
+    "Name": "MIM146",
+    "DisplayName": "MIM-146 ADATS",
+    "Description": "High-speed laser-beam-riding SAM/ATGM dual-purpose missile.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/mim146.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 53.2,
+    "Length": 2.05,
+    "Diameter": 0.152,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.3,
+      "Delay": 0.00,
+      "Thrust": 51.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 0.0,
+      "Delay": 0.05,
+      "Thrust": 0.0,
+      "Discard": "Cap",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 3.6,
+      "Delay": 1.30,
+      "Thrust": 4.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 5.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 20.0,
+    "Proportionality": 50,
+    "MaxG": 45,
+    "MaxRange": 12750,
+    "EffectiveRange": 30000,
+    "SeekerDelay": 0.4,
+    "SeekerFOV": 30,
+    "MaxTurnRate": 80,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 300,
+    "CountermeasureRate": 0.25
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 10.0,
+    "ImpactDamage": 400,
+    "ImpactPenetration": 30,
+    "SplashDamage": 150,
+    "SplashPenetration": 40,
+    "Force": 1500.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 30
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionGroundMedium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.3,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

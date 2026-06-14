@@ -1,0 +1,31 @@
+[
+  {
+    "Name": "GSH-30-1",
+    "Bullet": "30mm",
+    "MuzzleFlash": "",
+    "UseAmmo": false,
+    "AmmoCount": 400,
+    "Gun":
+    {
+      "FireDelay": 0.04,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1400,
+      "Deviation": 0.16,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.03,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 120
+    }
+  }
+]

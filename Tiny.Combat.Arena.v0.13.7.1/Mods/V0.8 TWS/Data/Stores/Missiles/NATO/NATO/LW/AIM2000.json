@@ -1,0 +1,58 @@
+{
+    "Name": "AIM2000",
+    "DisplayName": "IRIS-T",
+    "Description": "Advanced IR guided air to air missile with CM Resistance and off-boresight abilities.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/lw/irist.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 83.5,
+    "Length": 2.94,
+    "Diameter": 0.127,
+    "Drag": 0.025,
+	
+  "MotorStages": [
+    {
+      "Duration": 8.5,
+      "Delay": 0.0,
+      "Thrust": 11.1,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 0.6,
+      "Delay": 0.0,
+      "Thrust": 0.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 65,
+    "Responsiveness": 1.5, //dynamically unstable fin layout & TVC//
+    "MaxRange": 38000,
+    "EffectiveRange": 70000,
+    "SeekerDelay": 0.4,
+    "SeekerFOV": 361,
+    "MaxTurnRate": 140,
+    "SpeedOptimal": 201,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 0.4
+  },
+  "Warhead": {
+    "ArmTime": 1.2,
+    "BlastRadius": 26.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 235,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5,
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

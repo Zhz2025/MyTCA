@@ -1,0 +1,55 @@
+{
+  "Name": "3M38", //Buk-M1//
+  "DisplayName": "SA-11A Gadfly",
+  "Description": "Tactical anti-aircraft missile system targeting tactical aircraft.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/3m38.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 54, 63, 54 ],
+  "Mass": 691.2,
+  "Length": 5.55,
+  "Diameter": 0.4,
+  "Drag": 0.07,
+
+  "MotorStages": [
+    {
+      "Duration": 5.5,
+      "Delay": 0.0,
+      "Thrust": 96.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance":
+  {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 15.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+	"Responsiveness": 0.9,
+    "MaxG": 19,
+    "MaxRange": 35000,
+    "EffectiveRange": 35000,
+    "SeekerFOV": 65,
+    "SeekerDelay": 1.0,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 800,
+    "SpeedMinimum": 300
+  },
+  "Warhead": {
+    "ArmTime": 4.5,
+    "BlastRadius": 60.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 230,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 17,
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium",
+  }
+}

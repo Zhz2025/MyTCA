@@ -1,0 +1,158 @@
+{
+  "Name": "M2ADATS",
+  "ModelPath": "assets/tsc/vehicles/nato/adats.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 250,
+  "Armor": 4,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "SAM",
+  "IsStatic": false,
+  "IsImportant": false,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.4} ],
+    "Radar": [ {"Angle": 0, "Signature": 80} ],
+    "Radiation": 0,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 3.0,
+    "Width": 3.6,
+    "Length": 6.55
+  },
+  "Movement": {
+    "MaxSpeed": 18,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Sensors": [
+    {
+      "Name": "PDAR",
+      "MountPoint": "PDAR",
+      "Domain": "Air",
+      "MaxRange": 35000,
+      "EffectiveRange": 38000,
+      "MinAltitude": 5,
+      "Detectability": 1.0,
+      "FieldOfView": 45
+    }
+  ],
+  "Spinners": [
+    {
+      "PartName": "SRadar",
+      "Speed": [0, 290, 0]
+    }
+	],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "MIM146",
+        "FireDelay": 6,
+        "LaunchSpeed": 20,
+        "ReloadTime": 40,
+        "ReloadCount": 8,
+        "HideMunition": false
+      },
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "turret",
+        "TurretElevation": "ADATSelevation",
+        "LauncherMounts": ["tubeL1", "tubeL2", "tubeL3", "tubeL4", "tubeR1", "tubeR2", "tubeR3", "tubeR4"]
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 2,
+        "PassiveResponseTime": 4,
+        "MaxRange": 12800,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": true,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+          "AimTimeMin": 1,
+          "AimTimeMax": 3
+      },
+      "Motion": {
+        "ElevationSpeed": 60,
+        "Elevation": 90,
+        "Depression": 5,
+        "TraverseSpeed": 60,
+        "IsTraverseLimited": false,
+      }
+    },
+    {
+      "Weapon": "M242_ADATS",
+      "Model": {
+        "TurretParent": "turret",
+        "TurretAzimuth": "bushmasterbox",
+        "TurretElevation": "mantlet",
+        "Barrels": [
+          {"Barrel": "gun", "FirePoint": "fire1"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 60,
+        "Elevation": 85,
+        "Depression": 2,
+        "TraverseSpeed": 60,
+        "IsTraverseLimited": true,
+        "LeftLimit": 3,
+        "RightLimit": 3
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 3,
+        "MaxRange": 3500,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 2,
+        "BurstLength": 1,
+        "BurstDelay": 0.12
+      },
+      "Error": {
+        "Leading": 100,
+        "EffectiveRange": 3400,
+        "FalloffRange": 4250,
+        "FalloffError": 20,
+        "OffsetSpeed": 0.3
+      },
+      "Recoil": {
+        "Distance": 0.35,
+        "Recovery": 0.12
+      }
+    }
+  ]
+}

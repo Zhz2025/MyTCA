@@ -1,0 +1,58 @@
+{
+  "Name": "R40TD",
+  "DisplayName": "R-40TD",
+  "Description": "Long-range SARH telephone pole",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/acrid/r40td.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 479.2,
+  "Length": 6.243,
+  "Diameter": 0.300,
+  "Drag": 0.065,
+
+  "MotorStages": [
+    {
+      "Duration": 7.2,
+      "Delay": 0.45,
+      "Thrust": 27.6,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 7.2,
+      "Delay": 0.45,
+      "Thrust": 27.6,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 12,
+    "Responsiveness": 0.6, //It's a telephone pole.//
+    "MaxRange": 65650,
+    "EffectiveRange": 13250,
+    "SeekerDelay": 1.60,
+    "SeekerFOV": 108,
+    "MaxTurnRate": 24,
+    "SpeedOptimal": 700,
+    "SpeedMinimum": 300,
+    "CountermeasureRate": 1.1
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 40.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 435,
+    "Force": 4500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 12.5,
+    "SelfDestruct": 90
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterLarge"
+  }
+}

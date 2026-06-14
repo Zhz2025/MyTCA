@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "F35C CF01",
+    "DisplayName": "F-35C Lighting II",
+    "Category": "FixedWing",
+    "Filter": "Fighter",
+    "IsFancy": true,
+    "Description": "The F-35C is a carrier-based variant designed for catapult-assisted take-off, barrier arrested recovery operations from aircraft carriers. Compared to the F-35A, the F-35C features larger wings with foldable wingtip sections, larger control surfaces for improved low-speed control, stronger landing gear for the stresses of carrier arrested landings, a twin-wheel nose gear, and a stronger tailhook for use with carrier arrestor cables. The larger wing area allows for decreased landing speed while increasing both range and payload. The F-35C is limited to 7.5 g.",
+    "Tactics": "Long-range Strike (Recommended), Hit-and-run, Dogfight"
+  }
+]

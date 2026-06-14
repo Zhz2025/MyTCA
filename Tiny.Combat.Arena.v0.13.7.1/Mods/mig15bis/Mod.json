@@ -1,0 +1,6 @@
+{
+    "Name": "Mig15bis",
+    "DisplayName": "Mig-15 bis Mod",
+    "Description:": "Adds the Mig-15 bis",
+    "Assets": ["mig15assets"]
+  }

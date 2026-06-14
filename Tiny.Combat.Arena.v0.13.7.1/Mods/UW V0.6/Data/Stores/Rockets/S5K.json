@@ -1,0 +1,55 @@
+{
+    "Name": "S5K",
+    "DisplayName": "55mm S-5K",
+    "Description": "Soviet 55mm anti-armour/personnel HEAT rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/s5k.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 4.43,
+    "Length": 0.98,
+    "Diameter": 0.55,
+    "Drag": 0.001,
+    
+  "MotorStages": [
+    {
+      "Duration": 1.1,
+      "Delay": 0.0,
+      "Thrust": 2.3,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "None",
+    "MaxG": 0,
+    "MaxRange": 4000,
+    "EffectiveRange": 3000,
+    "SeekerDelay": 0.0,
+    "SeekerFOV": 0,
+    "MaxTurnRate": 0,
+    "SpeedMinimum": 10
+  },
+  "Warhead": {
+      "ArmTime": 0.1,
+      "BlastRadius": 3.5,
+      "ImpactDamage": 57,
+      "ImpactPenetration": 5,
+      "SplashPenetration": 1,
+      "SplashDamage": 21,
+      "Force": 1000.0,
+      "Fuze": "Impact"
+    },
+     "Effects": {
+      "Air": "Effects/Explosion/ExplosionAirSmall",
+      "Ground": "Effects/Explosion/ExplosionGroundSmall",
+      "Water": "Effects/Explosion/ExplosionWaterSmall",
+      "CraterSize": "Small"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.1,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

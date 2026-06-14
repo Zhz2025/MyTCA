@@ -1,0 +1,57 @@
+{
+  "Name": "RS1U",
+  "DisplayName": "RS-1U",
+  "Description": "Primitive beam-riding command AAM",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/alkali/r1su.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchLight",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 74.3,
+  "Length": 2.35,
+  "Diameter": 0.200,
+  "Drag": 0.04,
+
+  "MotorStages": [
+    {
+      "Duration": 1.8,
+      "Delay": 0.00,
+      "Thrust": 14.7,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 1.8,
+      "Delay": 0.00,
+      "Thrust": 14.7,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 9,
+    "MaxRange": 3750,
+    "EffectiveRange": 2652,
+    "SeekerDelay": 0.4,
+    "SeekerFOV": 14,
+    "MaxTurnRate": 10,
+    "SpeedOptimal": 800,
+    "SpeedMinimum": 400,
+    "CountermeasureRate": 5.0
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 130,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 10.0,
+    "SelfDestruct": 12
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

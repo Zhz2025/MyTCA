@@ -1,0 +1,117 @@
+{
+  "Name": "V880",
+  "DisplayName": "V880 SA-5B",
+  "Description": "Strategic anti-aircraft missile system targeting high-altitude aircraft.",
+  "StoreType": "Munition",
+  "ModelPath": "assets/tsc/missiles/5v28.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 234, 234, 234 ],
+  "Mass": 7000.0,
+  "Length": 10.7,
+  "Diameter": 0.860,
+  "Drag": 0.14,
+
+  "MotorStages": [
+    {
+      "Duration": 4.3,
+      "Delay": 0.0,
+      "Thrust": 375.0,
+      "Discard": "Booster1",
+      "FXParent": "BMotor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 1.0,
+      "Delay": 3.5,
+      "Thrust": 0.0,
+      "FXParent": "BMotor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 4.3,
+      "Delay": 0.0,
+      "Thrust": 375.0,
+      "Discard": "Booster2",
+      "FXParent": "BMotor2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 1.0,
+      "Delay": 3.5,
+      "Thrust": 0.0,
+      "FXParent": "BMotor2",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 4.3,
+      "Delay": 0.0,
+      "Thrust": 375.0,
+      "Discard": "Booster3",
+      "FXParent": "BMotor3",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 1.0,
+      "Delay": 3.5,
+      "Thrust": 0.0,
+      "FXParent": "BMotor3",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 4.3,
+      "Delay": 0.0,
+      "Thrust": 375.0,
+      "Discard": "Booster4",
+      "FXParent": "BMotor4",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 1.0,
+      "Delay": 3.5,
+      "Thrust": 0.0,
+      "FXParent": "BMotor4",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 51.0,
+      "Delay": 0.0,
+      "Thrust": 121.0,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance":
+  {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 32.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 35.0,
+    "Prediction": 0.6,
+    "Responsiveness": 0.7,
+    "MaxG": 12,
+    "MaxRange": 255000,
+    "EffectiveRange": 240000,
+    "SeekerFOV": 160,
+    "SeekerDelay": 3.5,
+    "MaxTurnRate": 16,
+    "SpeedOptimal": 1200,
+    "SpeedMinimum": 400,
+    "CountermeasureRate": 0.6
+  },
+  "Warhead": {
+    "ArmTime": 8.0,
+    "BlastRadius": 150,
+    "ImpactDamage": 300,
+    "SplashDamage": 240,
+    "Force": 6000.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 60,
+    "SelfDestruct": 260
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirLarge",
+    "Ground": "Effects/Explosion/ExplosionGroundLarge",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

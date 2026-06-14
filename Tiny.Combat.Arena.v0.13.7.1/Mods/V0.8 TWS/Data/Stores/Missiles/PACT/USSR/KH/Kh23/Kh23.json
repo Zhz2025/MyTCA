@@ -1,0 +1,58 @@
+{
+  "Name": "X23",
+  "DisplayName": "Kh-23",
+  "Description": "Air to surface missile with",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/weapons/missiles/kh/kh23.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchLight",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 287.1,
+  "Length": 3.6,
+  "Diameter": 0.275,
+  "Drag": 0.035,
+
+  "MotorStages": [
+    {
+      "Duration": 4.8,
+      "Delay": 0.00,
+      "Thrust": 11.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 4.8,
+      "Delay": 0.00,
+      "Thrust": 11.5,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Command",
+    "MaxG": 7,
+    "MaxRange": 10000,
+    "EffectiveRange": 4900,
+    "SeekerDelay": 0.1,
+    "SeekerFOV": 25,
+    "MaxTurnRate": 14,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 5.0
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 750,
+    "ImpactPenetration": 24,
+    "SplashDamage": 200,
+    "Force": 6000.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 120
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall",
+    "CraterSize": "Medium"
+  }
+}

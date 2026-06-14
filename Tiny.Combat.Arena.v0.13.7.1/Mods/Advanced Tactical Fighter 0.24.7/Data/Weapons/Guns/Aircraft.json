@@ -1,0 +1,31 @@
+[
+  {
+    "Name": "M61-A2",
+    "Bullet": "20x102mm NATO",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 480,
+    "Gun":
+    {
+      "FireDelay": 0.01,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1050,
+      "Deviation": 0.45,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.001,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  }
+]

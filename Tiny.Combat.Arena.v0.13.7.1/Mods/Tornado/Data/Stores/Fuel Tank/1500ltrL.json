@@ -1,0 +1,30 @@
+{
+    "Name": "1500ltrL",
+    "DisplayName": "1500L droptank",
+    "Description": "a droppable 1500 Litre fueltank",
+    "StoreType": "Munition",
+    "ModelPath": "FuelTanks/AV8B/AV8B300GalL",
+    "DotColors": [ 69, 76, 26 ],
+    "Mass": 10.0,
+    "Length": 2.25,
+    "Diameter": 0.275,
+    "Drag": 0.02,
+
+  "Warhead": {
+    "ArmTime": 600.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 50,
+    "SplashDamage": 100,
+    "Force": 6000.0,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionGroundSmall",
+    "CraterSize": "Large"
+  },
+  "Fuel": {
+    "FuelWeight": 1200
+  }
+}

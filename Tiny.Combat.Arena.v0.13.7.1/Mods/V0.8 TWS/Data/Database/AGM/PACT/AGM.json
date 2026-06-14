@@ -1,0 +1,58 @@
+[
+  {
+    "Name": "X23",
+    "DisplayName": "Kh-23",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Command guided anti-surface missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "Command guided missile. Decent tracking abilities if otherwise generally unremarkable."
+  },
+  {
+    "Name": "X25L",
+    "DisplayName": "Kh-25L",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Laser guided anti-surface missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "Laser guided missile. Decent tracking abilities if otherwise generally unremarkable."
+  },
+  {
+    "Name": "X25ML",
+    "DisplayName": "Kh-25ML",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Laser guided anti-surface missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "Laser guided missile. Decent tracking abilities if otherwise generally unremarkable.\n\nLonger ranged seeker and a smaller shaped charge warhead that's more devastating against armor."
+  },
+  {
+    "Name": "X25MT",
+    "DisplayName": "Kh-25MT",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-surface missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "EO guided missile. Decent tracking abilities if otherwise generally unremarkable.\n\nElectro-Optical seeker means that you do not have to track your target all the way to impact, but can fire and forget about your missile."
+  },
+  {
+    "Name": "X29L",
+    "DisplayName": "Kh-29L",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "Laser guided anti-surface missile. Decent range and very heavy warhead.",
+    "Tactics": "Laser guided missile. Large size allows for very powerful warhead."
+  },
+  {
+    "Name": "X29T",
+    "DisplayName": "Kh-29T",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-surface missile. Decent range and very heavy warhead.",
+    "Tactics": "EO guided missile. Large size allows for very powerful warhead.\n\nElectro-Optical seeker means that you do not have to track your target all the way to impact, but can fire and forget about your missile."
+  },
+  {
+    "Name": "X59",
+    "DisplayName": "Kh-59",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided cruise missile. Medium size warhead and excellent range.",
+    "Tactics": "EO guided missile with long-burning sustainer.\n\nElectro-Optical seeker means that you do not have to track your target all the way to impact, but can fire and forget about your missile."
+  }
+]

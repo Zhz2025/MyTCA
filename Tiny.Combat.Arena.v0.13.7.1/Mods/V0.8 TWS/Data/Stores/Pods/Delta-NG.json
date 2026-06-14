@@ -1,0 +1,12 @@
+{
+  "Name": "Delta-NG",
+  "DisplayName": "Delta-NG",
+  "Description": "RF targeting pod for Kh-23",
+  "StoreType": "Cosmetic",
+  "ModelPath": "assets/mod/weapons/pods/delta-ng.fbx",
+  "DotColors": [ 215, 216, 210 ],
+  "Mass": 160.0,
+  "Length": 1.96,
+  "Diameter": 0.350,
+  "Drag": 0.05,
+}

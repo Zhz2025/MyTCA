@@ -1,0 +1,130 @@
+[
+  {
+    "Name": "AGM62A",
+    "DisplayName": "AGM-62A",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "A low drag 1000lb electro-optically guided glide bomb.",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "AGM62B",
+    "DisplayName": "AGM-62B",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "A low drag 2000lb electro-optically guided glide bomb.",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "AGM62AER",
+    "DisplayName": "AGM-62A ERDL",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "A low drag 1000lb electro-optically guided glide bomb. \n \nThe ERDL variants of the Walleye have extended range due to Datalink connection with the bomb",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "AGM62BER",
+    "DisplayName": "AGM-62B ERDL",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "A low drag 2000lb electro-optically guided glide bomb. \n \nThe ERDL variants of the Walleye have extended range due to Datalink connection with the bomb",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "GBU8",
+    "DisplayName": "GBU-8/B HOBOS",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Contrast-seeking 2000lb guided bomb with low drag.",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "GBU9",
+    "DisplayName": "GBU-9/B HOBOS",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Contrast-seeking 3000lb guided bomb with low drag. Very devastating.",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "GBU15V1",
+    "DisplayName": "GBU-15 V1",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Low drag 2000lb electro-optically guided explosive bomb",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "GBU15V2",
+    "DisplayName": "GBU-15 V2",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Low drag 2000lb laser guided explosive bomb",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "GBU15V21",
+    "DisplayName": "GBU-15 V21",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Low drag 2000lb electro-optically guided explosive bomb. Enhanced sensor range.",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "EGBU15V21",
+    "DisplayName": "EGBU-15 V21",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Low drag 2000lb electro-optically guided explosive bomb.. Enhanced range even further with datalink.",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "GBU15V22",
+    "DisplayName": "GBU-15 V22",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Low drag 2000lb laser guided explosive bomb. Enhanced sensor range.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "EGBU15V22",
+    "DisplayName": "EGBU-15 V22",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Low drag 2000lb laser guided explosive bomb. Enhanced range even further with datalink.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers."
+  },
+  {
+    "Name": "EGBU15V31",
+    "DisplayName": "EGBU-15 V31",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Low drag 2000lb electro-optically guided bunker-penetrating bomb. Enhanced range even further with datalink.",
+    "Tactics": "Electro-optical guided bombs do not require babysitting during flight, but suffer from added complexity and worse seeker range. Bunker busters trade blast damage for incredible single-target damage."
+  },
+  {
+    "Name": "EGBU15V32",
+    "DisplayName": "EGBU-15 V32",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Low drag 2000lb laser guided bunker-penetrating bomb. Enhanced range even further with datalink.",
+    "Tactics": "Laser-guided bombs must be continually guided towards a target or else they suffer poor accuracy, but aircraft with targeting pods can turn their nose away from a target while still maintaining a laser spot, allowing strike aircraft to perform maneuvers. Bunker busters trade blast damage for incredible single-target damage."
+  },
+  {
+    "Name": "AGM130A",
+    "DisplayName": "AGM-130A",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided long-range rocket-assisted glide bomb derived from GBU-15.",
+    "Tactics": "Electro-optical guided weapons do not require babysitting during flight, but suffer from added complexity and worse seeker range."
+  },
+  {
+    "Name": "AGM130C",
+    "DisplayName": "AGM-130C",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided long-range rocket-assisted glide bomb derived from GBU-15. BLU-109 bunker-penetrating warhead.",
+    "Tactics": "Electro-optical guided weapons do not require babysitting during flight, but suffer from added complexity and worse seeker range. Bunker busters trade blast damage for incredible single-target damage."
+  }
+]

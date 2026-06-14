@@ -1,0 +1,62 @@
+{
+    "Name": "AGM88A",
+    "DisplayName": "AGM-88A HARM",
+    "Description": "High speed anti radiation missile.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/agm88/agm88a.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 359.2,
+    "Length": 4.17,
+    "Diameter": 0.254,
+    "Drag": 0.020,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.8,
+      "Delay": 0.0,
+      "Thrust": 51.2,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 10.3,
+      "Delay": 4.6,
+      "Thrust": 11.7,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 25.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 18,
+    "MaxRange": 162000,
+    "EffectiveRange": 124,
+    "SeekerDelay": 1.50,
+    "SeekerFOV": 90,
+    "MaxTurnRate": 35,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 40.0,
+    "ImpactDamage": 150,
+    "SplashDamage": 400,
+	"ImpactPenetration": 6,
+	"SplashPenetration": 6,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 4.0,
+    "SelfDestruct": 240
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

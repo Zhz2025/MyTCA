@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "GDW_AIM152A",
+    "DisplayName": "AIM-152A GD/W",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Twin-stage ultra-long-range AAM with thrust-vectoring and a backup IIR seeker. Produced under the AAAM programme.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\n\nAll of these GD/W variants are speculative due to game implementation reasons, since every variant would be combined into one missile with multiple firing modes if i could make it work. Too bad i cant."
+  },
+  {
+    "Name": "GDW_AIM152B",
+    "DisplayName": "AIM-152B GD/W",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Twin-stage long-range AAM with thrust-vectoring and an IIR seeker. Produced under the AAAM programme.",
+    "Tactics": "IIR combined with datalink makes targeting exceptionally easy, but the IIR seeker lacks the range to make full use of the airframe's kinematic potential.\n\nAll of these GD/W variants are speculative due to game implementation reasons, since every variant would be combined into one missile with multiple firing modes if i could make it work. Too bad i cant."
+  },
+  {
+    "Name": "GDW_AIM152C",
+    "DisplayName": "AIM-152C GD/W",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "CartOffset": -0.95,
+    "Description": "Agile & compact medium-range IIR AAM featuring thrust-vectoring, datalink and high agility. Produced under the AAAM programme.",
+    "Tactics": "IIR combined with datalink makes targeting exceptionally easy, although it has somewhat disappointing kinematic performance compared to its larger variants.\n\nAll of these GD/W variants are speculative due to game implementation reasons, since every variant would be combined into one missile with multiple firing modes if i could make it work. Too bad i cant."
+  },
+  {
+    "Name": "HR_AIM152B",
+    "DisplayName": "AIM-152B H/R",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Ramjet powered ultra-long-range AAM with home-on-jam abilities. Produced under the AAAM programme.",
+    "Tactics": "Active radar guided missiles can track targets using their own radars from a distance, meaning you don't have to illuminate the entire time.\nRamjet-powered AAMs have worse max speed but greater average speed than rocket powered missiles, and generally better range."
+  }
+]

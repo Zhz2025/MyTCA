@@ -1,0 +1,680 @@
+{
+  "Name": "E-3 Sentry",
+  "DisplayName": "E-3 Sentry",
+  "DotColors": [148, 177, 180],
+
+  "ModelPath": "assets/mod/fwp/e-3m sentry.fbx",
+  "SpawnOffset": -1000,
+  "SpawnRotation": 1,
+
+  "FlybyEventName": "event:/Engines/Flybys/J79Flybys",
+
+  "DefaultTactics": {
+    "CruiseSpeedKt": 383,
+    "ROEPreset": "Bomber"
+  },
+  
+  "Cockpit": {
+    "PitchDownOffset": 5,
+    "MaxPitchUp": 75,
+    "MaxPitchDown": 25,
+    "MaxYaw": 160,
+    "ShoulderPeek": 0.25
+  },
+
+  "Colliders": [
+    "C_Fuselage",
+	"C_BackFuselage",
+	"C_FrontFuselage",
+	"C_ElevatorTipL",
+	"C_ElevatorTipR",
+	"C_EngineL",
+	"C_EngineL1",
+	"C_EngineR1",
+	"C_EngineR",
+	"C_Tail",
+	"C_WingTipR",
+	"C_WingTipL",
+	"C_WingL",
+	"C_WingR"
+  ],
+
+  "WingTrails": [
+    "TrailL",
+    "TrailR"
+  ],
+
+  "TargetType": "Bomber",
+  "TargetCenter": "Radar",
+  "Signature": {
+    "Infrared": [
+      {"Angle": 0, "Signature": 1.0},
+      {"Angle": 90, "Signature": 1.0},
+      {"Angle": 180, "Signature": 1.0}
+    ],
+    "Radar": [
+      {"Angle": 0, "Signature": 1.0},
+      {"Angle": 90, "Signature": 1.0},
+      {"Angle": 180, "Signature": 1.0}
+    ],
+    "Radiation": 0.5,
+    "RadiationFOV": 60.0,
+    "Visual": 1
+  },
+
+  "RWRCodes": "Sentry",
+  "Radar": {
+    "Name": "Sentry",
+    "MountPoint": "Radar",
+    "Domain": "All",
+    "MaxRange": 250000.0,
+    "Detectability": 1.0,
+    "EffectiveRange": 220000.0,
+    "FieldOfView": 180.0
+  },
+
+  "Countermeasures": {
+    "Flares": 500,
+    "Chaff": 100,
+    "FireDelay": 0.1,
+    "LaunchSpeed": 150,
+    "FlareHardpoints": ["CMLauncher1", "CMLauncher2", "CMLauncher3", "CMLauncher4"],
+    "ChaffHardpoints": ["CMLauncher1", "CMLauncher2", "CMLauncher3", "CMLauncher4"]
+  },
+
+  "FlybyFocus": "FlybyFocus",
+  "MinCamDistance": 25,
+
+  "PilotSeats": [ "Pilot", "WSO", "Passenger.001", "Passenger.002", "Passenger.003", "Passenger.004", "Passenger.005", "Passenger.006", "Passenger.007", "Passenger.008", "Passenger.009", "Passenger.010", "Passenger.011", "Passenger.012", "Passenger.013", "Passenger.014", "Passenger.015", "Passenger.016" ],
+  "CanopyMeshes": [],
+
+  "Lights": [
+    {
+      "Name": "SolidGreenNav",
+      "AttachTo": "NavLightGreenL",
+      "Color": [35, 255, 80],
+      "PixelSize": 5,
+      "VisibleAngle": 150
+    },
+    {
+      "Name": "SolidRedNav",
+      "AttachTo": "NavLightRedR",
+      "Color": [255, 80, 35],
+      "PixelSize": 5,
+      "VisibleAngle": 150
+    },
+    {
+      "Name": "SolidRedNav",
+      "AttachTo": "NavLightRed",
+      "Color": [255, 80, 35],
+      "PixelSize": 5,
+      "VisibleAngle": 150
+    },
+    {
+      "Name": "SolidWhiteNav",
+      "AttachTo": "NavLightWhite",
+      "Color": [255, 255, 255],
+      "PixelSize": 5,
+      "VisibleAngle": 130
+    },
+    {
+      "Name": "SolidWhiteNav",
+      "AttachTo": "NavLightWhite1",
+      "Color": [255, 255, 255],
+      "PixelSize": 5,
+      "VisibleAngle": 160
+    },
+    {
+      "Name": "SolidWhiteRNav",
+      "AttachTo": "NavLightWhiteR",
+      "Color": [255, 255, 255],
+      "PixelSize": 2,
+      "VisibleAngle": 130
+    },
+    {
+      "Name": "SolidCyanNav",
+      "AttachTo": "NavLightCyan",
+      "Color": [35, 255, 255],
+      "PixelSize": 5,
+      "VisibleAngle": 130
+    },
+    {
+      "Name": "SolidYellowLNav",
+      "AttachTo": "NavLightYellowL",
+      "Color": [255, 255, 35],
+      "PixelSize": 3,
+      "VisibleAngle": 130
+    },
+    {
+      "Name": "SolidYellowRNav",
+      "AttachTo": "NavLightYellowR",
+      "Color": [255, 255, 35],
+      "PixelSize": 3,
+      "VisibleAngle": 130
+    },
+    {
+      "Name": "SolidYellowL1Nav",
+      "AttachTo": "NavLightYellowL1",
+      "Color": [255, 255, 35],
+      "PixelSize": 3,
+      "VisibleAngle": 130
+    },
+    {
+      "Name": "SolidYellowR1Nav",
+      "AttachTo": "NavLightYellowR1",
+      "Color": [255, 255, 35],
+      "PixelSize": 3,
+      "VisibleAngle": 130
+    },
+  ],
+
+  "Physics": {
+    "EmptyWeightKg": 83915,
+    "InternalFuelWeightKg": 79590,
+
+    "AngularDrag": 8000000,
+    "CriticalAOA": 25,
+    "GroundedElevatorBoost": 5,
+
+    "MaxPitchRateDeg": 45,
+    "MaxYawRateDeg": 15,
+    "MaxRollRateDeg": 450,
+
+    "WingArea": 56.5,
+    "Wingspan": 13,
+
+    "StallSpeedCleanKt": 50,
+
+    "BrakeDeployTime": 100000,
+    "BrakeDrag": 0,
+
+    "MaxSpeedWet": 1681,
+    "MaxSpeedDry": 1481,
+
+    "GLimits": [
+      {"Knots": 0, "G": 5.0},
+      {"Knots": 560, "G": 25.0},
+      {"Knots": 1060, "G": 50.0}
+    ]
+  },
+
+  "Engines": [
+    {
+      "Name": "TF33",
+      "DisplayName": "TF33-PW-100A",
+      "ExternalAudioEvent": "event:/Engines/J79",
+      "DistantAudioEvent:": "event:/Engines/Distant/Fighter",
+
+      "FuelEfficiency": 8,
+      "FuelEfficiencyAB": 2,
+      "AltitudeEfficiency": 2.3,
+
+      "MilThrust": 2456000,
+      "ABThrust": 2552000,
+
+      "HasAfterburner": true,
+      "TimeToFullThrottle": 6.0,
+      "StartupTime": 12.0,
+
+      "Instances": [
+        {
+          "Name": "Left",
+          "XOffset": -0.0,
+          "Effects": [
+            {
+              "AttachTo": "EngineFXL",
+              "EffectPath": "Effects/Engines/AfterburningEngine",
+              "NozzleInterior": "NozzleIntL",
+              "BurnerMinScale": 2.0,
+              "BurnerMaxScale": 3.0
+            }
+          ]
+        },
+        {
+          "Name": "Left1",
+          "XOffset": -0.0,
+          "Effects": [
+            {
+              "AttachTo": "EngineFXL1",
+              "EffectPath": "Effects/Engines/AfterburningEngine",
+              "NozzleInterior": "NozzleIntL1",
+              "BurnerMinScale": 2.0,
+              "BurnerMaxScale": 3.0
+            }
+          ]
+        },
+        {
+          "Name": "Right",
+          "XOffset": 0.0,
+          "Effects": [
+            {
+              "AttachTo": "EngineFXR",
+              "EffectPath": "Effects/Engines/AfterburningEngine",
+              "NozzleInterior": "NozzleIntR",
+              "BurnerMinScale": 2.0,
+              "BurnerMaxScale": 3.0
+            }
+          ]
+        },
+        {
+          "Name": "Right1",
+          "XOffset": 0.0,
+          "Effects": [
+            {
+              "AttachTo": "EngineFXR1",
+              "EffectPath": "Effects/Engines/AfterburningEngine",
+              "NozzleInterior": "NozzleIntR1",
+              "BurnerMinScale": 2.0,
+              "BurnerMaxScale": 3.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "FlapSpeed": 10,
+  "FlapStates": [
+    {
+      "Name": "Landing",
+      "StallSpeedKt": 100,
+      "AOABoost": -0.25,
+      "Drag": 0.0,
+      "Angle": 10,
+      "MaxSpeedKt": 300,
+      "MinNozzleAngle": 0
+    }
+  ],
+
+  "FuselageHP": 900,
+  "CriticalHP": 480,
+
+  "HideMeshesOnDestroy": [],
+
+  "GibMeshes": [],
+
+  "DamageEffects": [
+    {
+      "EffectPath": "Effects/Damage/LongSmokeTrail",
+      "SpawnLocation": "",
+      "AttachToParent": true,
+
+      "SpawnChance": 1,
+      "SpawnEffectAtImpact": false,
+
+      "TriggerWithPercent": true,
+      "TriggerPercent": 0.9
+    }
+  ],
+
+  "FireFX": "Effects/Damage/ShortFireTrail",
+  "AirExplosionFX": "Effects/Explosion/ExplosionGroundMedium",
+  "GroundExplosionFX": "Effects/Explosion/ExplosionGroundMedium",
+  "WaterExplosionFX": "Effects/Explosion/ExplosionGroundMedium",
+
+    "DamageableParts": [
+    {
+      "Name": "WingTipLeft",
+      "Hp": 50,
+      "Mass": 5000,
+      "BreakImpulse": 10,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "",
+      "VisualMesh": "WingTipL",
+      "ColliderMesh": "C_WingTipL",
+      "Collateral": [ 
+	    "EngineL1"
+	  ],
+      "PhysicsDamage": [
+        {"Wing": "WingLeft", "WingAreaDamage": 12.0},
+        {"Control": "Roll", "ControlDamage": 0.5},
+      ],
+      "DestroyTrails": [ "TrailL" ],
+    },
+    {
+      "Name": "WingTipRight",
+      "Hp": 50,
+      "Mass": 5000,
+      "BreakImpulse": 10,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "",
+      "VisualMesh": "WingTipR",
+      "ColliderMesh": "C_WingTipR",
+      "Collateral": [ 
+	    "EngineR1"
+	  ],
+      "PhysicsDamage": [
+        {"Wing": "WingLeft", "WingAreaDamage": 12.0},
+        {"Control": "Roll", "ControlDamage": 0.5},
+      ],
+      "DestroyTrails": [ "TrailR" ],
+    },
+    {
+      "Name": "WingLeft",
+      "Hp": 100,
+      "Mass": 7000,
+      "BreakImpulse": 25,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "WingTipLeft",
+      "VisualMesh": "WingL",
+      "ColliderMesh": "C_WingL",
+      "Collateral": [
+        "EngineL1",
+        "EngineL",
+        "WingTipLeft"
+      ],
+      "PhysicsDamage": [
+        {"Wing": "WingLeft", "WingAreaDamage": 8.0},
+        {"Control": "Pitch", "ControlDamage": 0.5},
+        {"Control": "Roll", "ControlDamage": 1.0}
+      ]
+    },
+    {
+      "Name": "WingRight",
+      "Hp": 100,
+      "Mass": 7000,
+      "BreakImpulse": 25,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "WingTipRight",
+      "VisualMesh": "WingR",
+      "ColliderMesh": "C_WingR",
+      "Collateral": [
+        "EngineR1",
+        "EngineR",
+        "WingTipRight"
+      ],
+      "PhysicsDamage": [
+        {"Wing": "WingLeft", "WingAreaDamage": 8.0},
+        {"Control": "Pitch", "ControlDamage": 0.5},
+        {"Control": "Roll", "ControlDamage": 1.0}
+      ]
+    },
+    {
+      "Name": "EngineL1",
+      "Hp": 40,
+      "Mass": 1500,
+      "BreakImpulse": 15,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "",
+      "VisualMesh": "EngineL1",
+      "ColliderMesh": "C_EngineL1",
+      "Collateral": [ 
+	    "NozzleIntL1"
+	  ],
+      "PhysicsDamage": [ ],
+      "DestroyEngines": [
+        {"Engine": "TF33", "Instance": "Left1"}
+      ]
+    },
+    {
+      "Name": "EngineR1",
+      "Hp": 40,
+      "Mass": 1500,
+      "BreakImpulse": 15,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "",
+      "VisualMesh": "EngineR1",
+      "ColliderMesh": "C_EngineR1",
+      "Collateral": [ 
+	    "NozzleIntR1"
+	  ],
+      "PhysicsDamage": [ ],
+      "DestroyEngines": [
+        {"Engine": "TF33", "Instance": "Right1"}
+      ]
+    },
+    {
+      "Name": "EngineL",
+      "Hp": 40,
+      "Mass": 1500,
+      "BreakImpulse": 15,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "",
+      "VisualMesh": "EngineL",
+      "ColliderMesh": "C_EngineL",
+      "Collateral": [ 
+	    "NozzleIntL"
+	  ],
+      "PhysicsDamage": [ ],
+      "DestroyEngines": [
+        {"Engine": "TF33", "Instance": "Left"}
+      ]
+    },
+    {
+      "Name": "EngineR",
+      "Hp": 40,
+      "Mass": 1500,
+      "BreakImpulse": 15,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "",
+      "VisualMesh": "EngineR",
+      "ColliderMesh": "C_EngineR",
+      "Collateral": [ 
+	    "NozzleIntR"
+	  ],
+      "PhysicsDamage": [ ],
+      "DestroyEngines": [
+        {"Engine": "TF33", "Instance": "Right"}
+      ]
+    },
+    {
+      "Name": "ElevatorLTip",
+      "Hp": 30,
+      "Mass": 450,
+      "BreakImpulse": 10,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "ElevatorTipL",
+      "ColliderMesh": "C_ElevatorTipL",
+      "PhysicsDamage": [
+        {"Control": "Pitch", "ControlDamage": 0.5},
+        {"Control": "Roll", "ControlDamage": 0.25}
+      ]
+    },
+    {
+      "Name": "ElevatorRTip",
+      "Hp": 30,
+      "Mass": 450,
+      "BreakImpulse": 10,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "ElevatorTipR",
+      "ColliderMesh": "C_ElevatorTipR",
+      "PhysicsDamage": [
+        {"Control": "Pitch", "ControlDamage": 0.5},
+        {"Control": "Roll", "ControlDamage": 0.25}
+      ]
+    },
+    {
+      "Name": "Tail",
+      "Hp": 70,
+      "Mass": 1200,
+      "BreakImpulse": 10,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "",
+      "VisualMesh": "Tail",
+      "ColliderMesh": "C_Tail",
+      "PhysicsDamage": [
+        {"Wing": "StabilizerVertical", "WingAreaDamage": 2.5},
+        {"Control": "Yaw", "ControlDamage": 1.0}
+      ]
+    },
+    {
+      "Name": "BackFuselage",
+      "Hp": 180,
+      "Mass": 5000,
+      "BreakImpulse": 20,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "",
+      "VisualMesh": "BackFuselage",
+      "ColliderMesh": "C_BackFuselage",
+      "Collateral": [ 
+	    "Tail",
+	    "ElevatorTipR",
+	    "ElevatorTipL",
+		"Donut thing",
+	  ],
+      "PhysicsDamage": [
+        {"Control": "Pitch", "ControlDamage": 1.0},
+        {"Control": "Roll", "ControlDamage": 1.0},
+        {"Control": "Yaw", "ControlDamage": 1.0}
+      ]
+    },
+    {
+      "Name": "FrontFuselage",
+      "Hp": 150,
+      "Mass": 3500,
+      "BreakImpulse": 20,
+      "ContributesDamage": true,
+      "IsCritical": true,
+      "ChildPart": "",
+      "VisualMesh": "FrontFuselage",
+      "ColliderMesh": "C_FrontFuselage",
+      "Collateral": [ 
+	    "Pilot",
+	    "WSO",
+	    "Passenger.001",
+	    "Passenger.002",
+	    "Passenger.003",
+	    "Passenger.004"
+	  ],
+      "PhysicsDamage": [
+        {"Control": "Pitch", "ControlDamage": 1.0},
+        {"Control": "Roll", "ControlDamage": 1.0},
+        {"Control": "Yaw", "ControlDamage": 1.0}
+      ]
+    }
+  ],
+
+  "Gun": {
+    "Weapon": "Zoisite TLS",
+    "Barrels": [
+      {"Barrel": "Barrel", "FirePoint": "Barrel"}
+    ]
+  },
+
+  "Stations": [
+    {
+      "Number": 1,
+      "PylonMesh": "Pylon1",
+      "AttachPoint": "Station1",
+      "FireOrder": 1,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 2,
+      "PylonMesh": "Pylon2",
+      "AttachPoint": "Station2",
+      "FireOrder": 3,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 3,
+      "PylonMesh": "Pylon3",
+      "AttachPoint": "Station3",
+      "FireOrder": 5,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 4,
+      "PylonMesh": "Pylon4",
+      "AttachPoint": "Station4",
+      "FireOrder": 7,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 5,
+      "PylonMesh": "Pylon5",
+      "AttachPoint": "Station5",
+      "FireOrder": 9,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 6,
+      "PylonMesh": "Pylon6",
+      "AttachPoint": "Station6",
+      "FireOrder": 10,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 7,
+      "PylonMesh": "Pylon7",
+      "AttachPoint": "Station7",
+      "FireOrder": 8,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 8,
+      "PylonMesh": "Pylon8",
+      "AttachPoint": "Station8",
+      "FireOrder": 6,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 9,
+      "PylonMesh": "Pylon9",
+      "AttachPoint": "Station9",
+      "FireOrder": 4,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 10,
+      "PylonMesh": "Pylon10",
+      "AttachPoint": "Station10",
+      "FireOrder": 2,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 11,
+      "PylonMesh": "Pylon11",
+      "AttachPoint": "Station11",
+      "FireOrder": 11,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 12,
+      "PylonMesh": "Pylon12",
+      "AttachPoint": "Station12",
+      "FireOrder": 12,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 13,
+      "PylonMesh": "Pylon13",
+      "AttachPoint": "Station13",
+      "FireOrder": 13,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 14,
+      "PylonMesh": "Pylon14",
+      "AttachPoint": "Station14",
+      "FireOrder": 14,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+    "Name": "AGM114F",
+    "DisplayName": "AGM-114F Hellfire",
+    "Description": "Beam-Riding ATGM.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/agm114/agm-114f.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 47.5,
+    "Length": 1.63,
+    "Diameter": 0.178,
+    "Drag": 0.015,
+	
+  "MotorStages": [
+    {
+      "Duration": 3.0,
+      "Delay": 0.0,
+      "Thrust": 6.83,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Laser",
+    "Navigation": "Loft",
+    "LoftAngleMax": 25.0,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 5.01,
+    "MaxG": 16,
+    "MaxRange": 9000,
+    "EffectiveRange": 8500,
+    "SeekerDelay": 0.20,
+    "SeekerFOV": 80,
+    "MaxTurnRate": 20,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50,
+    "CountermeasureRate": 0.7
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 7.0,
+    "ImpactDamage": 500,
+	"ImpactPenetration": 36,
+	"SplashPenetration": 0,
+    "SplashDamage": 30,
+    "Force": 1500.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 45
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

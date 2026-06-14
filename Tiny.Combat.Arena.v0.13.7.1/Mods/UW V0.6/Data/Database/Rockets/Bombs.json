@@ -1,0 +1,18 @@
+[
+  {
+    "Name": "BL755",
+    "DisplayName": "BL755",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "The BL755 is a British Anti-tank clusterbomb. It was made to be used on low-level attacks against Soviet armoured opponents, specifically Shilka's.",
+    "Tactics": "Dropping these on lightly to medium armored targets in groups at low altitude is where they are best."
+  },
+  {
+    "Name": "IBL755",
+    "DisplayName": "IBL755",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "The IBL755 is a variant of the BL755 where it had small parachutes added to the bomblets for better probability of hitting roof armor.",
+    "Tactics": "Same as the BL755 however, it has more pen and spread."
+  }
+]

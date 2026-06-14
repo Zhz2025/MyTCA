@@ -1,0 +1,157 @@
+{
+  "Name": "mroland2",
+  "ModelPath": "assets/tsc/vehicles/nato/mroland.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 250,
+  "Armor": 3,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "SAM",
+  "IsStatic": false,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.4} ],
+    "Radar": [ {"Angle": 0, "Signature": 500} ],
+    "Radiation": 1,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 6.7,
+    "Width": 2.6,
+    "Length": 4.8
+  },
+  "Movement": {
+    "MaxSpeed": 20,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Sensors": [
+    {
+      "Name": "SAG-MPDR-16",
+      "MountPoint": "MPDR16",
+      "Domain": "Air",
+      "MaxRange": 21000,
+      "EffectiveRange": 14000,
+      "MinAltitude": 20,
+      "Detectability": 1.0,
+      "FieldOfView": 36
+    },
+    {
+      "Name": "Thompson-CSF-Domino-30",
+      "MountPoint": "CSF30",
+      "Domain": "Air",
+      "MaxRange": 16000,
+      "EffectiveRange": 12000,
+      "MinAltitude": 9,
+      "Detectability": 1.1,
+      "FieldOfView": 50
+    },
+  ],
+  "Spinners": [
+    {
+      "PartName": "SRadar",
+      "Speed": [0, 270, 0]
+    }
+	],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+	{
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "Roland2",
+        "FireDelay": 15,
+        "LaunchSpeed": 3,
+        "ReloadTime": 8,
+        "ReloadCount": 5,
+        "HideMunition": true
+      },
+      "Model": {
+        "TurretParent": "hull",
+        "TurretAzimuth": "turret",
+        "TurretElevation": "Rails",
+        "LauncherMounts": ["Fire1", "Fire2"]
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 2,
+        "PassiveResponseTime": 5,
+        "MaxRange": 11500,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+          "AimTimeMin": 1,
+          "AimTimeMax": 5
+      },
+      "Motion": {
+        "ElevationSpeed": 60,
+        "Elevation": 80,
+        "Depression": 0,
+        "TraverseSpeed": 70,
+        "IsTraverseLimited": false
+      }
+	},
+    {
+      "Weapon": "DUMMYGUN",
+      "Model": {
+        "TurretParent": "hull",
+        "TurretAzimuth": "turret",
+        "TurretElevation": "TRadar",
+        "Barrels": [
+          {"Barrel": "TRadar", "FirePoint": "CSF30"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 40,
+        "Elevation": 80,
+        "Depression": 5,
+        "TraverseSpeed": 0,
+        "IsTraverseLimited": true,
+        "LeftLimit": 0,
+        "RightLimit": 0
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 2,
+        "MaxRange": 16000,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 99998,
+        "AimTimeMax": 99999
+      },
+      "Error": { },
+      "Recoil": {}
+    }
+  ]
+}

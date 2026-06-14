@@ -1,0 +1,65 @@
+{
+    "Name": "AAM-N-8",
+    "DisplayName": "AAM-N-8 Diamondback",
+    "Description": "Medium range IR guided missile. 0.75 kiloton nuclear warhead.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim9/diamondback.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 385.6,
+    "Length": 3.75,
+    "Diameter": 0.305,
+    "Drag": 0.025,
+	
+  "MotorStages": [
+    {
+      "Duration": 3.0,
+      "Delay": 0.0,
+      "Thrust": 44.48,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 20.0,
+      "Delay": 3.0,
+      "Thrust": 8.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 13,
+    "MaxRange": 40000,
+    "EffectiveRange": 13500,
+    "SeekerDelay": 0.8,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 1.8
+  },
+  "Warhead": {
+    "ArmTime": 4.0,
+    "BlastRadius": 390.0,
+    "ImpactDamage": 20000,
+    "SplashDamage": 800,
+    "SplashPenetration": 14,
+    "Force": 4500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 50.0,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "assets/mod/fx/2ktab.prefab",
+    "Ground": "assets/mod/fx/2ktab.prefab",
+    "Water": "assets/mod/fx/2ktab.prefab",
+    "CraterSize": "Huge"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.3,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

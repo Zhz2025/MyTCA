@@ -1,0 +1,330 @@
+[
+  {
+    "Name": "M163",
+    "DisplayName": "M163 VADS",
+    "Category": "AirDefense",
+    "Filter": "Gun",
+    "Description": "Anti-aircraft adaptation of the M113 chassis utilizing an M61 typically mounted on aircraft. The M163 was designed to operate in tandem with the IR SAM equipped M48.",
+    "Tactics": "Rapid fire SPAA are extremely deadly up close, but their effectiveness rapidly falls off with distance. It's best to stay out of range of these when possible.\n\nLonger ranged and guided weapons are the safest way to dispatch SPAA."
+  },
+  {
+    "Name": "M247",
+    "DisplayName": "M247 Sergeant York",
+    "Category": "AirDefense",
+    "Filter": "Gun",
+    "Description": "Medium caliber SPAAG with twin 40mm bofors cannons. Good range for its rate of fire.",
+    "Tactics": "Mid caliber AAA is dangerous to slow, bomb laden, or otherwise non maneuvering targets if you approach too closely. The high volume of fire these systems can produce while collaborating is not to be taken lightly."
+  },
+  {
+    "Name": "M48Chap",
+    "DisplayName": "M48",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A tracked surface to air missile carrier based on an M548 tracked carrier, which in turn was based on the M113 chassis. It's equipped with the quad-railed M54 launcher designed for the MIM-72. The M48 was designed to operate in tandem with the gatling gun equipped M163.",
+    "Tactics": "The M48 has a very short effective range due to short lived motor on its AIM-9 derived missile."
+  },
+  {
+    "Name": "M727",
+    "DisplayName": "M727 HAWK",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A tracked surface to air missile carrier based on an M548 tracked carrier, which in turn was based on the M113 chassis. It's equipped with the triple-railed launcher designed for the MIM-23. The M727 was designed to provide mobile air cover for armored columns.",
+    "Tactics": "The MIM-23 is a medium-range radar guided SAM that possesses high effectiveness against bomb-laden strike jets. Agility, terrain masking, and range can mitigate the danger of this system."
+  },
+  {
+    "Name": "M727B",
+    "DisplayName": "M727 I-HAWK",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A tracked surface to air missile carrier based on an M548 tracked carrier, which in turn was based on the M113 chassis. It's equipped with the triple-railed launcher designed for the MIM-23. The M727 was designed to provide mobile air cover for armored columns.",
+    "Tactics": "The MIM-23 is a medium-range radar guided SAM that possesses high effectiveness against bomb-laden strike jets. Agility, terrain masking, and range can mitigate the danger of this system."
+  },
+  {
+    "Name": "M727C",
+    "DisplayName": "M727 ECCM-HAWK",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A tracked surface to air missile carrier based on an M548 tracked carrier, which in turn was based on the M113 chassis. It's equipped with the triple-railed launcher designed for the MIM-23. The M727 was designed to provide mobile air cover for armored columns.",
+    "Tactics": "The MIM-23 is a medium-range radar guided SAM that possesses high effectiveness against bomb-laden strike jets. Agility, terrain masking, and range can mitigate the danger of this system."
+  },
+  {
+    "Name": "M727D",
+    "DisplayName": "M727 IR-HAWK",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A tracked surface to air missile carrier based on an M548 tracked carrier, which in turn was based on the M113 chassis. It's equipped with the triple-railed launcher designed for the MIM-23. The M727 was designed to provide mobile air cover for armored columns.",
+    "Tactics": "Infrared guiding MIM-23D variant to be used against tricky targets that are otherwise unable to be effectively engaged by radar missiles."
+  },
+  {
+    "Name": "Mk4A",
+    "DisplayName": "Land Terrier A",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Twin rail land-based RIM-2A Terrier launcher on a wheeled chassis.",
+    "Tactics": "RIM-2A is an early, but still respectable SAM in its own right, but suffers from mediocre range and tracking abilities."
+  },
+  {
+    "Name": "Mk4D",
+    "DisplayName": "Land Terrier D",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Twin rail land-based RIM-2D Terrier launcher on a wheeled chassis.",
+    "Tactics": "RIM-2D is a major upgrade from the RIM-2A. A proper long-range SAM in its own right."
+  },
+  {
+    "Name": "Mk4F",
+    "DisplayName": "Land Terrier F",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Twin rail land-based RIM-2F Terrier launcher on a wheeled chassis.",
+    "Tactics": "RIM-2F is yet another major upgrade from the RIM-2D. Very dangerous both at range, and closer up."
+  },
+  {
+    "Name": "mroland1",
+    "DisplayName": "Marder Roland 1",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A tracked surface to air missile carrier based on the German Marder tracked carrier. It's equipped with a twin-tube Roland SAM with search and tracking radars.",
+    "Tactics": "The Roland is a short-range command guided SAM that has good performance against low-level strike aircraft."
+  },
+  {
+    "Name": "mroland2",
+    "DisplayName": "Marder Roland 2",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A tracked surface to air missile carrier based on the German Marder tracked carrier. It's equipped with a twin-tube Roland SAM with search and tracking radars.",
+    "Tactics": "The Roland is a short-range radar guided SAM that has good performance against low-level strike aircraft."
+  },
+  {
+    "Name": "mroland3",
+    "DisplayName": "Marder Roland 3",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A tracked surface to air missile carrier based on the German Marder tracked carrier. It's equipped with a twin-tube Roland SAM with search and tracking radars.",
+    "Tactics": "The Roland is a short-range radar guided SAM that has good performance against low-level strike aircraft."
+  },
+  {
+    "Name": "M2ADATS",
+    "DisplayName": "ADATS M2 Bradley",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Combination SAM and SPAAG system for close-range air defense.",
+    "Tactics": "The ADATS missile provides a highly capable missile weapon against both air and surface targets, while the rapid-fire 25mm cannon provides some close-in anti air work when the missile tubes are empty. Keep your distance to prevent being caught by the missiles."
+  },
+  {
+    "Name": "M901A",
+    "DisplayName": "Patriot MIM-104",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Long-range highly capable SAM launcher.",
+    "Tactics": "High speed, long range, command guided anti-air missile system. Very advanced, agile, and without major blindspots while launching. Extreme care is advised when approaching this system.\n\nNotable disability of engaging tactical ballistic missiles."
+  },
+  {
+    "Name": "M901B",
+    "DisplayName": "Patriot PAC-1",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Long-range highly capable SAM launcher.",
+    "Tactics": "High speed, long range, command guided anti-air missile system. Very advanced, agile, and without major blindspots while launching. Extreme care is advised when approaching this system.\n\nPatriot Advanced Capability 1 (PAC-1) upgrade improves launcher elevation, performance against low flying and ballistic threats, and improves range with a new loft profile."
+  },
+  {
+    "Name": "M901C",
+    "DisplayName": "Patriot PAC-2",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Long-range highly capable SAM launcher.",
+    "Tactics": "High speed, long range, command guided anti-air missile system. Very advanced, agile, and without major blindspots while launching. Extreme care is advised when approaching this system.\n\nPatriot Advanced Capability 2 (PAC-2) upgrade gives better low RCS target acquisition, better missile agility, a larger warhead, and a more powerful motor for even longer range and speed."
+  },
+  {
+    "Name": "ShilkaM3",
+    "DisplayName": "Shilka M3",
+    "Category": "AirDefense",
+    "Filter": "Gun",
+    "Description": "Updated version of the fearsome Shilka with an accurate radar guided gun.",
+    "Tactics": "Rapid fire SPAA are extremely deadly up close, but their effectiveness rapidly falls off with distance. It's best to stay out of range of these when possible.\n\nLonger ranged and guided weapons are the safest way to dispatch SPAA."
+  },
+  {
+    "Name": "SA-19",
+    "DisplayName": "2S6 \"SA-19\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "The 2K22 \"Tunguska\" is a combination SAM and SPAAG system for close-range air defense.",
+    "Tactics": "The 9M311 \"SA-19\" command-guided SAM is a short-range highly agile missile that cannot be fooled by countermeasures, but lacks in high speed tracking performance, so keep a high relative speed away from the missile to prevent it from tracking you. The gun system is very dangerous closer in, so guided weapons are recommended for attacking these."
+  },
+  {
+    "Name": "ZSU57",
+    "DisplayName": "ZSU-57-2",
+    "Category": "AirDefense",
+    "Filter": "Gun",
+    "Description": "Basic air defense with a heavy punch and fragmentation rounds. These guns are highly inaccurate and used mostly for area denial.",
+    "Tactics": "While they have a slow rate of fire, the twin 57mm cannons can be devastating if they explode near a target. Due to the timed fuzing, it is possible to safely fly under the flak fire. The turret is manually aimed and operated, resulting in poor tracking and an inability to track fast moving targets.\n\nLonger ranged and guided weapons are the safest way to dispatch SPAA."
+  },
+  {
+    "Name": "SA2Launcher",
+    "DisplayName": "S-75 \"SA-2A\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V750 \"SA-2A\".",
+    "Tactics": "The V750 is a long-range radar guided SAM that trades maneuvering performance for high speed and range, meaning it's difficult to bleed it of energy outside of very long distances. Staying low (below 3000 meters) is a highly effective tactic against this anti-bomber weapon."
+  },
+  {
+    "Name": "SA-2B",
+    "DisplayName": "S-75 \"SA-2B\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V750VN \"SA-2B\".",
+    "Tactics": "The V750VN is a long-range radar guided SAM that trades maneuvering performance for high speed and range, meaning it's difficult to bleed it of energy outside of very long distances. Staying low (below 3000 meters) is a highly effective tactic against this anti-bomber weapon. Improved booster and seeker performance."
+  },
+  {
+    "Name": "SA-2C",
+    "DisplayName": "S-75 \"SA-2C\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V750VM \"SA-2C\".",
+    "Tactics": "The V750VM is a long-range radar guided SAM that trades maneuvering performance for high speed and range, meaning it's difficult to bleed it of energy outside of very long distances. Staying low (below 1000 meters) is a highly effective tactic against this anti-bomber weapon. Reduced minimum altitude restriction and camoflauge."
+  },
+  {
+    "Name": "SA-2D",
+    "DisplayName": "S-75 \"SA-2D\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V755 \"SA-2D\".",
+    "Tactics": "The V755 is a long-range radar guided SAM that trades maneuvering performance for high speed and range, meaning it's difficult to bleed it of energy outside of very long distances. Staying low (below 1000 meters) is a highly effective tactic against this anti-bomber weapon. Improved seeker, motor, and turning performance."
+  },
+  {
+    "Name": "SA-2E",
+    "DisplayName": "S-75 \"SA-2E\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V755U \"SA-2E\".",
+    "Tactics": "The V755 is a long-range radar guided SAM that trades maneuvering performance for high speed and range, meaning it's difficult to bleed it of energy outside of very long distances. Staying low (below 100 meters) is a highly effective tactic against this anti-bomber weapon. Better countermeasure rejection and vastly lowered minimum altitude restriction."
+  },
+  {
+    "Name": "SA-2F",
+    "DisplayName": "S-75 \"SA-2F\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V759 \"SA-2F\".",
+    "Tactics": "The V759 is a long-range radar guided SAM that trades maneuvering performance for high speed and range, meaning it's difficult to bleed it of energy outside of very long distances. Staying low (below 50 meters) is a highly effective tactic against this anti-bomber weapon. Much better kinematic performance and countermeasure rejection, alongside very low engagement floor for an SA-2."
+  },
+  {
+    "Name": "SA-5A",
+    "DisplayName": "S-200 \"SA-5A\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V860 \"SA-5A\".",
+    "Tactics": "Staying low and within the 23km minimum range is an effective tactic against this strategic weapon system."
+  },
+  {
+    "Name": "SA-5B",
+    "DisplayName": "S-200V \"SA-5B\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V860V \"SA-5B\".",
+    "Tactics": "Staying low and within the 23km minimum range is an effective tactic against this strategic weapon system.\n\nEnhanced speed and range over base model."
+  },
+  {
+    "Name": "SA-5B1",
+    "DisplayName": "S-200M \"SA-5B1\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V880 \"SA-5B1\".",
+    "Tactics": "Staying low and within the 17km minimum range is an effective tactic against this strategic weapon system.\n\nImproved minimum range and agility while also massively improving speed and range."
+  },
+  {
+    "Name": "SA-3A",
+    "DisplayName": "S-125 \"SA-3A\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V600 \"SA-3A\".",
+    "Tactics": "The V600 is a short-medium-range radar guided SAM that leads a dichotomy with its larger older sister, the SA-2. The SA-3 is primarily aimed at targeting tactical aircraft that could pose a threat against SA-2 sites, and providing short-medium distance cover for airbases that do not require heavy and complicated liquid-fueled SA-2s. Keeping your distance, and practicing out-maneuvering the missile is crucial to avoid losing your plane."
+  },
+  {
+    "Name": "SA-3B",
+    "DisplayName": "S-125 \"SA-3B\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V601 \"SA-3B\".",
+    "Tactics": "The V601 is a medium-range radar guided SAM that leads a dichotomy with its larger older sister, the SA-2. The SA-3 is primarily aimed at targeting tactical aircraft that could pose a threat against SA-2 sites, and providing medium distance cover for airbases that do not require heavy and complicated liquid-fueled SA-2s. Keeping your distance, and practicing out-maneuvering the missile is crucial to avoid losing your plane."
+  },
+  {
+    "Name": "SA-6A",
+    "DisplayName": "Kub \"SA-6A\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Mobile TEL for firing 3M9 Kub SAMs.",
+    "Tactics": "The SA-6 Gainful is a medium-long range radar guided SAM with a ramjet sustainer for incredibly high speed interceptions. It grows in performance the further away you are from the launcher, so keep low when you approach one of these systems."
+  },
+  {
+    "Name": "SA-6B",
+    "DisplayName": "Kub \"SA-6B\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Mobile TEL for firing 3M9M1 Kub SAMs.",
+    "Tactics": "The SA-6 Gainful is a medium-long range radar guided SAM with a ramjet sustainer for incredibly high speed interceptions. It grows in performance the further away you are from the launcher, so keep low when you approach one of these systems.\nLonger range and tracking abilities compared to base Kub."
+  },
+  {
+    "Name": "SA-6C",
+    "DisplayName": "Kub \"SA-6C\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Mobile TEL for firing 3M9M3 Kub SAMs.",
+    "Tactics": "The SA-6 Gainful is a medium-long range radar guided SAM with a ramjet sustainer for incredibly high speed interceptions. It grows in performance the further away you are from the launcher, so keep low when you approach one of these systems.\nFurther improved range, speed, and tracking abilities."
+  },
+  {
+    "Name": "SA-8B",
+    "DisplayName": "Osa M1 \"SA-8B\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Mobile TELAR for firing 9M33M2 Osa SAMs.",
+    "Tactics": "The SA-8B Gecko is an amphibious mobile point-defense SAM system designed to protect SAM sites and mechanized divisions. Its six 9M33 missiles are highly agile and decently fast, but fall off fast with range and altitude.\n\nThe M1 variant has six containerized improved 9M33M2 missiles and side view windows for the driver."
+  },
+  {
+    "Name": "SA-10A",
+    "DisplayName": "S-300P \"SA-10A\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Mobile 5P85 TEL for firing 5V55K SAMs.",
+    "Tactics": "S-300P is a highly capable mobile launcher for firing the long range 5V55K radar guided SAM.\n\nThe missile and radar combination is extremely effective against long and medium range targets, but has significant blind zones near the launcher at low altitudes. Utilizing terrain is highly advantageous against this platform."
+  },
+  {
+    "Name": "SA-10B",
+    "DisplayName": "S-300PS \"SA-10B\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Mobile 5P85S TEL for firing 5V55R SAMs.",
+    "Tactics": "S-300PS is a highly capable mobile launcher for firing the long range 5V55R radar guided SAM.\n\nThe missile and radar combination is extremely effective against long and medium range targets, but has significant blind zones near the launcher at low altitudes. Utilizing terrain is highly advantageous against this platform.\n\nImproved range and speed over its predecessor."
+  },
+  {
+    "Name": "SA-10C",
+    "DisplayName": "S-300PM \"SA-10C\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Mobile 5P85S TEL for firing 5V55RM SAMs.",
+    "Tactics": "S-300PM is a highly capable mobile launcher for firing the long range 5V55RM radar guided SAM.\n\nThe missile and radar combination is extremely effective against long and medium range targets, but has significant blind zones near the launcher at low altitudes. Utilizing terrain is highly advantageous against this platform.\n\nFurther improved range and speed, along with a larger warhead."
+  },
+  {
+    "Name": "SA-10D",
+    "DisplayName": "S-300PMU \"SA-10D\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Mobile 5P85S TEL for firing 48N6 SAMs.",
+    "Tactics": "S-300PMU is a highly capable mobile launcher for firing the long range 48N6 radar guided SAM.\n\nThe missile and radar combination is extremely effective against long and medium range targets, but has significant blind zones near the launcher at low altitudes. Utilizing terrain is highly advantageous against this platform.\n\nRedesigned missile and radar set provide extremely good abilities against small, agile targets, while dramatically improving the range of the system. Extreme care is advised when approaching this system."
+  },
+  {
+    "Name": "SA-11",
+    "DisplayName": "Buk \"SA-11\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "Mobile TEL for firing 3M38 SAMs.",
+    "Tactics": "The 2K12 launcher is backwards-compatible with 3M38 Buk missiles, with somewhat decreased reaction times and responsiveness. The 3M38 Buk is a very high speed medium-range SAM for tactical engagements of every type of aircraft and missile target."
+  },
+  {
+    "Name": "SA9",
+    "DisplayName": "Strela-1 \"SA-9\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A BRDM-2 fitted with a launcher for the infrared guided Strela-1 missile.",
+    "Tactics": "The Strela is a fast missile and deadly at close range, but its IR seeker can be easily spoofed with flares."
+  }
+]

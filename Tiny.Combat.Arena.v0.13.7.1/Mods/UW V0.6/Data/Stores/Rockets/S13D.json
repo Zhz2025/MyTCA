@@ -1,0 +1,55 @@
+{
+    "Name": "S13D",
+    "DisplayName": "122mm S-13D",
+    "Description": "Soviet 122mm FAE rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/s13d.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 68.0,
+    "Length": 3.12,
+    "Diameter": 0.122,
+    "Drag": 0.002,
+    
+  "MotorStages": [
+    {
+      "Duration": 3.0,
+      "Delay": 0.0,
+      "Thrust": 12.9,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "None",
+    "MaxG": 0,
+    "MaxRange": 4000,
+    "EffectiveRange": 3000,
+    "SeekerDelay": 0.0,
+    "SeekerFOV": 0,
+    "MaxTurnRate": 0,
+    "SpeedMinimum": 10
+  },
+  "Warhead": {
+      "ArmTime": 0.1,
+      "BlastRadius": 30.0,
+      "ImpactDamage": 200,
+      "ImpactPenetration": 0,
+      "SplashPenetration": 0,
+      "SplashDamage": 400,
+      "Force": 9375.0,
+      "Fuze": "Impact"
+    },
+     "Effects": {
+    "Air": "Effects/Explosion/ExplosionGroundMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionGroundMedium",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.1,
+    "Deployed": "Extended",
+    "Retracted": "Retracted"
+  }
+}

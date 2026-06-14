@@ -1,0 +1,50 @@
+{
+    "Name": "R3S",
+    "DisplayName": "R-3S Atoll",
+    "Description": "Soviet reverse-engineered AIM-9B. Worse seeker and motor, but heavier warhead to compensate.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/atoll/r-3s.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 75.3,
+    "Length": 2.8,
+    "Diameter": 0.127,
+    "Drag": 0.05,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.7,
+      "Delay": 0.0,
+      "Thrust": 27.4,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 11,
+    "MaxRange": 11000,
+    "EffectiveRange": 925,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 56,
+    "MaxTurnRate": 6,
+    "SpeedOptimal": 500,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 4.00
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 13.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 170,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0,
+    "SelfDestruct": 21
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

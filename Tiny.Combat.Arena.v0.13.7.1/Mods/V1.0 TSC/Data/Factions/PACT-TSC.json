@@ -1,0 +1,305 @@
+{
+  "Name": "USSR",
+  "Coalition": "Red",
+  "DisplayName": "PACT - TSC",
+  "DisplayColor": [ 255, 94, 42 ],
+
+  "Formations": [
+    {
+      "Name": "Armor T64A",
+      "ShortName": "T-64A",
+      "DisplayName": "Armored - T-64A",
+      "Groups": [
+        {"Unit": "T64A", "Count": "4"},
+        {"Unit": "T64A", "Count": "4"},
+        {"Unit": "T64A", "Count": "4"},
+        {"Unit": "ZSU57", "Count": "1"},
+        {"Unit": "ZSU57", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor T64B",
+      "ShortName": "T-64B",
+      "DisplayName": "Armored - T-64B",
+      "Groups": [
+        {"Unit": "T64B", "Count": "4"},
+        {"Unit": "T64B", "Count": "4"},
+        {"Unit": "T64B", "Count": "4"},
+        {"Unit": "ShilkaM3", "Count": "1"},
+        {"Unit": "ShilkaM3", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor T80B",
+      "ShortName": "T-80B",
+      "DisplayName": "Armored - T-80B",
+      "Groups": [
+        {"Unit": "T80B", "Count": "4"},
+        {"Unit": "T80B", "Count": "4"},
+        {"Unit": "T80B", "Count": "4"},
+        {"Unit": "ShilkaM3", "Count": "1"},
+        {"Unit": "ShilkaM3", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor T80U",
+      "ShortName": "T-80U",
+      "DisplayName": "Armored - T-80U",
+      "Groups": [
+        {"Unit": "T80U", "Count": "4"},
+        {"Unit": "T80U", "Count": "4"},
+        {"Unit": "T80U", "Count": "4"},
+        {"Unit": "SA-19", "Count": "1"},
+        {"Unit": "BMP2", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "Armor T80UK",
+      "ShortName": "T-80UK",
+      "DisplayName": "Prototype - T-80UK",
+      "Groups": [
+        {"Unit": "T80UK", "Count": "4"},
+        {"Unit": "T80UK", "Count": "4"},
+        {"Unit": "T80UK", "Count": "4"},
+        {"Unit": "SA-19", "Count": "1"},
+        {"Unit": "BMD3", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "ArmorT72",
+      "ShortName": "T-72",
+      "DisplayName": "Armored - T-72",
+      "Groups": [
+        {"Unit": "T72", "Count": "3"},
+        {"Unit": "T72", "Count": "3"},
+        {"Unit": "ZSU57", "Count": "1"},
+        {"Unit": "ZSU57", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "ArmorT72A",
+      "ShortName": "T-72A",
+      "DisplayName": "Armored - T-72A",
+      "Groups": [
+        {"Unit": "T72A", "Count": "3"},
+        {"Unit": "T72A", "Count": "3"},
+        {"Unit": "ZSU57", "Count": "1"},
+        {"Unit": "ZSU57", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "ArmorT72AV",
+      "ShortName": "T-72AV",
+      "DisplayName": "Armored - T-72AV",
+      "Groups": [
+        {"Unit": "T72AV", "Count": "3"},
+        {"Unit": "T72AV", "Count": "3"},
+        {"Unit": "ShilkaM3", "Count": "1"},
+        {"Unit": "ShilkaM3", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "ArmorT72B",
+      "ShortName": "T-72B",
+      "DisplayName": "Armored - T-72B",
+      "Groups": [
+        {"Unit": "T72B", "Count": "2"},
+        {"Unit": "T72B1", "Count": "4"},
+        {"Unit": "ShilkaM3", "Count": "1"},
+        {"Unit": "ShilkaM3", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "ArmorT72BM",
+      "ShortName": "T-72BM",
+      "DisplayName": "Prototype - T-72BM",
+      "Groups": [
+        {"Unit": "T72BM", "Count": "3"},
+        {"Unit": "T72BM", "Count": "3"},
+        {"Unit": "SA-19", "Count": "1"},
+        {"Unit": "BMD3", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "Armor T-34-85M",
+      "ShortName": "T-34M",
+      "DisplayName": "Armored - T-34-85M",
+      "Groups": [
+        {"Unit": "T3485M", "Count": "3"},
+        {"Unit": "T3485M", "Count": "3"},
+        {"Unit": "ZSU57", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor T55A",
+      "ShortName": "T-55A",
+      "DisplayName": "Armored - T-55A",
+      "Groups": [
+        {"Unit": "T55A", "Count": "4"},
+        {"Unit": "T55A", "Count": "4"},
+        {"Unit": "T55A", "Count": "4"},
+        {"Unit": "ZSU57", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor T55AM1",
+      "ShortName": "T-55AM1",
+      "DisplayName": "Armored - T-55AM1",
+      "Groups": [
+        {"Unit": "T55AM1", "Count": "4"},
+        {"Unit": "T55AM1", "Count": "4"},
+        {"Unit": "T55AM1", "Count": "4"},
+        {"Unit": "ShilkaM3", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Armor T62",
+      "ShortName": "T-62",
+      "DisplayName": "Armored - T-62",
+      "Groups": [
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "ZSU57", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Mechanized BTR70",
+      "ShortName": "BTR-70",
+      "DisplayName": "Mechanized - BTR70",
+      "Groups": [
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "BTR70", "Count": "3"},
+        {"Unit": "BTR70_SA14", "Count": "1"},
+        {"Unit": "BTR70", "Count": "4"},
+        {"Unit": "BTR70", "Count": "4"}
+      ]
+    },
+    {
+      "Name": "Mechanized BMP1",
+      "ShortName": "BMP-1",
+      "DisplayName": "Mechanized - BMP1",
+      "Groups": [
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "BMP1", "Count": "4"},
+        {"Unit": "BMP1", "Count": "4"},
+        {"Unit": "BMP1", "Count": "4"}
+      ]
+    },
+    {
+      "Name": "Mechanized BMP1P",
+      "ShortName": "BMP-1P",
+      "DisplayName": "Mechanized - BMP1P",
+      "Groups": [
+        {"Unit": "T72A", "Count": "4"},
+        {"Unit": "BMP1P", "Count": "4"},
+        {"Unit": "BMP1P", "Count": "4"},
+        {"Unit": "BMP1P", "Count": "4"}
+      ]
+    },
+    {
+      "Name": "Mechanized BMP2",
+      "ShortName": "BMP-2",
+      "DisplayName": "Mechanized - BMP2",
+      "Groups": [
+        {"Unit": "T80B", "Count": "4"},
+        {"Unit": "BMP2", "Count": "4"},
+        {"Unit": "BMP2", "Count": "4"},
+        {"Unit": "BMP2", "Count": "4"}
+      ]
+    },
+    {
+      "Name": "SPAAG/SAM Tunguska",
+      "ShortName": "SA-19",
+      "DisplayName": "AA - SA-19",
+      "Groups": [
+        {"Unit": "SA-19", "Count": "2"},
+        {"Unit": "T72B1", "Count": "3"},
+        {"Unit": "BMP1P", "Count": "3"},
+        {"Unit": "SA-19", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SPAAG Shilka",
+      "ShortName": "Shilka M3",
+      "DisplayName": "AAA - Shilka",
+      "Groups": [
+        {"Unit": "ShilkaM3", "Count": "2"},
+        {"Unit": "T62Mod62", "Count": "3"},
+        {"Unit": "BTR70", "Count": "3"},
+        {"Unit": "ShilkaM3", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SPAAG ZSU57",
+      "ShortName": "ZSU-57-2",
+      "DisplayName": "AAA - ZSU-57-2",
+      "Groups": [
+        {"Unit": "ZSU57", "Count": "2"},
+        {"Unit": "T62Mod62", "Count": "3"},
+        {"Unit": "BTR70", "Count": "3"},
+        {"Unit": "ZSU57", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SAM SA2E",
+      "ShortName": "SA-2E",
+      "DisplayName": "SAM(RDR) - SA-2E",
+      "Groups": [
+        {"Unit": "ZSU57", "Count": "2"},
+        {"Unit": "SA-2E", "Count": "1"},
+        {"Unit": "SA-2E", "Count": "1"},
+        {"Unit": "SA-2E", "Count": "1"},
+        {"Unit": "SA-2E", "Count": "1"},
+        {"Unit": "SA-2E", "Count": "1"},
+        {"Unit": "ZSU57", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SAM SA3B",
+      "ShortName": "SA-3B",
+      "DisplayName": "SAM(RDR) - SA-3B",
+      "Groups": [
+        {"Unit": "ZSU57", "Count": "2"},
+        {"Unit": "SA-3B", "Count": "1"},
+        {"Unit": "SA-3B", "Count": "1"},
+        {"Unit": "ZSU57", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SAM SA6C",
+      "ShortName": "SA-6C",
+      "DisplayName": "SAM(RDR) - SA-6C",
+      "Groups": [
+        {"Unit": "ShilkaM3", "Count": "2"},
+        {"Unit": "SA-6C", "Count": "1"},
+        {"Unit": "SA-6C", "Count": "1"},
+        {"Unit": "SA-6C", "Count": "1"},
+        {"Unit": "SA-6C", "Count": "1"},
+        {"Unit": "ZSU57", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SAM SA8B",
+      "ShortName": "SA-8B",
+      "DisplayName": "SAM(RDR) - SA-8B",
+      "Groups": [
+        {"Unit": "SA9", "Count": "2"},
+        {"Unit": "SA-8B", "Count": "1"},
+        {"Unit": "SA-8B", "Count": "1"},
+        {"Unit": "SA-8B", "Count": "1"},
+        {"Unit": "SA-8B", "Count": "1"},
+        {"Unit": "ShilkaM3", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SAM SA9",
+      "ShortName": "SA-9",
+      "DisplayName": "SAM(IR) - SA-9",
+      "Groups": [
+        {"Unit": "SA9", "Count": "1"},
+        {"Unit": "SA9", "Count": "1"}
+      ]
+    }
+  ]
+}

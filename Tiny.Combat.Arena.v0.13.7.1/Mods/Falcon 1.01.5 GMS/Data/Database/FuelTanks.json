@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "F-16A300Gal",
+    "DisplayName": "F-16A 300Gal Centre",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "300 gallon external fuel tank. Extends range at the cost of increased drag and weight."
+  },
+  {
+    "Name": "F-16A370Gal",
+    "DisplayName": "F-16A 370Gal Wing",
+    "Category": "Munition",
+    "Filter": "Utility",
+    "Description": "370 gallon external fuel tank. Extends range at the cost of increased drag and weight."
+  }
+]

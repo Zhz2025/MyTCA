@@ -1,0 +1,49 @@
+{
+    "Name": "S3K",
+    "DisplayName": "160mm S-3K",
+    "Description": "Soviet 160mm anti-armour/personnel HEAT rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/s3k.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 23.5,
+    "Length": 1.5,
+    "Diameter": 0.16,
+    "Drag": 0.006,
+    
+  "MotorStages": [
+    {
+      "Duration": 2.1,
+      "Delay": 0.0,
+      "Thrust": 4.9,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "None",
+    "MaxG": 0,
+    "MaxRange": 4000,
+    "EffectiveRange": 3000,
+    "SeekerDelay": 0.0,
+    "SeekerFOV": 0,
+    "MaxTurnRate": 0,
+    "SpeedMinimum": 10
+  },
+  "Warhead": {
+      "ArmTime": 0.1,
+      "BlastRadius": 10.0,
+      "ImpactDamage": 320,
+      "ImpactPenetration": 12,
+      "SplashPenetration": 2,
+      "SplashDamage": 100,
+      "Force": 1400.0,
+      "Fuze": "Impact"
+    },
+     "Effects": {
+      "Air": "Effects/Explosion/ExplosionAirSmall",
+      "Ground": "Effects/Explosion/ExplosionGroundSmall",
+      "Water": "Effects/Explosion/ExplosionWaterSmall",
+      "CraterSize": "Small"
+  }
+}

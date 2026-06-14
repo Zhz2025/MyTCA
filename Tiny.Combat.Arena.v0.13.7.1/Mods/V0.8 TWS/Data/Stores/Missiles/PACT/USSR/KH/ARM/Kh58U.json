@@ -1,0 +1,62 @@
+{
+    "Name": "X58U",
+    "DisplayName": "Kh-58U",
+    "Description": "High speed anti radiation missile.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/kh/kh58u.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 653.5,
+    "Length": 4.8,
+    "Diameter": 0.380,
+    "Drag": 0.025,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.5,
+      "Delay": 0.0,
+      "Thrust": 63.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    },
+    {
+      "Duration": 22.1,
+      "Delay": 4.5,
+      "Thrust": 9.7,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "ActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 21.0,
+    "LoftMinTTI": 15.0,
+    "LoftMaxTTI": 30.0,
+    "MaxG": 10,
+    "MaxRange": 185000,
+    "EffectiveRange": 67,
+    "SeekerDelay": 2.50,
+    "SeekerFOV": 45,
+    "MaxTurnRate": 15,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 750,
+    "ImpactPenetration": 24,
+    "SplashPenetration": 6,
+    "SplashDamage": 200,
+    "Force": 6000.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0,
+    "SelfDestruct": 240
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

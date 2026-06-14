@@ -1,0 +1,12 @@
+{
+  "Name": "PaveSpike",
+  "DisplayName": "Pave Spike",
+  "Description": "Laser targeting pod",
+  "StoreType": "Cosmetic",
+  "ModelPath": "assets/mod/weapons/pods/pavespike.fbx",
+  "DotColors": [ 215, 216, 210 ],
+  "Mass": 209.0,
+  "Length": 3.66,
+  "Diameter": 0.230,
+  "Drag": 0.05,
+}

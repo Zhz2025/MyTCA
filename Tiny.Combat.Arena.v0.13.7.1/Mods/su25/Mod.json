@@ -1,0 +1,6 @@
+{
+    "Name": "Su25",
+    "DisplayName": "Su-25 Mod",
+    "Description:": "Adds the Su-25",
+    "Assets": ["su25assets"]
+  }

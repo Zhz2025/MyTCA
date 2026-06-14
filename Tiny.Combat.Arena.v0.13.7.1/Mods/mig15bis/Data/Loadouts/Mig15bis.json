@@ -1,0 +1,30 @@
+{
+  "Name": "Mig15bis",
+  "AmmoBelts": [
+    {
+      "Name": "Standard",
+      "Ammo": ["30mm Gsh30"]
+    },
+    {
+      "Name": "Mixed",
+      "Ammo": ["30mm Gsh30 HE", "30mm Gsh30 AP"]
+    },
+    {
+      "Name": "Armor Piercing",
+      "Ammo" : ["30mm Gsh30 AP"]
+    },
+    {
+      "Name": "High Explosive",
+      "Ammo": ["30mm Gsh30 HE"]
+    }
+  ],
+  "AllowedStores": [
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.3,
+      "Stores": []
+    }
+  ]
+}

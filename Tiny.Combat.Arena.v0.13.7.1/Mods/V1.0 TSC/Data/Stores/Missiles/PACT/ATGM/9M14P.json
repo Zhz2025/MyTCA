@@ -1,0 +1,63 @@
+{
+    "Name": "9M14P", //technically the MP1 but this is just. easier to deal with as a designation//
+    "DisplayName": "AT-3C Sagger (Malyutka)",
+    "Description": "Upgraded SACLOS and standoff probe and enhanced shaped charge.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/9m14m.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 11.1,
+    "Length": 0.86,
+    "Diameter": 0.125,
+    "Drag": 0.01,
+	
+  "MotorStages": [
+    {
+      "Duration": 1.0,
+      "Delay": 0.0,
+      "Thrust": 1.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 27.0,
+      "Delay": 0.0,
+      "Thrust": 0.04,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Navigation": "Loft",
+    "LoftAngleMax": 0.5,
+    "LoftMinTTI": 5.0,
+    "LoftMaxTTI": 5.01,
+    "Proportionality": 500,
+    "Prediction": 1.0,
+    "MaxG": 6,
+    "MaxRange": 3500,
+    "EffectiveRange": 9000,
+    "SeekerDelay": 0.05,
+    "SeekerFOV": 10,
+    "MaxTurnRate": 12,
+    "SpeedOptimal": 25,
+    "SpeedMinimum": 10,
+    "CountermeasureRate": 0.0
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 5.0,
+    "ImpactDamage": 250,
+    "ImpactPenetration": 17,
+    "SplashDamage": 75,
+    "SplashPenetration": 40,
+    "Force": 1500.0,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "S25L",
+    "DisplayName": "S25L",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  },
+  {
+    "Name": "S8Rocket",
+    "DisplayName": "S-8 Rocket",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a large enough warhead to destroy any tank on impact.",
+    "Tactics": "The Maverick has a short burning motor and is optimized for gliding. Firing the missile from higher up can greatly extend its reach."
+  }
+  
+]

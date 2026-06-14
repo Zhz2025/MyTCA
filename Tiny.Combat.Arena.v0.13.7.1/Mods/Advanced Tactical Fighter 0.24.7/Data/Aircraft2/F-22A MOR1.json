@@ -1,0 +1,1193 @@
+{
+  "Name": "F-22A MOR1",
+  "DisplayName": "F-22A Mobius 1",
+  "DotColors": [148, 177, 180],
+
+  "ModelPath": "assets/mod/f22/f22a_mor1.fbx",
+  "AnimatorPath": "assets/mod/f22/f22animator.controller",
+  "SpawnOffset": -2.5,
+  "SpawnRotation": 1,
+
+  "FlybyEventName": "event:/Engines/Flybys/J79Flybys",
+
+  "DefaultTactics": {
+    "CruiseSpeedKt": 850,
+    "ROEPreset": "Fighter"
+  },
+
+  "Cockpit": {
+    "PitchDownOffset": 5.0,
+    "MaxPitchUp": 75,
+    "MaxPitchDown": 35,
+    "MaxYaw": 185,
+    "ShoulderPeek": 0.05
+  },
+    "Avionics": {
+    "MinDisplayedAirspeedMPS": 18.1
+  },
+  
+  "Colliders": [
+    "C_Fuselage",
+	"C_AileronL",
+	"C_AileronR",
+	"C_ElevatorLeft",
+	"C_ElevatorRight",
+	"C_FlapL",
+	"C_FlapR",
+	"C_TailL",
+	"C_TailR",
+	"C_RudderL",
+	"C_RudderR",
+	"C_WingLeft",
+	"C_EngineR",
+	"C_EngineL",
+	"C_Pilot",
+	"C_WingRight"
+  ],
+
+  "WingTrails": [
+    "TrailL",
+    "TrailR"
+  ],
+
+  "TargetType": "Fighter",
+  "TargetCenter": "FlybyFocus",
+  "Signature": {
+    "Infrared": [
+      {"Angle": 0, "Signature": 0.1},
+      {"Angle": 90, "Signature": 0.5},
+      {"Angle": 180, "Signature": 1.0}
+    ],
+    "Radar": [
+      {"Angle": 0, "Signature": 0.001},
+      {"Angle": 90, "Signature": 0.003},
+      {"Angle": 150, "Signature": 0.002},
+      {"Angle": 180, "Signature": 0.1}
+    ],
+    "Radiation": 0.01,
+    "RadiationFOV": 150.0,
+    "Visual": 0.6
+  },
+
+  "RWRCodes": "Raptor",
+  "Radar": {
+    "Name": "APG77",
+    "MountPoint": "Radar",
+    "Domain": "All",
+    "MaxRange": 240000.0,
+    "Detectability": 0.001,
+    "EffectiveRange": 350000.0,
+    "FieldOfView": 150.0
+  },
+
+  "Countermeasures": {
+    "Flares": 150,
+    "Chaff": 150,
+    "FireDelay": 0.4,
+    "LaunchSpeed": -15,
+	"FlareEffectiveness": 1.2,
+    "FlareHardpoints": ["CMLauncher1", "CMLauncher2"],
+    "ChaffHardpoints": ["CMLauncher2", "CMLauncher1"]
+  },
+
+  "FlybyFocus": "FlybyFocus",
+  "MinCamDistance": 10,
+
+  "PilotSeats": [ "Pilot1" ],
+  "CanopyMeshes": [ "CanopyEject1" ],
+
+  "Physics": {
+    "EmptyWeightKg": 19700,
+    "InternalFuelWeightKg": 8200,
+
+    "AngularDrag": 1500000,
+    "CriticalAOA": 30,
+    "GroundedElevatorBoost": 1.0,
+
+    "MaxPitchRateDeg": 40,
+    "MaxYawRateDeg": 12,
+    "MaxRollRateDeg": 270,
+
+    "WingArea": 150.00,
+    "Wingspan": 13.56,
+
+    "StallSpeedCleanKt": 250,
+
+    "BrakeDeployTime": 0.6,
+    "BrakeDrag": 2.0,
+
+    "MaxSpeedDry": 1190,
+    "MaxSpeedWet": 1653,
+
+    "RCSTorquePitch": 525947,
+    "RCSTorqueYaw": 300000,
+    "RCSTorqueRoll": 10000,
+    "RCSLimits": [
+      {"Knots": 0, "RCSEffectiveness": 1},
+      {"Knots": 125, "RCSEffectiveness": 1},
+      {"Knots": 180, "RCSEffectiveness": 0.7},
+      {"Knots": 250, "RCSEffectiveness": 0.5},
+      {"Knots": 270, "RCSEffectiveness": 0},
+      {"Knots": 350, "RCSEffectiveness": 0.1},
+	  {"Knots": 600, "RCSEffectiveness": 0.0},
+      {"Knots": 650, "RCSEffectiveness": 0.43},
+      {"Knots": 700, "RCSEffectiveness": 0.45},
+      {"Knots": 750, "RCSEffectiveness": 0.46},
+      {"Knots": 800, "RCSEffectiveness": 0.41},
+      {"Knots": 850, "RCSEffectiveness": 0.39},
+      {"Knots": 1201, "RCSEffectiveness": 0.20},
+      {"Knots": 1653, "RCSEffectiveness": 0}
+    ],
+	"RCSThrottleNeededMin": "0.4",
+	"RCSThrottleNeededMax": "0.7",
+
+    "GLimits": [
+      {"Knots": 0, "G": 0.0},
+      {"Knots": 20, "G": 0.0},
+      {"Knots": 95, "G": 1.0},
+      {"Knots": 100, "G": 1.5},
+      {"Knots": 140, "G": 2.0},
+      {"Knots": 200, "G": 2.5},
+      {"Knots": 250, "G": 5.5},
+      {"Knots": 300, "G": 7.5},
+      {"Knots": 350, "G": 8.5},
+      {"Knots": 380, "G": 8.7},
+      {"Knots": 433, "G": 8.5},
+      {"Knots": 466, "G": 8.5},
+      {"Knots": 533, "G": 8.5},
+      {"Knots": 600, "G": 8.0},
+      {"Knots": 649, "G": 3.5},
+      {"Knots": 650, "G": 2.8},
+      {"Knots": 750, "G": 1.9}
+    ]
+  },
+
+
+"Engines": [
+    {
+      "Name": "F119",
+      "DisplayName": "F119-PW-100",
+      "ExternalAudioEvent": "event:/Engines/J79",
+      "CockpitAudioEvent": "event:/Engines/AV8BMk2Cockpit",
+      "DistantAudioEvent:": "event:/Engines/Distant/Fighter",
+
+      "FuelEfficiency": 6,
+      "FuelEfficiencyAB": 3,
+	  "AltitudeEfficiency": 3.0,
+	  
+      "MilThrust": 116000,
+      "ABThrust": 156000,
+
+      "HasAfterburner": true,
+      "TimeToFullThrottle": 2.5,
+      "StartupTime": 15.0,
+
+      "VTOLNozzleMax": 0,
+
+      "Instances": [
+        {
+          "Name": "Left",
+          "XOffset": -0.3,
+          "Effects": [
+            {
+              "AttachTo": "EngineFXL",
+              "EffectPath": "Effects/Engines/AfterburningEngine",
+              "NozzleInterior": "NozzleIntL",
+              "BurnerMinScale": 1.7,
+              "BurnerMaxScale": 1.8
+            }
+          ]
+        },
+        {
+          "Name": "Right",
+          "XOffset": 0.3,
+          "Effects": [
+            {
+              "AttachTo": "EngineFXR",
+              "EffectPath": "Effects/Engines/AfterburningEngine",
+              "NozzleInterior": "NozzleIntR",
+              "BurnerMinScale": 1.7,
+              "BurnerMaxScale": 1.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "FlapSpeed": 25,
+  "FlapStates": [
+    {
+      "Name": "Endspeed",
+      "StallSpeedKt": 180,
+      "AOABoost": 5.0,
+      "Drag": 0.0,
+      "Angle": 0,
+      "MaxSpeedKt": 1653,
+      "MinNozzleAngle": 0
+    },  
+    {
+      "Name": "CruiseA",
+      "StallSpeedKt": 180,
+      "AOABoost": 5.0,
+      "Drag": 0.0,
+      "Angle": 1,
+      "MaxSpeedKt": 500,
+      "MinNozzleAngle": 0
+    },
+    {
+      "Name": "SlowFlightF",
+      "StallSpeedKt": 160,
+      "AOABoost": 5.0,
+      "Drag": 0.0,
+      "Angle": 2,
+      "MaxSpeedKt": 400,
+      "MinNozzleAngle": 0
+    },
+    {
+      "Name": "SlowFlightD",
+      "StallSpeedKt": 160,
+      "AOABoost": 2.0,
+      "Drag": 0.0,
+      "Angle": 5,
+      "MaxSpeedKt": 320,
+      "MinNozzleAngle": 0
+    },
+    {
+      "Name": "SlowFlightC",
+      "StallSpeedKt": 160,
+      "AOABoost": 1.5,
+      "Drag": 0.00,
+      "Angle": 12.5,
+      "MaxSpeedKt": 240,
+      "MinNozzleAngle": 0
+    },
+    {
+      "Name": "SlowFlightB",
+      "StallSpeedKt": 160,
+      "AOABoost": 1.2,
+      "Drag": 0.00,
+      "Angle": 15,
+      "MaxSpeedKt": 210,
+      "MinNozzleAngle": 0
+    },
+    {
+      "Name": "SlowFlightA",
+      "StallSpeedKt": 160,
+      "AOABoost": 0.0,
+      "Drag": 0.0,
+      "Angle": 35,
+      "MaxSpeedKt": 180,
+      "MinNozzleAngle": 0
+    },
+    {
+      "Name": "Ground",
+      "StallSpeedKt": 160,
+      "AOABoost": 0.0,
+      "Drag": 0.0,
+      "Angle": 0,
+      "MaxSpeedKt": 50,
+      "MinNozzleAngle": 0
+    }
+  ],
+
+    "AnimatedParts": [
+    {
+      "Name": "Stick",
+      "Part": "Stick",
+      "Speed": 4,
+      "RotationAxis": [1, 0, 0],
+      "AngleByPitch": [
+        {"Control": -1, "Degrees": -15},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": 15}
+      ]
+    },
+    {
+      "Name": "StickP",
+      "Part": "StickP",
+      "Speed": 4,
+      "RotationAxis": [0, 0, 1],
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": 5},
+        {"Control": 1, "Degrees": -5}
+      ]
+    },
+    {
+      "Name": "FlapL",
+      "Part": "BFlapL",
+      "Speed": 3,
+      "RotationAxis": [-1, 0, 0],
+      "FlapInfluence": 1,
+      "AngleByPitch": [
+        {"Control": -1, "Degrees": 8},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.95, "Degrees": -5},
+        {"Control": 1, "Degrees": -10}
+      ],
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": -20},
+        {"Control": 1, "Degrees": 20}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": 20}
+      ]
+    },
+    {
+      "Name": "FlapR",
+      "Part": "BFlapR",
+      "Speed": 3,
+      "RotationAxis": [-1, 0, 0],
+      "FlapInfluence": 1,
+      "AngleByPitch": [
+        {"Control": -1, "Degrees": 8},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.95, "Degrees": -5},
+        {"Control": 1, "Degrees": -10}
+      ],
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": 20},
+        {"Control": 1, "Degrees": -20}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": 20}
+      ]
+    },
+    {
+      "Name": "AileronL",
+      "Part": "BAileronL",
+      "Speed": 3,
+      "RotationAxis": [-1, 0, 0],
+      "FlapInfluence": 0.5,
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": -15},
+        {"Control": -0.95, "Degrees": 6},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.5, "Degrees": -5},
+        {"Control": 1.0, "Degrees": -10}
+      ],
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": -20},
+        {"Control": 1, "Degrees": 20}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": -20}
+      ]
+    },
+    {
+      "Name": "AileronR",
+      "Part": "BAileronR",
+      "Speed": 3,
+      "RotationAxis": [-1, 0, 0],
+      "FlapInfluence": 0.5,
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": -15},
+        {"Control": -0.95, "Degrees": 6},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.5, "Degrees": -5},
+        {"Control": 1.0, "Degrees": -10}
+      ],
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": 20},
+        {"Control": 1, "Degrees": -20}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": -20}
+      ]
+    },
+    {
+      "Name": "ElevatorL",
+      "Part": "BElevatorL",
+      "Speed": 4,
+      "RotationAxis": [1, 0, 0],
+      "FlapInfluence": 0.1,
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": -1},
+        {"Control": -0.5, "Degrees": 10},
+        {"Control": -0.35, "Degrees": 5},
+        {"Control": 0, "Degrees": -1},
+        {"Control": 0.8, "Degrees": -10},
+        {"Control": 1.0, "Degrees": -2}
+      ],
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": 9},
+        {"Control": 1, "Degrees": -9}
+      ]
+    },
+    {
+      "Name": "ElevatorR",
+      "Part": "BElevatorR",
+      "Speed": 4,
+      "RotationAxis": [1, 0, 0],
+      "FlapInfluence": 0.1,
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": -1},
+        {"Control": -0.5, "Degrees": 10},
+        {"Control": -0.35, "Degrees": 5},
+        {"Control": 0, "Degrees": -1},
+        {"Control": 0.8, "Degrees": -10},
+        {"Control": 1.0, "Degrees": -2}
+      ],
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": -9},
+        {"Control": 1, "Degrees": 9}
+      ]
+    },
+    {
+      "Name": "SlatL",
+      "Part": "BSlatL",
+      "Speed": 3,
+      "RotationAxis": [1, 0, 0],
+      "FlapInfluence": 0.9,
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": 5},
+        {"Control": 0, "Degrees": 5},
+        {"Control": 1, "Degrees": 20}
+      ],
+      "AngleByPitch": [
+        {"Control": -1, "Degrees": 10},
+        {"Control": 0, "Degrees": -5},
+        {"Control": 1, "Degrees": -5}
+      ]
+    },
+    {
+      "Name": "SlatR",
+      "Part": "BSlatR",
+      "Speed": 3,
+      "RotationAxis": [1, 0, 0],
+      "FlapInfluence": 0.9,
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": 20},
+        {"Control": 0, "Degrees": 5},
+        {"Control": 1, "Degrees": 5}
+      ],
+      "AngleByPitch": [
+        {"Control": -1, "Degrees": 10},
+        {"Control": 0, "Degrees": -5},
+        {"Control": 1, "Degrees": -5}
+      ]
+    },
+    {
+      "Name": "RudderL",
+      "Part": "BRudderL",
+      "Speed": 4,
+      "RotationAxis": [0, 1, 0],
+      "FlapInfluence": 0.0,
+      "AngleByPitch": [
+        {"Control": -1, "Degrees": -12},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": 12}
+      ],
+      "AngleByYaw": [
+        {"Control": -1, "Degrees": 20},
+        {"Control": 1, "Degrees": -20}
+      ],
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": -20},
+        {"Control": 1, "Degrees": 20}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": 25}
+      ]
+    },
+    {
+      "Name": "RudderR",
+      "Part": "BRudderR",
+      "Speed": 4,
+      "RotationAxis": [0, -1, 0],
+      "FlapInfluence": 0,
+      "AngleByPitch": [
+        {"Control": -1, "Degrees": 12},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": -12}
+      ],
+      "AngleByYaw": [
+        {"Control": -1, "Degrees": 20},
+        {"Control": 1, "Degrees": -20}
+      ],
+      "AngleByRoll": [
+        {"Control": -1, "Degrees": -20},
+        {"Control": 1, "Degrees": 20}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": -25}
+      ]
+    },
+    {
+      "Name": "NozzleLT",
+      "Part": "NozzleLT",
+      "Speed": 5,
+      "RotationAxis": [1, 0, 0],
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": 5},
+        {"Control": -0.8, "Degrees": 22},
+        {"Control": 0, "Degrees": -5},
+        {"Control": 0.8, "Degrees": -11},
+        {"Control": 1.0, "Degrees": -5}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": 18}
+      ]
+    },
+    {
+      "Name": "NozzleRT",
+      "Part": "NozzleRT",
+      "Speed": 5,
+      "RotationAxis": [1, 0, 0],
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": 5},
+        {"Control": -0.8, "Degrees": 22},
+        {"Control": 0, "Degrees": -5},
+        {"Control": 0.8, "Degrees": -11},
+        {"Control": 1.0, "Degrees": -5}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": 18}
+      ]
+    },
+    {
+      "Name": "NozzleLL",
+      "Part": "NozzleLL",
+      "Speed": 5,
+      "RotationAxis": [1, 0, 0],
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": 5},
+        {"Control": -0.8, "Degrees": 11},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.8, "Degrees": -22},
+        {"Control": 1.0, "Degrees": -5}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": -18}
+      ]
+    },
+    {
+      "Name": "NozzleRL",
+      "Part": "NozzleRL",
+      "Speed": 5,
+      "RotationAxis": [1, 0, 0],
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": 5},
+        {"Control": -0.8, "Degrees": 11},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.8, "Degrees": -22},
+        {"Control": 1.0, "Degrees": -5}
+      ],
+      "AngleByBrake": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 1, "Degrees": -18}
+      ]
+    },
+    {
+      "Name": "Engine EFXL",
+      "Part": "EngineFXL",
+      "Speed": 5,
+      "RotationAxis": [1, 0, 0],
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": 5},
+        {"Control": -0.8, "Degrees": 11},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.8, "Degrees": -11},
+        {"Control": 1.0, "Degrees": -5}
+      ]
+    },
+    {
+      "Name": "Engine EFXR",
+      "Part": "EngineFXR",
+      "Speed": 5,
+      "RotationAxis": [1, 0, 0],
+      "AngleByPitch": [
+        {"Control": -1.0, "Degrees": 5},
+        {"Control": -0.8, "Degrees": 11},
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.8, "Degrees": -11},
+        {"Control": 1.0, "Degrees": -5}
+      ]
+    },
+    {
+      "Name": "MDoorL",
+      "Part": "BMDoorL",
+      "Speed": 5,
+      "RotationAxis": [0, 0, -1],
+      "AngleByNozzle": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.1, "Degrees": 0},
+        {"Control": 0.2, "Degrees": 90},
+        {"Control": 0.98, "Degrees": 90},
+        {"Control": 0.99, "Degrees": 0},
+        {"Control": 1, "Degrees": 0}
+      ]
+    },
+	{
+      "Name": "MDoorR",
+      "Part": "BMDoorR",
+      "Speed": 5,
+      "RotationAxis": [0, 0, -1],
+      "AngleByNozzle": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.1, "Degrees": 0},
+        {"Control": 0.2, "Degrees": -90},
+        {"Control": 0.98, "Degrees": -90},
+        {"Control": 0.99, "Degrees": 0},
+        {"Control": 1, "Degrees": 0}
+      ]
+    },
+    {
+      "Name": "MDoorL1",
+      "Part": "BMDoorL1",
+      "Speed": 5,
+      "RotationAxis": [0, 0, 1],
+      "AngleByNozzle": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.1, "Degrees": 0},
+        {"Control": 0.2, "Degrees": 90},
+        {"Control": 0.98, "Degrees": 90},
+        {"Control": 0.99, "Degrees": 0},
+        {"Control": 1, "Degrees": 0}
+      ]
+    },
+    {
+      "Name": "MDoorR1",
+      "Part": "BMDoorR1",
+      "Speed": 5,
+      "RotationAxis": [0, 0, 1],
+      "AngleByNozzle": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.1, "Degrees": 0},
+        {"Control": 0.2, "Degrees": -90},
+        {"Control": 0.98, "Degrees": -90},
+        {"Control": 0.99, "Degrees": 0},
+        {"Control": 1, "Degrees": 0}
+      ]
+    },
+    {
+      "Name": "InnerstationM1",
+      "Part": "Station1[Side]",
+      "Speed": 4,
+      "RotationAxis": [0.3, 1, 0],
+      "AngleByNozzle": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.01, "Degrees": 0},
+        {"Control": 0.12, "Degrees": 6},
+        {"Control": 0.97, "Degrees": 6},
+        {"Control": 0.98, "Degrees": -6}
+      ]
+    },
+    {
+      "Name": "InnerstationM2",
+      "Part": "Station2[Side]",
+      "Speed": 4,
+      "RotationAxis": [0.3, -1, 0],
+      "AngleByNozzle": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.01, "Degrees": 0},
+        {"Control": 0.12, "Degrees": 6},
+        {"Control": 0.97, "Degrees": 6},
+        {"Control": 0.98, "Degrees": -6}
+      ]
+    },
+    {
+      "Name": "MDoorL",
+      "Part": "MLDoorL",
+      "Speed": 5,
+      "RotationAxis": [0, 0, -1.6],
+      "AngleByNozzle": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.5, "Degrees": 0},
+        {"Control": 0.6, "Degrees": 120}
+      ]
+    },
+    {
+      "Name": "MDoorR",
+      "Part": "MLDoorR",
+      "Speed": 5,
+      "RotationAxis": [0, 0, -1.6],
+      "AngleByNozzle": [
+        {"Control": 0.0, "Degrees": 0},
+        {"Control": 0.5, "Degrees": 0},
+        {"Control": 0.6, "Degrees": -120}
+      ]
+	},
+    {
+      "Name": "MDoorLB",
+      "Part": "MLDoorLB",
+      "Speed": 5,
+      "RotationAxis": [0, 0, 0.5],
+      "AngleByNozzle": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.5, "Degrees": 0},
+        {"Control": 0.6, "Degrees": 135}
+      ]
+    },
+    {
+      "Name": "MDoorRB",
+      "Part": "MLDoorRB",
+      "Speed": 5,
+      "RotationAxis": [0, 0, 0.5],
+      "AngleByNozzle": [
+        {"Control": 0.0, "Degrees": 0},
+        {"Control": 0.5, "Degrees": 0},
+        {"Control": 0.6, "Degrees": -135}
+      ]
+    },
+    {
+      "Name": "GunDoor",
+      "Part": "GunDoor",
+      "Speed": 10,
+      "RotationAxis": [0, 0, -1],
+      "AngleByNozzle": [
+        {"Control": 0, "Degrees": 0},
+        {"Control": 0.01, "Degrees": 0},
+        {"Control": 0.02, "Degrees": -90},
+		{"Control": 0.78, "Degrees": -90},
+		{"Control": 0.79, "Degrees": 0},
+		{"Control": 1.0, "Degrees": 0}
+      ]
+    }
+  ],
+
+  "LandingGear": {
+    "GearUpAnimationName": "GearUp",
+    "ExtendAudioEvent": "event:/Aircraft/GearDeploy",
+    "RetractAudioEvent": "event:/Aircraft/GearRetract",
+    "RetractTime": 1.5,
+    "HideGeometry": [],
+
+    "AeroDrag": 0.10,
+    "OffRoadDrag": 600,
+    "OffRoadBonus": 1,
+    "OffRoadGripMultiplier": 0.1,
+    "OffRoadBrakeMultiplier": 0.1,
+
+    "Wheels": [
+      {
+        "Name": "NoseWheel",
+        "Position": "Center",
+        "UseAnimation": true,
+
+        "AttachPoint": "GearNose",
+        "GearDummy": "GearNoseStrut",
+        "WheelDummy": "GearNoseWheel",
+        "Collateral": [ "GearNoseBase" ],
+
+        "SuspensionRootOffset": 0.5,
+        "SuspensionTravel": 0.2,
+        "MaxGearTravel": 0.3,
+        "Radius": 0.32,
+
+        "SpringForce": 1000,
+        "DampingForce": 20,
+
+        "SteerSpeed": 30,
+        "SteerMaxAngle": 40,
+        "SteeringCurve": [
+          {"Knots": 0, "SteeringPower": 1.0},
+          {"Knots": 10, "SteeringPower": 1.0},
+          {"Knots": 30, "SteeringPower": 0.25},
+          {"Knots": 90, "SteeringPower": 0.0}
+        ],
+
+        "MaxSidewaysForce": 10,
+        "TractionForce": 35,
+        "BrakingForce": 75
+      },
+      {
+        "Name": "MainWheelL",
+        "Position": "Left",
+        "UseAnimation": true,
+
+        "AttachPoint": "GearMainL",
+        "GearDummy": "GearMainStrutL",
+        "WheelDummy": "GearMainWheelL",
+        "Collateral": [ "GearMainBaseL" ],
+
+        "SuspensionRootOffset": 0.85,
+        "SuspensionTravel": 0.20,
+        "MaxGearTravel": 0.35,
+        "Radius": 0.52,
+
+        "SpringForce": 2500,
+        "DampingForce": 50,
+
+        "MaxSteerSpeed": 0,
+
+        "MaxSidewaysForce": 30,
+        "TractionForce": 35,
+        "BrakingForce": 1
+      },
+      {
+        "Name": "MainWheelR",
+        "Position": "Right",
+        "UseAnimation": true,
+
+        "AttachPoint": "GearMainR",
+        "GearDummy": "GearMainStrutR",
+        "WheelDummy": "GearMainWheelR",
+        "Collateral": [ "GearMainBaseR" ],
+
+        "SuspensionRootOffset": 0.85,
+        "SuspensionTravel": 0.20,
+        "MaxGearTravel": 0.35,
+        "Radius": 0.52,
+
+        "SpringForce": 2500,
+        "DampingForce": 50,
+
+        "MaxSteerSpeed": 0,
+
+        "MaxSidewaysForce": 30,
+        "TractionForce": 35,
+        "BrakingForce": 1
+      }
+    ]
+  },
+
+  "FuselageHP": 515,
+  "CriticalHP": 355,
+
+  "HideMeshesOnDestroy": [
+    "Fuselage",
+    "NozzleIntL",
+    "NozzleIntR",
+    "Cockpit",
+    "GearNoseStrut",
+    "GearNoseBase",
+    "GearNoseWheel"
+  ],
+
+  "GibMeshes": [],
+
+  "DamageEffects": [
+    {
+      "EffectPath": "Effects/Damage/LongSmokeTrail",
+      "SpawnLocation": "",
+      "AttachToParent": true,
+
+      "SpawnChance": 1,
+      "SpawnEffectAtImpact": false,
+
+      "TriggerWithPercent": true,
+      "TriggerPercent": 0.9
+    }
+  ],
+
+  "FireFX": "Effects/Damage/ShortFireTrail",
+  "AirExplosionFX": "Effects/Explosion/ExplosionAirMedium",
+  "GroundExplosionFX": "Effects/Explosion/ExplosionGroundMedium",
+  "WaterExplosionFX": "Effects/Explosion/ExplosionWaterMedium",
+
+    "DamageableParts": [
+    {
+      "Name": "WingLeftOuter",
+      "Hp": 25,
+      "Mass": 500,
+      "BreakImpulse": 7,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "WingL",
+      "ColliderMesh": "C_WingLeft",
+      "Collateral": [ 
+	    "BAileronL",
+		"BSlatL",
+		"BFlapL",
+		"Pylon6"
+	  ],
+      "PhysicsDamage": [
+        {"Wing": "WingLeft", "WingAreaDamage": 5.0},
+        {"Control": "Roll", "ControlDamage": 0.25}
+      ],
+      "DestroyTrails": ["TrailL"]
+    },
+    {
+      "Name": "WingRightOuter",
+      "Hp": 25,
+      "Mass": 500,
+      "BreakImpulse": 7,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "WingR",
+      "ColliderMesh": "C_WingRight",
+      "Collateral": [ 
+	    "BAileronR",
+		"BSlatR",
+		"BFlapR",
+		"Pylon3"
+	  ],
+      "PhysicsDamage": [
+        {"Wing": "WingRight", "WingAreaDamage": 5.0},
+        {"Control": "Roll", "ControlDamage": 0.25}
+      ],
+      "DestroyTrails": ["TrailR"]
+    },
+    {
+      "Name": "Pilot",
+      "Hp": 6,
+      "Mass": 100,
+      "BreakImpulse": 10,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "Canopy",
+      "ColliderMesh": "C_Pilot",
+      "Collateral": [ ],
+      "PhysicsDamage": [
+        {"Wing": "WingLeft", "WingAreaDamage": 10.0},
+        {"Wing": "WingRight", "WingAreaDamage": 10.0},
+        {"Control": "Pitch", "ControlDamage": 1.0},
+        {"Control": "Roll", "ControlDamage": 1.0},
+        {"Control": "Yaw", "ControlDamage": 0.25}
+      ],
+      "DestroyEngines": [
+        {"Engine": "F100", "Instance": "Right"},
+        {"Engine": "F100", "Instance": "Left"}
+      ]
+    },
+    {
+      "Name": "ElevatorL",
+      "Hp": 14,
+      "Mass": 180,
+      "BreakImpulse": 5,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "BElevatorL",
+      "ColliderMesh": "C_ElevatorLeft",
+      "PhysicsDamage": [
+        {"Wing": "WingLeft", "WingAreaDamage": 3.0},
+        {"Control": "Pitch", "ControlDamage": 0.15},
+        {"Control": "Roll", "ControlDamage": 0.15}
+      ]
+    },
+    {
+      "Name": "ElevatorR",
+      "Hp": 14,
+      "Mass": 180,
+      "BreakImpulse": 5,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "BElevatorR",
+      "ColliderMesh": "C_ElevatorRight",
+      "PhysicsDamage": [
+        {"Wing": "WingLeft", "WingAreaDamage": 6.0},
+        {"Control": "Pitch", "ControlDamage": 0.15},
+        {"Control": "Roll", "ControlDamage": 0.15}
+      ]
+    },
+    {
+      "Name": "FlapL",
+      "Hp": 10,
+      "Mass": 120,
+      "BreakImpulse": 5,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "BFlapL",
+      "ColliderMesh": "C_FlapL",
+      "PhysicsDamage": [
+        {"Wing": "WingRight", "WingAreaDamage": 0.0},
+        {"Control": "Pitch", "ControlDamage": 0.0}
+      ]
+    },
+    {
+      "Name": "FlapR",
+      "Hp": 10,
+      "Mass": 120,
+      "BreakImpulse": 5,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "BFlapR",
+      "ColliderMesh": "C_FlapR",
+      "PhysicsDamage": [
+        {"Wing": "WingLeft", "WingAreaDamage": 0.0},
+        {"Control": "Pitch", "ControlDamage": 0.0}
+      ]
+    },
+    {
+      "Name": "RudderL",
+      "Hp": 11,
+      "Mass": 70,
+      "BreakImpulse": 10,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "BRudderL",
+      "ColliderMesh": "C_RudderL",
+      "PhysicsDamage": [
+        {"Wing": "StabilizerVertical", "WingAreaDamage": 0.5},
+        {"Control": "Yaw", "ControlDamage": 0.2}
+      ]
+    },
+    {
+      "Name": "RudderR",
+      "Hp": 11,
+      "Mass": 70,
+      "BreakImpulse": 10,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "BRudderR",
+      "ColliderMesh": "C_RudderR",
+      "PhysicsDamage": [
+        {"Wing": "StabilizerVertical", "WingAreaDamage": 0.5},
+        {"Control": "Yaw", "ControlDamage": 1.0}
+      ]
+    },
+    {
+      "Name": "TailL",
+      "Hp": 16,
+      "Mass": 180,
+      "BreakImpulse": 5,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "TailL",
+      "ColliderMesh": "C_TailL",
+	  "Collateral": ["BRudderL"],
+      "PhysicsDamage": [
+        {"Wing": "StabilizerVertical", "WingAreaDamage": 1.5},
+        {"Control": "Yaw", "ControlDamage": 0.2}
+      ]
+    },
+    {
+      "Name": "TailR",
+      "Hp": 16,
+      "Mass": 180,
+      "BreakImpulse": 5,
+      "ContributesDamage": true,
+      "ChildPart": "",
+      "VisualMesh": "TailR",
+      "ColliderMesh": "C_TailR",
+	  "Collateral": ["BRudderR"],
+      "PhysicsDamage": [
+        {"Wing": "StabilizerVertical", "WingAreaDamage": 1.5},
+        {"Control": "Yaw", "ControlDamage": 1.0}
+      ]
+    }
+  ],
+
+  "Gun": {
+    "Weapon": "M61-A2",
+    "Barrels": [
+      {"Barrel": "Barrel", "FirePoint": "Barrel", "EjectionPort": "GunEject", "ShellDiameter": 60}
+    ]
+  },
+
+  "Stations": [
+    {
+      "Number": 1,
+      "PylonMesh": "Pylon1",
+      "AttachPoint": "Station1",
+      "FireOrder": 1,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 2,
+      "PylonMesh": "Pylon7",
+      "AttachPoint": "Station2",
+      "FireOrder": 2,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 3,
+      "PylonMesh": "Pylon2",
+      "AttachPoint": "Station3",
+      "FireOrder": 3,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 4,
+      "PylonMesh": "Pylon8",
+      "AttachPoint": "Station4",
+      "FireOrder": 4,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": true
+    },
+    {
+      "Number": 5,
+      "PylonMesh": "Pylon3",
+      "AttachPoint": "Station5",
+      "FireOrder": 5,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 6,
+      "PylonMesh": "Pylon4",
+      "AttachPoint": "Station6",
+      "FireOrder": 6,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 7,
+      "PylonMesh": "Pylon9",
+      "AttachPoint": "Station7",
+      "FireOrder": 7,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": true
+    },
+    {
+      "Number": 8,
+      "PylonMesh": "Pylon5",
+      "AttachPoint": "Station8",
+      "FireOrder": 8,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 9,
+      "PylonMesh": "Pylon10",
+      "AttachPoint": "Station9",
+      "FireOrder": 9,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 10,
+      "PylonMesh": "Pylon6",
+      "AttachPoint": "Station10",
+      "FireOrder": 10,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 11,
+      "PylonMesh": "",
+      "AttachPoint": "Station11",
+      "FireOrder": 11,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 12,
+      "PylonMesh": "",
+      "AttachPoint": "Station12",
+      "FireOrder": 12,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 13,
+      "PylonMesh": "",
+      "AttachPoint": "Fuel1",
+      "FireOrder": 13,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    },
+    {
+      "Number": 14,
+      "PylonMesh": "",
+      "AttachPoint": "Fuel2",
+      "FireOrder": 14,
+      "HidePylonWhenUnloaded": true,
+      "IsHardpoint": false
+    }
+  ]
+}
+

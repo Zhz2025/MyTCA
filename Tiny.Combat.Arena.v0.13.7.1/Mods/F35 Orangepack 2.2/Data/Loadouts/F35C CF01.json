@@ -1,0 +1,447 @@
+{
+  "Name": "F35C CF01",
+   "AmmoBelts": [
+    {
+      "Name": "Mixed",
+      "Ammo": ["25mm PGU47/U HE", "25mm PGU47/U APEX"]
+    },
+    {
+      "Name": "Armor Piercing with Explosive",
+      "Ammo" : ["25mm PGU47/U APEX"]
+    },
+	{
+      "Name": "Stealth",
+      "Ammo" : ["25mm PGU47/U APEX-S"]
+    },
+    {
+      "Name": "High Explosive",
+      "Ammo": ["25mm PGU47/U HE"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "AIM9X3",
+      "MaxCountPerStation": {
+        "1": 3,
+        "6": 3
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/R60Launcher",
+        "6": "Launchers/R60Launcher2"
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 0.9,
+      "Stores": []
+	},
+    {
+      "Name": "AIM260+AGM154A",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 1
+		},
+		{
+          "Station": 9,
+          "Name": "AGM154A",
+          "Count": 1
+		},
+        {
+          "Station": 10,
+          "Name": "AGM154A",
+          "Count": 1
+        }
+      ]
+	},
+    {
+      "Name": "Multi-purpose External",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+	    {
+          "Station": 1,
+          "Name": "AIM9X3",
+          "Count": 3
+        },
+        {
+          "Station": 2,
+          "Name": "AIM260A",
+          "Count": 1
+		},
+		{
+          "Station": 3,
+          "Name": "AGM154A",
+          "Count": 1
+		},
+        {
+          "Station": 4,
+          "Name": "AGM154A",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "AIM260A",
+          "Count": 1
+		},
+        {
+          "Station": 6,
+          "Name": "AIM9X3",
+          "Count": 3
+        },
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 1
+		},
+		{
+          "Station": 9,
+          "Name": "AGM154A",
+          "Count": 1
+		},
+        {
+          "Station": 10,
+          "Name": "AGM154A",
+          "Count": 1
+        }
+      ]
+	},
+    {
+      "Name": "AIM260+GBU39B",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 1
+		},
+		{
+          "Station": 9,
+          "Name": "GBU39B",
+          "Count": 3
+		},
+        {
+          "Station": 10,
+          "Name": "GBU39B",
+          "Count": 3
+        }
+      ]
+	},
+    {
+      "Name": "Ground Attack External",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+	    {
+          "Station": 1,
+          "Name": "AIM9X3",
+          "Count": 3
+        },
+        {
+          "Station": 2,
+          "Name": "AGM154A",
+          "Count": 1
+		},
+		{
+          "Station": 3,
+          "Name": "AGM154A",
+          "Count": 1
+		},
+        {
+          "Station": 4,
+          "Name": "AGM154A",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "AGM154A",
+          "Count": 1
+		},
+        {
+          "Station": 6,
+          "Name": "AIM9X3",
+          "Count": 3
+        },
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 1
+		},
+		{
+          "Station": 9,
+          "Name": "AIM260B",
+          "Count": 1
+		},
+        {
+          "Station": 10,
+          "Name": "AIM260B",
+          "Count": 1
+        }
+      ]
+	},
+    {
+      "Name": "Ground Attack (Bomb) External",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+	    {
+          "Station": 1,
+          "Name": "AIM9X3",
+          "Count": 3
+        },
+        {
+          "Station": 2,
+          "Name": "GBU39B",
+          "Count": 3
+		},
+		{
+          "Station": 3,
+          "Name": "GBU39B",
+          "Count": 3
+		},
+        {
+          "Station": 4,
+          "Name": "GBU39B",
+          "Count": 3
+        },
+        {
+          "Station": 5,
+          "Name": "GBU39B",
+          "Count": 3
+		},
+        {
+          "Station": 6,
+          "Name": "AIM9X3",
+          "Count": 3
+        },
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 2
+        },
+        {
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 2
+		},
+		{
+          "Station": 9,
+          "Name": "GBU39B",
+          "Count": 2
+		},
+        {
+          "Station": 10,
+          "Name": "GBU39B",
+          "Count": 2
+        }
+      ]
+	},
+    {
+      "Name": "AIM260B+AGM158B",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 2
+        },
+        {
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 1
+		},
+        {
+          "Station": 9,
+          "Name": "AGM158B",
+          "Count": 1
+        },
+        {
+          "Station": 10,
+          "Name": "AGM158B",
+          "Count": 2
+        }
+      ]
+	},
+    {
+      "Name": "AIM9X+GBU39B",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AIM9X3",
+          "Count": 2
+        },
+        {
+          "Station": 8,
+          "Name": "AIM9X3",
+          "Count": 3
+		},
+        {
+          "Station": 9,
+          "Name": "GBU39B",
+          "Count": 3
+        },
+        {
+          "Station": 10,
+          "Name": "GBU39B",
+          "Count": 2
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 2
+        },
+        {
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 2
+		},
+        {
+          "Station": 9,
+          "Name": "AIM260B",
+          "Count": 2
+        },
+        {
+          "Station": 10,
+          "Name": "AIM260B",
+          "Count": 2
+        }
+      ]
+	},
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 1
+		},
+        {
+          "Station": 9,
+          "Name": "AIM9X3",
+          "Count": 3
+        },
+        {
+          "Station": 10,
+          "Name": "AIM9X3",
+          "Count": 3
+        }
+      ]
+	},
+    {
+      "Name": "Air Superiority MAX",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 3
+        },
+		{
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 3
+        },
+        {
+          "Station": 9,
+          "Name": "AIM260B",
+          "Count": 3
+		},
+        {
+          "Station": 10,
+          "Name": "AIM260B",
+          "Count": 3
+        }
+      ]
+	},
+    {
+      "Name": "Air Superiority MAX External",
+      "NormalizedFuel": 0.7,
+      "Stores": [
+	    {
+          "Station": 1,
+          "Name": "AIM9X3",
+          "Count": 3
+        },
+		{
+          "Station": 2,
+          "Name": "AIM260A",
+          "Count": 2
+        },
+        {
+          "Station": 3,
+          "Name": "AIM260A",
+          "Count": 2
+		},
+        {
+          "Station": 4,
+          "Name": "AIM260A",
+          "Count": 2
+        },
+        {
+          "Station": 5,
+          "Name": "AIM260A",
+          "Count": 2
+		},
+        {
+          "Station": 6,
+          "Name": "AIM9X3",
+          "Count": 3
+        },
+        {
+          "Station": 7,
+          "Name": "AIM260B",
+          "Count": 3
+        },
+		{
+          "Station": 8,
+          "Name": "AIM260B",
+          "Count": 2
+        },
+        {
+          "Station": 9,
+          "Name": "AIM260B",
+          "Count": 2
+		},
+        {
+          "Station": 10,
+          "Name": "AIM260B",
+          "Count": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Su24M",
+    "DisplayName": "Su-24M",
+    "Category": "FixedWing",
+    "Filter": "Attacker",
+    "IsFancy": true,
+    "Description": "A twin-engine tactical bomber with variable-sweep wings and an impressively low takeoff speed. \n\nThe \"M\" variant allows aerial refueling, expanded payload compatibility, added a laser designator and a new navigation system.",
+    "Tactics": "Being designed for low level, behind-line ground attack strikes, the Su-24 exceeds at striking a specific target and bolting before defenses can land an effective shot."
+  }
+]

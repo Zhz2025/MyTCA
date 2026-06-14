@@ -1,0 +1,65 @@
+{
+    "Name": "RIM2DN",
+    "DisplayName": "RIM-2D[N] Terrier",
+    "Description": "Large, but advanced naval SAM to be used with USN missile cruisers. 1KT Nuclear warhead.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/tsc/missiles/rim2dn.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchHeavy",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 1470.0,
+    "Length": 8.0,
+    "Diameter": 0.35,
+    "Drag": 0.08,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.5,
+      "Delay": 0.0,
+      "Thrust": 257.5, //Hercules Mk12 Booster//
+      "Discard": "Booster",
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 11.0,
+      "Delay": 4.4,
+      "Thrust": 44.2, //Aerojet(??? i dont actually know if aerojet made this) Mk7 sustainer//
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "Navigation": "Loft",
+    "LoftAngleMax": 1.0,
+    "LoftMinTTI": 10.0,
+    "LoftMaxTTI": 20.0,
+    "Prediction": 0.7,
+    "Responsiveness": 0.8,
+    "MaxG": 10,
+    "MaxRange": 46000,
+    "EffectiveRange": 57000,
+    "SeekerDelay": 1.0,
+    "SeekerFOV": 75,
+    "MaxTurnRate": 10,
+    "SpeedOptimal": 800,
+    "SpeedMinimum": 400,
+    "CountermeasureResistance": 0.9
+  },
+  "Warhead": {
+    "ArmTime": 5.0,
+    "BlastRadius": 440.0,
+    "ImpactDamage": 4000,
+    "SplashDamage": 600,
+    "Force": 5500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 200.0,
+    "SelfDestruct": 80
+  },
+  "Effects": {
+    "Air": "assets/mod/fx/2ktab.prefab",
+    "Ground": "assets/mod/fx/2ktab.prefab",
+    "Water": "assets/mod/fx/2ktab.prefab",
+    "CraterSize": "Huge"
+  }
+}

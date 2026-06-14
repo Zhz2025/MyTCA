@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "CBU87",
+    "DisplayName": "CBU-87",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Cluster bomb designed for taking out vehicles and armored units.",
+    "Tactics": "Cluster bombs use an airburst fuze. The lower to the ground they are deployed, the tighter the spread of bomblets."
+  },
+  {
+    "Name": "Mk20",
+    "DisplayName": "CBU-100",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "Cluster bomb designed for taking out vehicles and armored units.",
+    "Tactics": "Cluster bombs use an airburst fuze. The lower to the ground they are deployed, the tighter the spread of bomblets."
+  },
+  {
+    "Name": "CBU103",
+    "DisplayName": "CBU-103",
+    "Category": "Munition",
+    "Filter": "Bomb",
+    "Description": "GPS-guided cluster bomb designed for taking out vehicles and armored units.",
+    "Tactics": "Cluster bombs use an airburst fuze. The lower to the ground they are deployed, the tighter the spread of bomblets."
+  }
+]

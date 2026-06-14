@@ -1,0 +1,216 @@
+{
+  "Name": "Tornado ADV",
+  "AmmoBelts": [
+    {
+      "Name": "Air Targets",
+      "Ammo": ["DM21", "DM21", "DM21", "DM21", "DM13"]
+    },
+    {
+      "Name": "Tracer",
+      "Ammo": ["DM13"]
+    },
+    {
+      "Name": "Stealth",
+      "Ammo": ["DM21"]
+    }
+  ],
+  "AllowedStores": [
+    {
+      "Store": "AIM9M",
+      "MaxCountPerStation": {
+        "-1": 1,
+        "6": 1,
+        "-6": 1,
+        "-5": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail"
+      }
+    },
+    {
+      "Store": "1500ltrL",
+      "MaxCountPerStation": {
+        "1": 1
+      },
+      "LauncherModelPaths": {}
+    },
+    {
+      "Store": "1500ltrR",
+      "MaxCountPerStation": {
+        "5": 1
+      },
+      "LauncherModelPaths": {}
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 1.0,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 0.4,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "Skyflash5000alt",
+          "Count": 1
+        },
+        {
+          "Station": -2,
+          "Name": "Skyflash5000alt",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "Skyflash5000alt",
+          "Count": 1
+        },
+        {
+          "Station": -4,
+          "Name": "Skyflash5000alt",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Ranged Superiority",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "1500ltrL",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "Skyflash5000alt",
+          "Count": 1
+        },
+        {
+          "Station": -2,
+          "Name": "Skyflash5000alt",
+          "Count": 1
+        },
+        {
+          "Station": 4,
+          "Name": "Skyflash5000alt",
+          "Count": 1
+        },
+        {
+          "Station": -4,
+          "Name": "Skyflash5000alt",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "1500ltrR",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 0.6,
+      "Stores": [
+        {
+          "Station": -1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 1,
+          "Name": "1500ltrL",
+          "Count": 1
+        },
+        {
+          "Station": -6,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "1500ltrR",
+          "Count": 1
+        },
+        {
+          "Station": -5,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

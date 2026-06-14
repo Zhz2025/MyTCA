@@ -1,0 +1,53 @@
+{
+    "Name": "S8KO",
+    "DisplayName": "80mm S-8KO HEAT",
+    "Description": "Soviet 80mm anti-armour/personnel HEAT rocket",
+    "StoreType": "Munition",
+    "ModelPath": "assets/uw/s8ko.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 235, 235, 231 ],
+    "Mass": 11.3,
+    "Length": 1.57,
+    "Diameter": 0.8,
+    "Drag": 0.001,
+    
+  "MotorStages": [
+    {
+      "Duration": 2.0,
+      "Delay": 0.0,
+      "Thrust": 3.6,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "None",
+    "MaxG": 0,
+    "MaxRange": 4000,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 360,
+    "MaxTurnRate": 0,
+    "SpeedMinimum": 10
+  },
+  "Warhead": {
+      "ArmTime": 0.1,
+      "BlastRadius": 7.0,
+      "ImpactDamage": 120,
+      "ImpactPenetration": 16,
+      "SplashPenetration": 1,
+      "SplashDamage": 63,
+      "Force": 1000.0,
+      "Fuze": "Impact"
+    },
+     "Effects": {
+      "Air": "Effects/Explosion/ExplosionAirSmall",
+      "Ground": "Effects/Explosion/ExplosionGroundSmall",
+      "Water": "Effects/Explosion/ExplosionWaterSmall",
+      "CraterSize": "Small"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.1,
+    "Deployed": "Extended",
+  }
+}

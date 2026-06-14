@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "R60",
+    "DisplayName": "R-60A",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Compact Soviet short-range IR AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-60 series is a family of lightweight short-range IR seeking missiles as dogfight weapons for every sort of aircraft under the sun.\n\nThe \"A\" variant has an optical fuze and is limited to rear/side aspect shots against most targets."
+  },
+  {
+    "Name": "R60AK",
+    "DisplayName": "R-60AK",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Compact Soviet short-range IR AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-60 series is a family of lightweight short-range IR seeking missiles as dogfight weapons for every sort of aircraft under the sun.\n\nThe \"AK\" variant has a radio fuze and is limited to rear/side aspect shots against most targets."
+  },
+  {
+    "Name": "R60M",
+    "DisplayName": "R-60M",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Compact Soviet short-range IR AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-60 series is a family of lightweight short-range IR seeking missiles as dogfight weapons for every sort of aircraft under the sun.\n\nThe \"M\" variant is an all-aspect rebuild of the optically fuzed R-60A, with a larger motor and much better seeker, but trades this for slightly less G performance due to the heavier weight."
+  },
+  {
+    "Name": "R60MK",
+    "DisplayName": "R-60MK",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Compact Soviet short-range IR AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-60 series is a family of lightweight short-range IR seeking missiles as dogfight weapons for every sort of aircraft under the sun.\n\nThe \"MK\" variant is an all-aspect rebuild of the radio fuzed R-60AK, with a larger motor and much better seeker, but trades this for slightly less G performance due to the heavier weight."
+  },
+  {
+    "Name": "R60MK1",
+    "DisplayName": "R-60MK1",
+    "Category": "Munition",
+    "Filter": "AAM",
+    "Description": "Compact Soviet short-range IR AAM.",
+    "Tactics": "Firing IR guided missiles from behind a target ensures the best possible tracking and resistance to countermeasure flares.\n\nThe R-60 series is a family of lightweight short-range IR seeking missiles as dogfight weapons for every sort of aircraft under the sun.\n\nThe \"MK1\" variant is a modernization of the MK, improving its seeker in every way."
+  }
+]

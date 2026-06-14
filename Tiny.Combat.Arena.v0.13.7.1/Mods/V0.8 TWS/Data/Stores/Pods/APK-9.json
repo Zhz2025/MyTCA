@@ -1,0 +1,12 @@
+{
+  "Name": "APK9",
+  "DisplayName": "APK-9",
+  "Description": "Datalink pod for Kh-59",
+  "StoreType": "Cosmetic",
+  "ModelPath": "assets/mod/weapons/pods/apk-9.fbx",
+  "DotColors": [ 215, 216, 210 ],
+  "Mass": 260.0,
+  "Length": 4.00,
+  "Diameter": 0.450,
+  "Drag": 0.1,
+}

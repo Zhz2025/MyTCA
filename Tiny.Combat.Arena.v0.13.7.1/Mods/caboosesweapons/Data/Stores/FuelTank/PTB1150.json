@@ -1,0 +1,16 @@
+{
+  "Name": "PTB1150",
+  "DisplayName": "PTB-1150",
+  "Description": "Extra fuel at the cost of increased weight and drag",
+  "StoreType": "FuelTank",
+  "ModelPath": "assets/mod/ptb1150.fbx",
+  "DotColors": [ 143, 149, 163 ],
+  "Mass": 85.0,
+  "Length": 3.85,
+  "Diameter": 0.9,
+  "Drag": 0.1,
+
+  "Fuel": {
+    "FuelWeight": 891.0
+  }
+}

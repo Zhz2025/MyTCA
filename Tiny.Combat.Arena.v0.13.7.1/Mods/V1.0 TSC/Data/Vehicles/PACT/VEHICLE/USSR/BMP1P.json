@@ -1,0 +1,135 @@
+{
+  "Name": "BMP1P",
+  "ModelPath": "assets/tsc/vehicles/pact/bmp1p.fbx",
+  "VisualSubmesh": "Model",
+  "HP": 180,
+  "Armor": 2,
+  "ViewRadius": 8,
+  "CaptureStrength": 1,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "Vehicle",
+  "IsStatic": false,
+  "IsImportant": false,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Radiation": 0,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 2.1,
+    "Width": 3.5,
+    "Length": 7.2
+  },
+  "Movement": {
+    "MaxSpeed": 18,
+    "Acceleration": 14,
+    "TurnRate": 50
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Weapon": "2A28",
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "Turret",
+        "TurretElevation": "Gun",
+        "Barrels": [
+          {"Barrel": "Gun", "FirePoint": "Fire1"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 6,
+        "Elevation": 15,
+        "Depression": 5,
+        "TraverseSpeed": 20,
+        "IsTraverseLimited": false,
+        "LeftLimit": 120,
+        "RightLimit": 120
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 3,
+        "MaxRange": 2300,
+        "PriorityType": "Vehicle",
+        "CanTargetAircraft": false,
+        "CanTargetVehicles": true,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 3,
+        "AimTimeMax": 7
+      },
+      "Error": {
+        "Leading": 25,
+        "EffectiveRange": 150,
+        "FalloffRange": 450,
+        "FalloffError": 50,
+        "OffsetSpeed": 0.3
+      },
+      "Recoil": { }
+    },
+    {
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "9M113",
+        "FireDelay": 8,
+        "LaunchSpeed": 65,
+        "ReloadTime": 12,
+        "ReloadCount": 5,
+        "HideMunition": true
+      },
+      "Model": {
+        "TurretParent": "Gun",
+        "TurretAzimuth": "LauncherTraverse",
+        "TurretElevation": "MissileRail",
+        "LauncherMounts": ["FireMissile"]
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 4,
+        "PassiveResponseTime": 6,
+        "MaxRange": 3950,
+        "PriorityType": "Armor",
+        "CanTargetAircraft": false,
+        "CanTargetVehicles": true,
+        "CanTargetShips": true,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+          "AimTimeMin": 3,
+          "AimTimeMax": 6
+      },
+      "Motion": {
+        "ElevationSpeed": 15,
+        "Elevation": 10,
+        "Depression": 10,
+        "TraverseSpeed": 20,
+        "IsTraverseLimited": false
+      }
+    }
+  ]
+}

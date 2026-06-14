@@ -1,0 +1,54 @@
+{
+    "Name": "AGM65A",
+    "DisplayName": "AGM-65A",
+    "Description": "IR guided air to ground guided missile",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/agm65/agm-65a.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 101, 118, 87 ],
+    "Mass": 210.5,
+    "Length": 2.4,
+    "Diameter": 0.305,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 4.0,
+      "Delay": 0.0,
+      "Thrust": 16.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Visual",
+    "Navigation": "Loft",
+    "LoftAngleMax": 20.0,
+    "LoftMinTTI": 3.0,
+    "LoftMaxTTI": 12.0,
+    "MaxRange": 26000.0,
+    "EffectiveRange": 6350,
+    "MaxG": 16,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 108,
+    "MaxTurnRate": 5,
+    "SpeedOptimal": 150,
+    "SpeedMinimum": 75
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 35.0,
+    "ImpactDamage": 750,
+	"ImpactPenetration": 35,
+	"SplashPenetration": 0,
+    "SplashDamage": 150,
+    "Force": 1500.0,
+    "Fuze": "Impact",
+    "SelfDestruct": 105
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

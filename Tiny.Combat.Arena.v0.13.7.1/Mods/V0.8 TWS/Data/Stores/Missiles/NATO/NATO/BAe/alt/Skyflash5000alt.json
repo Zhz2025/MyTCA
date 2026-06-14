@@ -1,0 +1,50 @@
+{
+    "Name": "Skyflash5000alt",
+    "DisplayName": "Skyflash 5000 TEMP", //Tornado Embodied Modification Package//
+    "Description": "British AIM-7E variant with improved seeker.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/bae/skyflash5000alt.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchMedium",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 195.1,
+    "Length": 3.6,
+    "Diameter": 0.200,
+    "Drag": 0.03,
+	
+  "MotorStages": [
+    {
+      "Duration": 2.9,
+      "Delay": 0.3,
+      "Thrust": 33.8,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Medium"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 25,
+    "MaxRange": 50000,
+    "EffectiveRange": 40000,
+    "SeekerDelay": 1.00,
+    "SeekerFOV": 92,
+    "MaxTurnRate": 44,
+    "SpeedOptimal": 600,
+    "SpeedMinimum": 210,
+    "CountermeasureRate": 0.51
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 30.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 40
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

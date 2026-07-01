@@ -161,12 +161,12 @@
     "Loadouts": [
       {
         "Name": "Clean",
-        "NormalizedFuel": 1.0,
+        "NormalizedFuel": 0.3,
         "Stores": []
       },
       {
         "Name": "Dogfight",
-        "NormalizedFuel": 0.6,
+        "NormalizedFuel": 0.3,
         "Stores": [
           {
             "Station": 1,
@@ -182,7 +182,7 @@
       },
       {
         "Name": "Interceptor",
-        "NormalizedFuel": 0.6,
+        "NormalizedFuel": 0.3,
         "Stores": [
           {
             "Station": 1,
@@ -228,7 +228,7 @@
       },
       {
         "Name": "AIR Defense",
-        "NormalizedFuel": 0.6,
+        "NormalizedFuel": 0.3,
         "Stores": [
           {
             "Station": 1,

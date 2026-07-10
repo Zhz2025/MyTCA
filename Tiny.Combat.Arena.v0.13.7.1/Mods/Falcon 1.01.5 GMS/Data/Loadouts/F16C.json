@@ -584,7 +584,7 @@
     },
     {
       "Name": "DogFightMax",
-      "NormalizedFuel": 1.0,
+      "NormalizedFuel": 0.3,
       "Stores": [
         {
           "Station": 1,

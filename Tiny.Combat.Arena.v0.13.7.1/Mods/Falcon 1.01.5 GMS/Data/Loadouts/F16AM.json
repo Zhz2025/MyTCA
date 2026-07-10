@@ -446,7 +446,7 @@
     },
     {
       "Name": "Dogfight",
-      "NormalizedFuel": 1.0,
+      "NormalizedFuel": 0.5,
       "Stores": [
         {
           "Station": 1,
@@ -519,7 +519,7 @@
     },
     {
       "Name": "Air Superiority",
-      "NormalizedFuel": 1.0,
+      "NormalizedFuel": 0.5,
       "Stores": [
         {
           "Station": 1,
@@ -534,11 +534,6 @@
         {
           "Station": 3,
           "Name": "AIM120B",
-          "Count": 1
-        },
-        {
-          "Station": 5,
-          "Name": "F-16A300Gal",
           "Count": 1
         },
         {
@@ -559,8 +554,44 @@
       ]
     },
     {
-      "Name": "ACM 2x120B 2x9JU 1.0F",
-      "NormalizedFuel": 1.0,
+      "Name": "DogFightMax",
+      "NormalizedFuel": 0.5,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9M8",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "AIM9M",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "AIM9M8",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "AIM9M8",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AIM9M",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "AIM9M8",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "ACM 2x120B 2x9JU 0.5F",
+      "NormalizedFuel": 0.5,
       "Stores": [
         {
           "Station": 1,
@@ -585,8 +616,8 @@
       ]
     },
     {
-      "Name": "ACM 2x120B 2x9M8 1.0F",
-      "NormalizedFuel": 1.0,
+      "Name": "ACM 2x120B 2x9M8 0.5F",
+      "NormalizedFuel": 0.5,
       "Stores": [
         {
           "Station": 1,
@@ -611,8 +642,8 @@
       ]
     },
     {
-      "Name": "ACM 4x120B 2x9M8",
-      "NormalizedFuel": 1.0,
+      "Name": "ACM 4x120B 2x9M8 0.5F",
+      "NormalizedFuel": 0.5,
       "Stores": [
         {
           "Station": 1,
@@ -627,16 +658,6 @@
         {
           "Station": 3,
           "Name": "AIM120B",
-          "Count": 1
-        },
-        {
-          "Station": 4,
-          "Name": "F-16A370Gal",
-          "Count": 1
-        },
-        {
-          "Station": 6,
-          "Name": "F-16A370Gal",
           "Count": 1
         },
         {

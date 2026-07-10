@@ -583,6 +583,42 @@
       ]
     },
     {
+      "Name": "DogFightMax",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9M8",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "AIM9M8",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "AIM9M8",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "AIM9M8",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AIM9M8",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "AIM9M8",
+          "Count": 1
+        }
+      ]
+    },
+    {
       "Name": "ACM 4x120B 2x9M8 0.5F",
       "NormalizedFuel": 0.5,
       "Stores": [

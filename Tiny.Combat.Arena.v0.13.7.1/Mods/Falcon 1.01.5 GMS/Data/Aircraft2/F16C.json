@@ -140,8 +140,8 @@
     "Flares": 60,
     "Chaff": 60,
     "FireDelay": 0.4,
-    "LaunchSpeed": 15,
-	"FlareEffectiveness": 1.1,
+    "LaunchSpeed": 35,
+	"FlareEffectiveness": 1.0,
     "FlareHardpoints": ["CMLauncher1", "CMLauncher2"],
     "ChaffHardpoints": ["CMLauncher2", "CMLauncher1"]
   },

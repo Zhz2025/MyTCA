@@ -7,7 +7,7 @@
     "AmmoCount": 100,
     "Gun":
     {
-      "FireDelay": 0.1,
+      "FireDelay": 2.0,
       "FireDelayRandomization": 0.0,
       "MuzzleVelocity": 900,
       "Deviation": 0.15,
@@ -34,7 +34,7 @@
     "AmmoCount": 100,
     "Gun":
     {
-      "FireDelay": 0.07,
+      "FireDelay": 2.0,
       "FireDelayRandomization": 0.0,
       "MuzzleVelocity": 850,
       "Deviation": 0.15,
@@ -115,7 +115,7 @@
     "AmmoCount": 100,
     "Gun":
     {
-      "FireDelay": 0.10,
+      "FireDelay": 2.0,
       "FireDelayRandomization": 0.0,
       "MuzzleVelocity": 1005,
       "Deviation": 0.15,

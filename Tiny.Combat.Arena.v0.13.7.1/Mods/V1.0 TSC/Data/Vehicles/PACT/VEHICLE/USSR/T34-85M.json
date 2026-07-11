@@ -11,8 +11,18 @@
   "IsStatic": false,
   "IsImportant": false,
   "Signature": {
-    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
-    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Infrared": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
+    "Radar": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
     "Radiation": 0,
     "RadiationFOV": 360.0,
     "Visual": 1
@@ -35,12 +45,21 @@
     "TrailOffset": 3
   },
   "Wreck": {
-    "TimeToLive": 600,
+    "TimeToLive": 120,
     "CraterSize": 10,
     "Effects": [
-      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
-      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
-      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+      {
+        "FX": "Effects/Wreck/WreckSmokeShort",
+        "Chance": 50
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmoke",
+        "Chance": 30
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmokeLinger",
+        "Chance": 20
+      }
     ]
   },
   "Scaling": {
@@ -56,7 +75,10 @@
         "TurretAzimuth": "turret",
         "TurretElevation": "gun",
         "Barrels": [
-          {"Barrel": "barrel", "FirePoint": "fire"}
+          {
+            "Barrel": "barrel",
+            "FirePoint": "fire"
+          }
         ]
       },
       "Motion": {

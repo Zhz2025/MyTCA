@@ -11,8 +11,18 @@
   "IsStatic": false,
   "IsImportant": true,
   "Signature": {
-    "Infrared": [ {"Angle": 0, "Signature": 0.4} ],
-    "Radar": [ {"Angle": 0, "Signature": 40000} ],
+    "Infrared": [
+      {
+        "Angle": 0,
+        "Signature": 0.4
+      }
+    ],
+    "Radar": [
+      {
+        "Angle": 0,
+        "Signature": 40000
+      }
+    ],
     "Radiation": 1,
     "RadiationFOV": 360.0,
     "Visual": 1
@@ -35,12 +45,21 @@
     "TrailOffset": 3
   },
   "Wreck": {
-    "TimeToLive": 600,
+    "TimeToLive": 120,
     "CraterSize": 10,
     "Effects": [
-      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
-      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
-      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+      {
+        "FX": "Effects/Wreck/WreckSmokeShort",
+        "Chance": 50
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmoke",
+        "Chance": 30
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmokeLinger",
+        "Chance": 20
+      }
     ]
   },
   "Sensors": [
@@ -75,7 +94,13 @@
         "TurretParent": "Model",
         "TurretAzimuth": "Hydraulics",
         "TurretElevation": "Elevation",
-        "LauncherMounts": ["Tube0", "Tube1", "Tube2", "Tube3", "Tube4"]
+        "LauncherMounts": [
+          "Tube0",
+          "Tube1",
+          "Tube2",
+          "Tube3",
+          "Tube4"
+        ]
       },
       "Targeting": {
         "SelfTargeting": true,
@@ -90,8 +115,8 @@
         "CanTargetStructures": false
       },
       "Firing": {
-          "AimTimeMin": 0,
-          "AimTimeMax": 0
+        "AimTimeMin": 0,
+        "AimTimeMax": 0
       },
       "Motion": {
         "ElevationSpeed": 10,

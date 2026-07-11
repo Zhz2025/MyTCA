@@ -11,8 +11,18 @@
   "IsStatic": false,
   "IsImportant": true,
   "Signature": {
-    "Infrared": [ {"Angle": 0, "Signature": 0.4} ],
-    "Radar": [ {"Angle": 0, "Signature": 180} ],
+    "Infrared": [
+      {
+        "Angle": 0,
+        "Signature": 0.4
+      }
+    ],
+    "Radar": [
+      {
+        "Angle": 0,
+        "Signature": 180
+      }
+    ],
     "Radiation": 1,
     "RadiationFOV": 360.0,
     "Visual": 1
@@ -35,12 +45,21 @@
     "TrailOffset": 3
   },
   "Wreck": {
-    "TimeToLive": 600,
+    "TimeToLive": 120,
     "CraterSize": 10,
     "Effects": [
-      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
-      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
-      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+      {
+        "FX": "Effects/Wreck/WreckSmokeShort",
+        "Chance": 50
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmoke",
+        "Chance": 30
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmokeLinger",
+        "Chance": 20
+      }
     ]
   },
   "Sensors": [
@@ -69,10 +88,34 @@
         "TurretAzimuth": "Turret",
         "TurretElevation": "Gun",
         "Barrels": [
-          {"Barrel": "Gun", "FirePoint": "Fire1", "EjectionPort": "ShellEjectUpper", "EjectionSpeed": 8, "ShellDiameter": 50},
-          {"Barrel": "Gun", "FirePoint": "Fire2", "EjectionPort": "ShellEjectLower", "EjectionSpeed": 8, "ShellDiameter": 50},
-          {"Barrel": "Gun", "FirePoint": "Fire3", "EjectionPort": "ShellEjectUpper", "EjectionSpeed": 8, "ShellDiameter": 50},
-          {"Barrel": "Gun", "FirePoint": "Fire4", "EjectionPort": "ShellEjectLower", "EjectionSpeed": 8, "ShellDiameter": 50}
+          {
+            "Barrel": "Gun",
+            "FirePoint": "Fire1",
+            "EjectionPort": "ShellEjectUpper",
+            "EjectionSpeed": 8,
+            "ShellDiameter": 50
+          },
+          {
+            "Barrel": "Gun",
+            "FirePoint": "Fire2",
+            "EjectionPort": "ShellEjectLower",
+            "EjectionSpeed": 8,
+            "ShellDiameter": 50
+          },
+          {
+            "Barrel": "Gun",
+            "FirePoint": "Fire3",
+            "EjectionPort": "ShellEjectUpper",
+            "EjectionSpeed": 8,
+            "ShellDiameter": 50
+          },
+          {
+            "Barrel": "Gun",
+            "FirePoint": "Fire4",
+            "EjectionPort": "ShellEjectLower",
+            "EjectionSpeed": 8,
+            "ShellDiameter": 50
+          }
         ]
       },
       "Motion": {
@@ -107,9 +150,9 @@
         "EffectiveRange": 2750,
         "FalloffRange": 2500,
         "FalloffError": 250,
-        "OffsetSpeed":0.5
+        "OffsetSpeed": 0.5
       },
-      "Recoil": { }
+      "Recoil": {}
     }
   ]
 }

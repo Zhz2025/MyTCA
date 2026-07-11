@@ -11,8 +11,18 @@
   "IsStatic": false,
   "IsImportant": true,
   "Signature": {
-    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
-    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Infrared": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
+    "Radar": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
     "Radiation": 0,
     "RadiationFOV": 360.0,
     "Visual": 1
@@ -35,12 +45,21 @@
     "TrailOffset": 3
   },
   "Wreck": {
-    "TimeToLive": 600,
+    "TimeToLive": 120,
     "CraterSize": 10,
     "Effects": [
-      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
-      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
-      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+      {
+        "FX": "Effects/Wreck/WreckSmokeShort",
+        "Chance": 50
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmoke",
+        "Chance": 30
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmokeLinger",
+        "Chance": 20
+      }
     ]
   },
   "Scaling": {
@@ -63,7 +82,9 @@
         "TurretParent": "Model",
         "TurretAzimuth": "testlower",
         "TurretElevation": "testlower",
-        "LauncherMounts": ["testlower"]
+        "LauncherMounts": [
+          "testlower"
+        ]
       },
       "Targeting": {
         "SelfTargeting": true,
@@ -77,8 +98,8 @@
         "CanTargetStructures": false
       },
       "Firing": {
-          "AimTimeMin": 99998,
-          "AimTimeMax": 99999
+        "AimTimeMin": 99998,
+        "AimTimeMax": 99999
       },
       "Motion": {
         "ElevationSpeed": 30,
@@ -104,7 +125,9 @@
         "TurretParent": "testlower",
         "TurretAzimuth": "testmiddle",
         "TurretElevation": "testmiddle",
-        "LauncherMounts": ["testmiddle"]
+        "LauncherMounts": [
+          "testmiddle"
+        ]
       },
       "Targeting": {
         "SelfTargeting": true,
@@ -118,8 +141,8 @@
         "CanTargetStructures": false
       },
       "Firing": {
-          "AimTimeMin": 99998,
-          "AimTimeMax": 99999
+        "AimTimeMin": 99998,
+        "AimTimeMax": 99999
       },
       "Motion": {
         "ElevationSpeed": 60,
@@ -145,7 +168,9 @@
         "TurretParent": "testmiddle",
         "TurretAzimuth": "testupper",
         "TurretElevation": "testupper",
-        "LauncherMounts": ["testupper"]
+        "LauncherMounts": [
+          "testupper"
+        ]
       },
       "Targeting": {
         "SelfTargeting": true,
@@ -159,8 +184,8 @@
         "CanTargetStructures": false
       },
       "Firing": {
-          "AimTimeMin": 99998,
-          "AimTimeMax": 99999
+        "AimTimeMin": 99998,
+        "AimTimeMax": 99999
       },
       "Motion": {
         "ElevationSpeed": 30,
@@ -186,7 +211,14 @@
         "TurretParent": "testupper",
         "TurretAzimuth": "brdm2_strela1_turret",
         "TurretElevation": "strela1",
-        "LauncherMounts": ["Mount1", "Mount2", "Mount3", "Mount4", "Mount5", "Mount6"]
+        "LauncherMounts": [
+          "Mount1",
+          "Mount2",
+          "Mount3",
+          "Mount4",
+          "Mount5",
+          "Mount6"
+        ]
       },
       "Targeting": {
         "SelfTargeting": true,
@@ -200,8 +232,8 @@
         "CanTargetStructures": false
       },
       "Firing": {
-          "AimTimeMin": 1,
-          "AimTimeMax": 3
+        "AimTimeMin": 1,
+        "AimTimeMax": 3
       },
       "Motion": {
         "ElevationSpeed": 15,

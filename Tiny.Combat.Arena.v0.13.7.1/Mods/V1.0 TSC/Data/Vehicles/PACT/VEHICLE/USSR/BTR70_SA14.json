@@ -11,8 +11,18 @@
   "IsStatic": false,
   "IsImportant": false,
   "Signature": {
-    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
-    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Infrared": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
+    "Radar": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
     "Radiation": 0,
     "RadiationFOV": 360.0,
     "Visual": 1
@@ -35,12 +45,21 @@
     "TrailOffset": 3
   },
   "Wreck": {
-    "TimeToLive": 600,
+    "TimeToLive": 120,
     "CraterSize": 10,
     "Effects": [
-      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
-      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
-      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+      {
+        "FX": "Effects/Wreck/WreckSmokeShort",
+        "Chance": 50
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmoke",
+        "Chance": 30
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmokeLinger",
+        "Chance": 20
+      }
     ]
   },
   "Scaling": {
@@ -56,7 +75,10 @@
         "TurretAzimuth": "Turret",
         "TurretElevation": "Gun",
         "Barrels": [
-          {"Barrel": "Gun", "FirePoint": "Fire"}
+          {
+            "Barrel": "Gun",
+            "FirePoint": "Fire"
+          }
         ]
       },
       "Motion": {
@@ -92,7 +114,7 @@
         "FalloffError": 50,
         "OffsetSpeed": 0.3
       },
-      "Recoil": { }
+      "Recoil": {}
     },
     {
       "Type": "Missile",
@@ -108,7 +130,9 @@
         "TurretParent": "Model",
         "TurretAzimuth": "SovietInfantry",
         "TurretElevation": "Arms",
-        "LauncherMounts": ["FireMissile"]
+        "LauncherMounts": [
+          "FireMissile"
+        ]
       },
       "Targeting": {
         "SelfTargeting": true,
@@ -122,8 +146,8 @@
         "CanTargetStructures": false
       },
       "Firing": {
-          "AimTimeMin": 2,
-          "AimTimeMax": 12
+        "AimTimeMin": 2,
+        "AimTimeMax": 12
       },
       "Motion": {
         "ElevationSpeed": 70,

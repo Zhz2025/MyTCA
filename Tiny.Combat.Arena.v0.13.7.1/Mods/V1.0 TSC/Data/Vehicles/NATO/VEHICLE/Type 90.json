@@ -37,7 +37,7 @@
     "TrailOffset": 3
   },
   "Wreck": {
-    "TimeToLive": 600,
+    "TimeToLive": 120,
     "CraterSize": 10,
     "Effects": [
       {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},

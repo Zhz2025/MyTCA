@@ -11,8 +11,18 @@
   "IsStatic": false,
   "IsImportant": true,
   "Signature": {
-    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
-    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Infrared": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
+    "Radar": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
     "Radiation": 1,
     "RadiationFOV": 360.0,
     "Visual": 1
@@ -35,12 +45,21 @@
     "TrailOffset": 3
   },
   "Wreck": {
-    "TimeToLive": 600,
+    "TimeToLive": 120,
     "CraterSize": 10,
     "Effects": [
-      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
-      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
-      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+      {
+        "FX": "Effects/Wreck/WreckSmokeShort",
+        "Chance": 50
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmoke",
+        "Chance": 30
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmokeLinger",
+        "Chance": 20
+      }
     ]
   },
   "Scaling": {
@@ -63,7 +82,12 @@
         "TurretParent": "TurretRearFacingParent",
         "TurretAzimuth": "TurretBase",
         "TurretElevation": "TurretBarrels",
-        "LauncherMounts": ["Mount1", "Mount2", "Mount3", "Mount4"]
+        "LauncherMounts": [
+          "Mount1",
+          "Mount2",
+          "Mount3",
+          "Mount4"
+        ]
       },
       "Targeting": {
         "SelfTargeting": true,
@@ -77,8 +101,8 @@
         "CanTargetStructures": false
       },
       "Firing": {
-          "AimTimeMin": 1,
-          "AimTimeMax": 3
+        "AimTimeMin": 1,
+        "AimTimeMax": 3
       },
       "Motion": {
         "ElevationSpeed": 15,

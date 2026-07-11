@@ -11,8 +11,18 @@
   "IsStatic": false,
   "IsImportant": false,
   "Signature": {
-    "Infrared": [ {"Angle": 0, "Signature": 0.3} ],
-    "Radar": [ {"Angle": 0, "Signature": 0.3} ],
+    "Infrared": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
+    "Radar": [
+      {
+        "Angle": 0,
+        "Signature": 0.3
+      }
+    ],
     "Radiation": 0,
     "RadiationFOV": 360.0,
     "Visual": 1
@@ -35,12 +45,21 @@
     "TrailOffset": 3
   },
   "Wreck": {
-    "TimeToLive": 600,
+    "TimeToLive": 120,
     "CraterSize": 10,
     "Effects": [
-      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
-      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
-      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+      {
+        "FX": "Effects/Wreck/WreckSmokeShort",
+        "Chance": 50
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmoke",
+        "Chance": 30
+      },
+      {
+        "FX": "Effects/Wreck/WreckSmokeLinger",
+        "Chance": 20
+      }
     ]
   },
   "Scaling": {
@@ -63,7 +82,9 @@
         "TurretParent": "Model",
         "TurretAzimuth": "TOWturret",
         "TurretElevation": "TOW",
-        "LauncherMounts": ["fire1"]
+        "LauncherMounts": [
+          "fire1"
+        ]
       },
       "Targeting": {
         "SelfTargeting": true,
@@ -77,8 +98,8 @@
         "CanTargetStructures": false
       },
       "Firing": {
-          "AimTimeMin": 1,
-          "AimTimeMax": 3
+        "AimTimeMin": 1,
+        "AimTimeMax": 3
       },
       "Motion": {
         "ElevationSpeed": 15,
@@ -95,7 +116,10 @@
         "TurretAzimuth": "M2",
         "TurretElevation": "M2",
         "Barrels": [
-          {"Barrel": "M2", "FirePoint": "fire2"}
+          {
+            "Barrel": "M2",
+            "FirePoint": "fire2"
+          }
         ]
       },
       "Motion": {
@@ -131,7 +155,7 @@
         "FalloffError": 50,
         "OffsetSpeed": 0.3
       },
-      "Recoil": { }
+      "Recoil": {}
     }
   ]
 }

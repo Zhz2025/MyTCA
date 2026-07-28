@@ -1,0 +1,37 @@
+{
+  "Name": "S8Rocket_D002",
+  "DisplayName": "S-8 [D:0.002]",
+  "Description": "S-8 Rocket - CCIP Drag Test variant",
+  "StoreType": "Munition",
+  "ModelPath": "assets/mod/s8rocket.fbx",
+  "FireSound": "event:/Weapons/MissileLaunchMedium",
+  "DotColors": [ 155, 165, 172 ],
+  "Mass": 11.5,
+  "Length": 1.56,
+  "Diameter": 0.08,
+  "Drag": 0.002,
+
+  "MotorStages": [
+    {
+      "Duration": 0.69,
+      "Delay": 0.0,
+      "Thrust": 5.8,
+      "FXParent": "Motor",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 200,
+    "ImpactPenetration": 2,
+    "SplashDamage": 50,
+    "Force": 1500.0,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

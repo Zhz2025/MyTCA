@@ -46,6 +46,57 @@
       }
     },
     {
+      "Store": "S8Rocket_D001",
+      "MaxCountPerStation": {
+        "9": 20,
+        "8": 20,
+        "7": 20,
+        "6": 20,
+        "5": 20,
+        "4": 20,
+        "3": 20,
+        "2": 20
+      },
+      "LauncherModelPaths": {
+        "1": "assets/mod/b8m1.fbx",
+        "20": "assets/mod/b8m1.fbx"
+      }
+    },
+    {
+      "Store": "S8Rocket_D002",
+      "MaxCountPerStation": {
+        "9": 20,
+        "8": 20,
+        "7": 20,
+        "6": 20,
+        "5": 20,
+        "4": 20,
+        "3": 20,
+        "2": 20
+      },
+      "LauncherModelPaths": {
+        "1": "assets/mod/b8m1.fbx",
+        "20": "assets/mod/b8m1.fbx"
+      }
+    },
+    {
+      "Store": "S8Rocket_D005",
+      "MaxCountPerStation": {
+        "9": 20,
+        "8": 20,
+        "7": 20,
+        "6": 20,
+        "5": 20,
+        "4": 20,
+        "3": 20,
+        "2": 20
+      },
+      "LauncherModelPaths": {
+        "1": "assets/mod/b8m1.fbx",
+        "20": "assets/mod/b8m1.fbx"
+      }
+    },
+    {
       "Store": "X25ML",
       "MaxCountPerStation": {
         "8": 1,
@@ -645,6 +696,52 @@
           "Station": 10,
           "Name": "R60",
           "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "CCIP Drag Test 8xS8 0.35F",
+      "NormalizedFuel": 0.35,
+      "Stores": [
+        {
+          "Station": 2,
+          "Name": "S8Rocket",
+          "Count": 20
+        },
+        {
+          "Station": 3,
+          "Name": "S8Rocket_D001",
+          "Count": 20
+        },
+        {
+          "Station": 4,
+          "Name": "S8Rocket_D002",
+          "Count": 20
+        },
+        {
+          "Station": 5,
+          "Name": "S8Rocket_D005",
+          "Count": 20
+        },
+        {
+          "Station": 6,
+          "Name": "S8Rocket_D005",
+          "Count": 20
+        },
+        {
+          "Station": 7,
+          "Name": "S8Rocket_D002",
+          "Count": 20
+        },
+        {
+          "Station": 8,
+          "Name": "S8Rocket_D001",
+          "Count": 20
+        },
+        {
+          "Station": 9,
+          "Name": "S8Rocket",
+          "Count": 20
         }
       ]
     }

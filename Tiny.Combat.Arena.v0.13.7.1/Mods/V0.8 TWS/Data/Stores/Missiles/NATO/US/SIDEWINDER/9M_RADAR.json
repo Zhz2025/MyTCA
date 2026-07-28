@@ -1,0 +1,70 @@
+{
+    "Name": "9M_RADAR",
+    "DisplayName": "AIM-9M (BVR Mod)",
+    "Description": "Modified IR guided air to air missile with BVR flight performance. AI-compatible radar-range IR missile.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim9/aim9m/aim9m.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 147.0,
+    "Length": 2.85,
+    "Diameter": 0.127,
+    "Drag": 0.02,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.8,
+      "Delay": 0.0,
+      "Thrust": 0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 6.0,
+      "Delay": 0.0,
+      "Thrust": 14.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    },
+    {
+      "Duration": 5,
+      "Delay": 6.0,
+      "Thrust": 10.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "Navigation": "Loft",
+    "LoftAngleMax": 17.5,
+    "LoftMinTTI": 1.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 40,
+    "Responsiveness": 1.0,
+    "MaxRange": 105000,
+    "EffectiveRange": 105000,
+    "SeekerDelay": 0.45,
+    "SeekerFOV": 120,
+    "MaxTurnRate": 40,
+    "SpeedOptimal": 350,
+    "SpeedMinimum": 200,
+    "CountermeasureRate": 0.56
+  },
+  "Warhead": {
+    "ArmTime": 1.25,
+    "BlastRadius": 10.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

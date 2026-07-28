@@ -41,6 +41,14 @@
         "2": "Launchers/AIM9RailF4"
       }
     },
+    {
+      "Store": "9X2_RADAR",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4"
+      }
+    },
     {  
       "Store": "AIM120C",
       "MaxCountPerStation": {},
@@ -101,12 +109,12 @@
       "Stores": [
 	  	{
 	      "Station": 11,
-	      "Name": "AIM9X2",
+	      "Name": "9X2_RADAR",
 	      "Count": 1
 	    },
 	  	{
 	      "Station": 12,
-	      "Name": "AIM9X2",
+	      "Name": "9X2_RADAR",
 	      "Count": 1
 	    }
 	  ]

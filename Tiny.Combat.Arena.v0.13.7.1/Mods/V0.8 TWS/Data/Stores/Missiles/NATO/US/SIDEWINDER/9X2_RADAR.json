@@ -1,0 +1,63 @@
+{
+    "Name": "9X2_RADAR",
+    "DisplayName": "AIM-9X2 (BVR Mod)",
+    "Description": "Modified IR guided air to air missile with BVR flight performance. AI-compatible radar-range IR missile.",
+    "StoreType": "Munition",
+    "ModelPath": "assets/mod/weapons/missiles/aim9/aim9x/aim9x.fbx",
+    "FireSound": "event:/Weapons/MissileLaunchLight",
+    "DotColors": [ 120, 132, 140 ],
+    "Mass": 152.2,
+    "Length": 2.9,
+    "Diameter": 0.127,
+    "Drag": 0.016,
+	
+  "MotorStages": [
+    {
+      "Duration": 0.5,
+      "Delay": 0.0,
+      "Thrust": 0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 10.5,
+      "Delay": 0.0,
+      "Thrust": 19.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/SmallSmokeless"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "Proportionality": 50,
+    "Navigation": "Loft",
+    "LoftAngleMax": 25.0,
+    "LoftMinTTI": 1.0,
+    "LoftMaxTTI": 20.0,
+    "MaxG": 71,
+    "Responsiveness": 1.5,
+    "MaxRange": 150000,
+    "EffectiveRange": 150000,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 140,
+    "MaxTurnRate": 50,
+    "SpeedOptimal": 350,
+    "SpeedMinimum": 225,
+    "CountermeasureRate": 0.39
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 100,
+    "SplashDamage": 200,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 10,
+    "SelfDestruct": 60
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

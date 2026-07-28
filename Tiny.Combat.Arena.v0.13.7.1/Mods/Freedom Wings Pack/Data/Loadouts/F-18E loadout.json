@@ -120,6 +120,22 @@
       }
     },
     {
+      "Store": "AIM9X",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4"
+      }
+    },
+    {
+      "Store": "9M_RADAR",
+      "MaxCountPerStation": {},
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail",
+        "2": "Launchers/AIM9RailF4"
+      }
+    },
+    {
       "Store": "AGM65D",
       "MaxCountPerStation": {},
       "LauncherModelPaths": {
@@ -220,12 +236,12 @@
       "Stores": [
         {
           "Station": 11, 
-          "Name": "AIM9X",
+          "Name": "9M_RADAR",
           "Count": 1
         },
         {
           "Station": 12, 
-          "Name": "AIM9X",
+          "Name": "9M_RADAR",
           "Count": 1
         },
         {

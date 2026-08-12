@@ -493,7 +493,7 @@
     },
     {
       "Name": "Conventional Strike",
-      "NormalizedFuel": 1.0,
+      "NormalizedFuel": 0.5,
       "Stores": [
         {
           "Station": 1,

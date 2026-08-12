@@ -48,7 +48,7 @@
       },
       "Groups": [
         {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Capture", "GroupSize": 4, "GroupCount": 3, "BuildTime": 7, "Cost": 1},
-        {"Name": "", "Faction": "USA", "VehicleType": "M60A1", "Mission": "Defend", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2}
+        {"Name": "", "Faction": "USA", "VehicleType": "M1", "Mission": "Defend", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2}
       ]
     },
     {
@@ -60,7 +60,7 @@
       "Supply": 200,
       "MaxSupply": 200,
       "Groups": [
-        {"Name": "", "Faction": "USA", "VehicleType": "M60A1", "Mission": "Defend", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2},
+        {"Name": "", "Faction": "USA", "VehicleType": "M1", "Mission": "Defend", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2},
         {"Name": "Maiden", "Faction": "USA", "VehicleType": "M1", "Mission": "Attack", "GroupSize": 8, "GroupCount": 1, "BuildTime": 25, "Cost": 5},
         {"Name": "", "Faction": "USSR", "VehicleType": "T62Mod62", "Mission": "Attack", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2}
       ],
@@ -79,8 +79,7 @@
       "Groups": [
         {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Capture", "GroupSize": 4, "GroupCount": 3, "BuildTime": 7, "Cost": 1},
         {"Name": "", "Faction": "USSR", "VehicleType": "T62Mod62", "Mission": "Attack", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2},
-        {"Name": "Unzan", "Faction": "USSR", "VehicleType": "T80B", "Mission": "Defend", "GroupSize": 3, "GroupCount": 2, "BuildTime": 35, "Cost": 3},
-        {"Name": "", "Faction": "USSR", "VehicleType": "ZSU57", "Mission": "DefendAA", "GroupSize": 2, "GroupCount": 1, "BuildTime": 70, "Cost": 2}
+        {"Name": "Unzan", "Faction": "USSR", "VehicleType": "T80B", "Mission": "Defend", "GroupSize": 3, "GroupCount": 2, "BuildTime": 35, "Cost": 3}
       ]
     },
     {
@@ -93,8 +92,7 @@
       "MaxSupply": 15,
       "Groups": [
         {"Name": "", "Faction": "USA", "VehicleType": "M60A1", "Mission": "Attack", "GroupSize": 4, "GroupCount": 1, "BuildTime": 15, "Cost": 2},
-        {"Name": "", "Faction": "USSR", "VehicleType": "T62Mod62", "Mission": "Attack", "GroupSize": 4, "GroupCount": 1, "BuildTime": 15, "Cost": 2},
-        {"Name": "", "Faction": "USSR", "VehicleType": "ZSU57", "Mission": "DefendAA", "GroupSize": 4, "GroupCount": 1, "BuildTime": 70, "Cost": 2}
+        {"Name": "", "Faction": "USSR", "VehicleType": "T62Mod62", "Mission": "Attack", "GroupSize": 4, "GroupCount": 1, "BuildTime": 15, "Cost": 2}
       ]
     },
     {

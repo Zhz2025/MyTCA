@@ -4,10 +4,10 @@
     "BulletType": "Machinegun",
 
     "TracerColor": [255, 215, 83],
-    "TracerSize": 0.15,
-    "TracerLength": 2,
+    "TracerSize": 0.0,
+    "TracerLength": 0,
 
-    "TimeToLive": 3,
+    "TimeToLive": 1.5,
     "Gravity": 5,
     "IsThick": false,
     "BulletDiameter": 1,
@@ -35,10 +35,10 @@
     "BulletType": "Machinegun",
 
     "TracerColor": [144, 255, 83],
-    "TracerSize": 0.15,
-    "TracerLength": 2,
+    "TracerSize": 0.0,
+    "TracerLength": 0,
 
-    "TimeToLive": 3,
+    "TimeToLive": 1.5,
     "Gravity": 5,
     "IsThick": false,
     "BulletDiameter": 1,

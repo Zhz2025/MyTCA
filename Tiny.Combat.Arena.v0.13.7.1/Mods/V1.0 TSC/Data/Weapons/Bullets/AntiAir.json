@@ -55,11 +55,11 @@
     "SplashDamage": 8,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassAC_AP",
+    "GroundImpactFxName": "GrassAC",
     "WaterImpactFxName": "WaterAC",
-    "HitFxName": "HitAC_AP",
+    "HitFxName": "HitAC",
     "ExplodeFxName": "ExplosionAC",
-    "PenetrateFxName": "PenetrateAC_AP"
+    "PenetrateFxName": "PenetrateAC"
   },
   {
     "Name": "40mm M766",

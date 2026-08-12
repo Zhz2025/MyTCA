@@ -24,11 +24,11 @@
     "SplashDamage": 85,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "105mm M728",	//1974 - L52//
@@ -55,11 +55,11 @@
     "SplashDamage": 85,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "105mm M735",	//1978//
@@ -86,11 +86,11 @@
     "SplashDamage": 105,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "105mm M774",	//1980//
@@ -117,11 +117,11 @@
     "SplashDamage": 105,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "105mm M833",	//1983//
@@ -148,11 +148,11 @@
     "SplashDamage": 105,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "105mm M900",	//1989//
@@ -179,11 +179,11 @@
     "SplashDamage": 135,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "120mm M827",	//1983 - DU DM13//
@@ -210,11 +210,11 @@
     "SplashDamage": 120,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "120mm M829",	//1985//
@@ -241,11 +241,11 @@
     "SplashDamage": 120,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "120mm M829A1",	//1988//
@@ -272,11 +272,11 @@
     "SplashDamage": 150,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "120mm M829A2",	//1993//
@@ -303,11 +303,11 @@
     "SplashDamage": 150,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "120mm M829A3",	//2003//
@@ -334,11 +334,11 @@
     "SplashDamage": 300, //anti-ERA tip//
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "120mm M829A4",	//2015//
@@ -365,11 +365,11 @@
     "SplashDamage": 350, //anti-ERA tip//
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {//START OF NATO ROUNDS//
     "Name": "120mm JM33",	//1987//
@@ -396,11 +396,11 @@
     "SplashDamage": 120,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {//START OF USSR ROUNDS//
     "Name": "73mm PG-15V",	//1973//
@@ -458,11 +458,11 @@
     "SplashDamage": 170,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "100mm BR412D",	//1953//
@@ -489,11 +489,11 @@
     "SplashDamage": 200,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "100mm 3BM8",	//1968//
@@ -520,11 +520,11 @@
     "SplashDamage": 60,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "100mm 3BM20",	//1976//
@@ -551,11 +551,11 @@
     "SplashDamage": 100,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "100mm 3BM25",	//1978//
@@ -582,11 +582,11 @@
     "SplashDamage": 100,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "115mm 3BM4",	//1963//
@@ -613,11 +613,11 @@
     "SplashDamage": 90,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "115mm 3BM6",	//1967//
@@ -644,11 +644,11 @@
     "SplashDamage": 90,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "115mm 3BM6V",	//1969//
@@ -675,11 +675,11 @@
     "SplashDamage": 90,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "115mm 3BM21",	//1975//
@@ -706,11 +706,11 @@
     "SplashDamage": 90,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "115mm 3BM28",	//1978//
@@ -737,11 +737,11 @@
     "SplashDamage": 115,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "125mm 3BM9",	//1962//
@@ -768,11 +768,11 @@
     "SplashDamage": 100,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "125mm 3BM15",	//1972//
@@ -799,11 +799,11 @@
     "SplashDamage": 125,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "125mm 3BM22",	//1976//
@@ -830,11 +830,11 @@
     "SplashDamage": 125,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "125mm 3BM26",	//1983//
@@ -861,11 +861,11 @@
     "SplashDamage": 180, //anti-NERA design//
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "125mm 3BM32",	//1985//
@@ -892,11 +892,11 @@
     "SplashDamage": 125,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "125mm 3BM42",	//1986//
@@ -923,11 +923,11 @@
     "SplashDamage": 240, //anti-NERA design//
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "125mm 3BM46",	//1991//
@@ -954,11 +954,11 @@
     "SplashDamage": 125,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "125mm 3BM59",	//2016//
@@ -985,11 +985,11 @@
     "SplashDamage": 260, //anti-NERA design//
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "125mm 3BM60",	//2016//
@@ -1016,11 +1016,11 @@
     "SplashDamage": 280, //anti-NERA design//
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
   {
     "Name": "57mm S68 AT",	////
@@ -1047,10 +1047,10 @@
     "SplashDamage": 57,
 
     "CraterSize": "Small",
-    "GroundImpactFxName": "GrassCA_AP",
+    "GroundImpactFxName": "GrassCA",
     "WaterImpactFxName": "WaterCA",
-    "HitFxName": "HitCA_AP",
+    "HitFxName": "HitCA",
     "ExplodeFxName": "ExplosionCA",
-    "PenetrateFxName": "PenetrateCA_AP"
+    "PenetrateFxName": "PenetrateCA"
   },
 ]
